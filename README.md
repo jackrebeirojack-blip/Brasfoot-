@@ -58,7 +58,6 @@ Para montar a partir da pasta: descompacte os `codigo/app/binarios_*.zip` dentro
 
 ## Documentação
 
-- [`docs/divulgacao_brasfoot_0.3.md`](docs/divulgacao_brasfoot_0.3.md) — texto de divulgação da 0.3.
-- [`docs/novidades_brasfoot_0.3.md`](docs/novidades_brasfoot_0.3.md) — as novidades das 8 categorias, explicando como cada uma funciona.
+- [`docs/atualizacao_brasfoot_0.3.2.md`](docs/atualizacao_brasfoot_0.3.2.md) — correções da atualização 0.3.2.
 
 #Brasfoot #Brasfoot2100 #FutebolManager
