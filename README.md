@@ -2,11 +2,11 @@
 
 Para quem já jogou BRASFOOT: a experiência clássica continua a mesma, agora com as 8 partes do jogo atualizadas. Grátis para jogar.
 
-Versão atual: **0.3.2**.
+Versão atual: **0.3.3**.
 
-## Atualização 0.3.2
+## Atualização 0.3.3
 
-Correções: interruptor de renovar contratos automaticamente não fecha mais o jogo; Modo Lopes retirado, mantendo bloqueio por país e por continente; amistoso marcando Fora grava o mando certo; caixa de versão nova pedindo e-mail não aparece mais; Editor sem o botão duplicado de baixo que abria a caixa de e-mail da compra, mantendo as funções de cima.
+Correções: todas as caixas pedindo e-mail da compra foram fechadas. A caixa de e-mail do ranking não abre mais depois da rodada, o item de e-mail saiu do menu do ranking, a caixa de e-mail do Transfermarkt não abre mais por nenhum caminho e as caixas de versão nova e de compra também ficaram fechadas. Atualizar elenco, baixar fotos e atualizar por ano continuam funcionando.
 
 ## Novidades — as 8 categorias prontas
 
@@ -58,6 +58,6 @@ Para montar a partir da pasta: descompacte os `codigo/app/binarios_*.zip` dentro
 
 ## Documentação
 
-- [`docs/atualizacao_brasfoot_0.3.2.md`](docs/atualizacao_brasfoot_0.3.2.md) — correções da atualização 0.3.2.
+- [`docs/atualizacao_brasfoot_0.3.3.md`](docs/atualizacao_brasfoot_0.3.3.md) — correções da atualização 0.3.3.
 
 #Brasfoot #Brasfoot2100 #FutebolManager
