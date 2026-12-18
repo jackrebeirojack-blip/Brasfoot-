@@ -2,9 +2,13 @@
 
 Para quem já jogou BRASFOOT: a experiência clássica continua a mesma, agora com as 8 partes do jogo atualizadas. Grátis para jogar.
 
-Versão atual: **0.3**.
+Versão atual: **0.3.2**.
 
-## Novidades da 0.3 — as 8 categorias prontas
+## Atualização 0.3.2
+
+Correções: interruptor de renovar contratos automaticamente não fecha mais o jogo; Modo Lopes retirado, mantendo bloqueio por país e por continente; amistoso marcando Fora grava o mando certo; caixa de versão nova pedindo e-mail não aparece mais; Editor sem o botão duplicado de baixo que abria a caixa de e-mail da compra, mantendo as funções de cima.
+
+## Novidades — as 8 categorias prontas
 
 ### 1. Times, ligas e elencos
 
@@ -46,13 +50,13 @@ O **Mod Menu** junta as opções especiais num lugar só nas Preferências, sem 
 
 Versão em desenvolvimento e teste: algumas funcionalidades podem passar por ajustes nas próximas atualizações.
 
-## Código-fonte da 0.3
+## Código-fonte
 
-O aplicativo inteiro está aqui para quem quiser mexer e desenvolver. A pasta `codigo/app` traz o código da 0.3: smali, recursos em XML e textos soltos para navegar no GitHub, e os arquivos binários compactados em `codigo/app/binarios_*.zip` (times e escudos, fotos, outros arquivos do jogo e imagens dos recursos). No lançamento v0.3 também está o **código completo zipado**, com todas as pastas montadas do jeito que a 0.3 foi lançada.
+O aplicativo inteiro está aqui para quem quiser mexer e desenvolver. A pasta `codigo/app` traz o código: smali, recursos em XML e textos soltos para navegar no GitHub, e os arquivos binários compactados em `codigo/app/binarios_*.zip` (times e escudos, fotos, outros arquivos do jogo e imagens dos recursos). No lançamento também está o **código completo zipado** da versão correspondente.
 
 Para montar a partir da pasta: descompacte os `codigo/app/binarios_*.zip` dentro de `codigo/app`, depois `apktool b codigo/app`, zipalign e assinatura com a sua chave.
 
-## Documentação da 0.3
+## Documentação
 
 - [`docs/divulgacao_brasfoot_0.3.md`](docs/divulgacao_brasfoot_0.3.md) — texto de divulgação da 0.3.
 - [`docs/novidades_brasfoot_0.3.md`](docs/novidades_brasfoot_0.3.md) — as novidades das 8 categorias, explicando como cada uma funciona.
