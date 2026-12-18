@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/txtArtPos" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/txtArtNome" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="4.0" />
+        <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/txtArtTime" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="4.0" />
+        <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/txtArtGols" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/txtArtJogos" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.5" />
+    </LinearLayout>
+</LinearLayout>

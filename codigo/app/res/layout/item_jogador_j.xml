@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/txtData" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.5" />
+    <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/txtJogo" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="5.0" />
+    <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/txtNota" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+</LinearLayout>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/fundo" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/sh_fundo60" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="10.0">
+        <TextView android:textSize="@dimen/tam_texto16" android:textColor="@color/amarelo_texto" android:gravity="center" android:id="@id/txtfimano" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem5dp" android:text="@string/season_end" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege" android:gravity="left" android:id="@id/txtnationalest" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem2dp" android:layout_marginRight="@dimen/margem10dp" android:text="@string/national_leagues_champions" android:layout_weight="1.0" />
+            <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege" android:gravity="left" android:id="@id/txtinfoci" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/international_champions" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:baselineAligned="false">
+            <ListView android:id="@id/lvfimcn" android:background="@color/verde30" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginRight="@dimen/margem5dp" android:layout_weight="1.0" />
+            <ListView android:id="@id/lvfimci" android:background="@color/preto30" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/margem5dp" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:background="@drawable/sh_fundo60" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <LinearLayout android:orientation="horizontal" android:id="@id/laytarefas" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:id="@id/fabt3" android:background="@drawable/sh_fundo" android:layout_width="0.0dip" android:layout_height="@dimen/bt_maint" android:layout_marginRight="@dimen/margem2dp" android:src="@drawable/ic_arrow_r" android:scaleType="centerInside" android:layout_weight="1.0" />
+            <ImageView android:id="@id/fabt1" android:background="@drawable/sh_fundo" android:layout_width="0.0dip" android:layout_height="@dimen/bt_maint" android:layout_marginRight="@dimen/margem2dp" android:src="@drawable/ic_medal" android:scaleType="centerInside" android:layout_weight="1.0" />
+            <ImageView android:id="@id/fabt2" android:background="@drawable/sh_fundo" android:layout_width="0.0dip" android:layout_height="@dimen/bt_maint" android:layout_marginRight="@dimen/margem2dp" android:src="@drawable/ic_standings_branco" android:scaleType="centerInside" android:layout_weight="1.0" />
+        </LinearLayout>
+        <ProgressBar android:id="@id/progressBar" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="6.0dip" android:max="100" android:progress="10" android:indeterminate="true" android:layout_alignParentTop="true" android:indeterminateTint="@color/verdeazul" android:indeterminateTintMode="src_atop" style="@android:style/Widget.DeviceDefault.Light.ProgressBar.Horizontal" />
+    </LinearLayout>
+</LinearLayout>

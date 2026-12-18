@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="arrays_divisao_abr">
+        <item>0</item>
+        <item>1ª D</item>
+        <item>2ª D</item>
+        <item>3ª D</item>
+        <item>4ª D</item>
+        <item>R</item>
+    </string-array>
+    <string-array name="arrays_divisao_full">
+        <item>0</item>
+        <item>1ª divisão</item>
+        <item>2ª divisão</item>
+        <item>3ª divisão</item>
+        <item>4ª divisão</item>
+        <item>Regional</item>
+    </string-array>
+    <string-array name="arrays_positions">
+        <item>0</item>
+        <item>1º</item>
+        <item>2º</item>
+        <item>3º</item>
+        <item>4º</item>
+        <item>5º</item>
+        <item>6º</item>
+        <item>7º</item>
+        <item>8º</item>
+        <item>9º</item>
+        <item>10º</item>
+        <item>11º</item>
+        <item>12º</item>
+        <item>13º</item>
+        <item>14º</item>
+        <item>15º</item>
+        <item>16º</item>
+        <item>17º</item>
+        <item>18º</item>
+        <item>19º</item>
+        <item>20º</item>
+        <item>21º</item>
+        <item>22º</item>
+        <item>23º</item>
+        <item>24º</item>
+    </string-array>
+    <string-array name="arrays_rodadas">
+        <item>0</item>
+        <item>1ª</item>
+        <item>2ª</item>
+        <item>3ª</item>
+        <item>4ª</item>
+        <item>5ª</item>
+        <item>6ª</item>
+        <item>7ª</item>
+        <item>8ª</item>
+        <item>9ª</item>
+        <item>10ª</item>
+        <item>11ª</item>
+        <item>12ª</item>
+        <item>13ª</item>
+        <item>14ª</item>
+        <item>15ª</item>
+        <item>16ª</item>
+        <item>17ª</item>
+        <item>18ª</item>
+        <item>19ª</item>
+        <item>20ª</item>
+        <item>21ª</item>
+        <item>22ª</item>
+        <item>23ª</item>
+        <item>24ª</item>
+        <item>25ª</item>
+        <item>26ª</item>
+        <item>27ª</item>
+        <item>28ª</item>
+        <item>29ª</item>
+        <item>30ª</item>
+        <item>31ª</item>
+        <item>32ª</item>
+        <item>33ª</item>
+        <item>34ª</item>
+        <item>35ª</item>
+        <item>36ª</item>
+        <item>37ª</item>
+        <item>38ª</item>
+        <item>39ª</item>
+        <item>40ª</item>
+    </string-array>
+    <string-array name="country_names">
+        <item>Afeganistão</item>
+        <item>Africa do Sul</item>
+        <item>Albânia</item>
+        <item>Alemanha</item>
+        <item>Andorra</item>
+        <item>Angola</item>
+        <item>Anguilla</item>
+        <item>Antigua</item>
+        <item>Curaçao</item>
+        <item>Arábia Saudita</item>
+        <item>Argélia</item>
+        <item>Argentina</item>
+        <item>Armenia</item>
+        <item>Aruba</item>
+        <item>Austrália</item>
+        <item>Áustria</item>
+        <item>Azerbaijão</item>
+        <item>Bahamas</item>
+        <item>Bahrain</item>
+        <item>Bangladesh</item>
+        <item>Barbados</item>
+        <item>Bélgica</item>
+        <item>Belize</item>
+        <item>Benin</item>
+        <item>Bermudas</item>
+        <item>Bielo Russia</item>
+        <item>Bolivia</item>
+        <item>Bósnia</item>
+        <item>Botsuana</item>
+        <item>Brasil</item>
+        <item>Brunei</item>
+        <item>Bulgária</item>
+        <item>Burkina Faso</item>
+        <item>Burundi</item>
+        <item>Butão</item>
+        <item>Cabo Verde</item>
+        <item>Camarões</item>
+        <item>Camboja</item>
+        <item>Canadá</item>
+        <item>Catar</item>
+        <item>Cazaquistão</item>
+        <item>Chade</item>
+        <item>Chile</item>
+        <item>China</item>
+        <item>Chipre</item>
+        <item>Timor-Leste</item>
+        <item>Colômbia</item>
+        <item>Congo</item>
+        <item>Coreia do Norte</item>
+        <item>Coreia do Sul</item>
+        <item>Costa do Marfim</item>
+        <item>Costa Rica</item>
+        <item>Croácia</item>
+        <item>Cuba</item>
+        <item>Dinamarca</item>
+        <item>Djibuti</item>
+        <item>Dominica</item>
+        <item>Egito</item>
+        <item>El Salvador</item>
+        <item>Emirados Árabes</item>
+        <item>Equador</item>
+        <item>Eritréia</item>
+        <item>Escócia</item>
+        <item>Eslováquia</item>
+        <item>Eslovênia</item>
+        <item>Espanha</item>
+        <item>Estonia</item>
+        <item>Etiópia</item>
+        <item>EUA</item>
+        <item>Fiji</item>
+        <item>Finlândia</item>
+        <item>Filipinas</item>
+        <item>França</item>
+        <item>Gabão</item>
+        <item>Gâmbia</item>
+        <item>Gana</item>
+        <item>Georgia</item>
+        <item>Granada</item>
+        <item>Grécia</item>
+        <item>Guatemala</item>
+        <item>Guiana</item>
+        <item>Guiné</item>
+        <item>Guiné-Bissau</item>
+        <item>Guiné Equatorial</item>
+        <item>Haiti</item>
+        <item>Holanda</item>
+        <item>Honduras</item>
+        <item>Hong Kong</item>
+        <item>Hungria</item>
+        <item>Iêmen</item>
+        <item>Ilhas Cayman</item>
+        <item>Ilhas Cook</item>
+        <item>Ilhas Faroe</item>
+        <item>Ilhas Salomão</item>
+        <item>Ilhas Virgens Britânicas</item>
+        <item>Índia</item>
+        <item>Indonésia</item>
+        <item>Inglaterra</item>
+        <item>Irã</item>
+        <item>Iraque</item>
+        <item>Irlanda</item>
+        <item>Irlanda do Norte</item>
+        <item>Islândia</item>
+        <item>Israel</item>
+        <item>Itália</item>
+        <item>Montenegro</item>
+        <item>Jamaica</item>
+        <item>Japão</item>
+        <item>Jordânia</item>
+        <item>Quênia</item>
+        <item>Kosovo</item>
+        <item>Kuwait</item>
+        <item>Laos</item>
+        <item>Lesoto</item>
+        <item>Letônia</item>
+        <item>Libano</item>
+        <item>Líbia</item>
+        <item>Libéria</item>
+        <item>Liechenstein</item>
+        <item>Lituânia</item>
+        <item>Luxemburgo</item>
+        <item>Macau</item>
+        <item>Macedônia</item>
+        <item>Madagascar</item>
+        <item>Malásia</item>
+        <item>Malawi</item>
+        <item>Maldivas</item>
+        <item>Mali</item>
+        <item>Malta</item>
+        <item>Marrocos</item>
+        <item>Mauritânia</item>
+        <item>México</item>
+        <item>Mianmar</item>
+        <item>Moçambique</item>
+        <item>Moldávia</item>
+        <item>Mônaco</item>
+        <item>Mongolia</item>
+        <item>Namíbia</item>
+        <item>Nepal</item>
+        <item>Nicaragua</item>
+        <item>Níger</item>
+        <item>Nigéria</item>
+        <item>Noruega</item>
+        <item>Nova Zelândia</item>
+        <item>Omã</item>
+        <item>País de Gales</item>
+        <item>Palestina</item>
+        <item>Panamá</item>
+        <item>Papua Nova Guiné</item>
+        <item>Paquistão</item>
+        <item>Paraguai</item>
+        <item>Peru</item>
+        <item>Polônia</item>
+        <item>Porto Rico</item>
+        <item>Portugal</item>
+        <item>Quirguistão</item>
+        <item>Rep. Centro-Africana</item>
+        <item>Rep. Dem. Congo</item>
+        <item>Rep. Dominicana</item>
+        <item>Rep. Tcheca</item>
+        <item>Romênia</item>
+        <item>Ruanda</item>
+        <item>Rússia</item>
+        <item>Samoa</item>
+        <item>San Marino</item>
+        <item>Santa Lúcia</item>
+        <item>São Cristovão e Neves</item>
+        <item>São Tomé e Príncipe</item>
+        <item>São Vicente e Granadinas</item>
+        <item>Senegal</item>
+        <item>Serra Leoa</item>
+        <item>Sérvia</item>
+        <item>Seychelles</item>
+        <item>Singapura</item>
+        <item>Síria</item>
+        <item>Somália</item>
+        <item>Sri Lanka</item>
+        <item>Suazilândia</item>
+        <item>Sudão</item>
+        <item>Suécia</item>
+        <item>Suiça</item>
+        <item>Suriname</item>
+        <item>Tadjquistão</item>
+        <item>Tailândia</item>
+        <item>Taiti</item>
+        <item>Taiwan</item>
+        <item>Tânzania</item>
+        <item>Togo</item>
+        <item>Tonga</item>
+        <item>Trinidad e Tobago</item>
+        <item>Tunísia</item>
+        <item>Turcomenistão</item>
+        <item>Turquia</item>
+        <item>Ucrânia</item>
+        <item>Uganda</item>
+        <item>Uruguai</item>
+        <item>Uzbequistão</item>
+        <item>Vanuatu</item>
+        <item>Venezuela</item>
+        <item>Vietnã</item>
+        <item>Zâmbia</item>
+        <item>Zimbabue</item>
+        <item>Ilhas Comores</item>
+        <item>Micronésia</item>
+        <item>Ilhas Marshall</item>
+        <item>Ilhas Maurício</item>
+        <item>Nauru</item>
+        <item>Palau</item>
+        <item>Kiribati</item>
+        <item>Sudão do Sul</item>
+        <item>Tuvalu</item>
+        <item>Ilhas Virgens Americanas</item>
+        <item>Montserrat</item>
+        <item>Ilhas Turks e Caicos</item>
+        <item>Samoa Americana</item>
+        <item>Nova Caledônia</item>
+        <item>Gibraltar</item>
+        <item>Guadalupe</item>
+        <item>Guam</item>
+        <item>Martinica</item>
+        <item>Guiana Francesa</item>
+    </string-array>
+    <string-array name="player_carac">
+        <item>Col</item>
+        <item>DPe</item>
+        <item>Ref</item>
+        <item>SGo</item>
+        <item>Arm</item>
+        <item>Cab</item>
+        <item>Cru</item>
+        <item>Des</item>
+        <item>Dri</item>
+        <item>Fin</item>
+        <item>Mar</item>
+        <item>Pas</item>
+        <item>Res</item>
+        <item>Vel</item>
+    </string-array>
+    <string-array name="player_carac_full">
+        <item>Colocação</item>
+        <item>Def. Penalty</item>
+        <item>Reflexo</item>
+        <item>Saída gol</item>
+        <item>Armação</item>
+        <item>Cabeceio</item>
+        <item>Cruzamento</item>
+        <item>Desarme</item>
+        <item>Drible</item>
+        <item>Finalização</item>
+        <item>Marcação</item>
+        <item>Passe</item>
+        <item>Resistência</item>
+        <item>Velocidade</item>
+    </string-array>
+</resources>

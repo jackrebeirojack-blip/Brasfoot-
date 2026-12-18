@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/fcFoto" android:layout_width="58.0dip" android:layout_height="40.0dip" android:src="@drawable/ic_small_player" android:scaleType="centerCrop" android:contentDescription="Foto do jogador" />
+    <LinearLayout android:orientation="vertical" android:id="@id/fcBox" android:background="@drawable/card_player_bg" android:paddingLeft="4.0dip" android:paddingTop="2.0dip" android:paddingRight="4.0dip" android:paddingBottom="2.0dip" android:layout_width="58.0dip" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="8.0sp" android:textStyle="bold" android:textColor="@color/branco" android:gravity="center" android:id="@id/fcEnergia" android:background="@drawable/card_pct_bg" android:paddingLeft="3.0dip" android:paddingRight="3.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/branco" android:gravity="end" android:id="@id/fcOverall" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="1.0dip">
+            <TextView android:textSize="8.0sp" android:textColor="@color/cinzaclaro" android:gravity="start" android:id="@id/fcAge" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            <TextView android:textSize="8.0sp" android:textStyle="bold" android:textColor="@color/cinzaclaro" android:gravity="end" android:id="@id/fcPos" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="@color/branco" android:gravity="center" android:id="@id/fcName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dip" android:maxLines="1" />
+</LinearLayout>

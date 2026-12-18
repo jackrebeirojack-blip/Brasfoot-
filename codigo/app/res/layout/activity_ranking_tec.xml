@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/fundo" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/sh_fundo" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/laycombo1" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Spinner android:id="@id/spinrPais" android:background="@layout/spinner_back" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="3.0dip" android:spinnerMode="dropdown" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+          xmlns:android="http://schemas.android.com/apk/res/android">
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/amarelo_texto" android:id="@id/rTecPosh" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/amarelo_texto" android:id="@id/rTecNomeh" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/coach" android:layout_weight="2.5" />
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/amarelo_texto" android:id="@id/rTecTimeh" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem10dp" android:text="@string/current_team" android:layout_weight="3.0" />
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/amarelo_texto" android:id="@id/rTecPtsh" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/points" android:layout_weight="1.7" />
+        </LinearLayout>
+        <ListView android:id="@id/lvrTimes" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="@layout/shape_lista" />
+    </LinearLayout>
+</LinearLayout>

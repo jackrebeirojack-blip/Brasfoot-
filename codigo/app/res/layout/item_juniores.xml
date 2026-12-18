@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem2dp" android:layout_weight="35.0">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:id="@id/paisLay" android:layout_width="0.0dip" android:layout_height="25.0dip" android:layout_weight="1.0">
+                <ImageView android:layout_gravity="center" android:id="@id/paisImg" android:layout_width="@dimen/flag_s" android:layout_height="@dimen/flag_s" android:src="@drawable/flag_5" />
+                <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/branco" android:gravity="center_vertical" android:layout_gravity="center|left" android:id="@id/nome" android:paddingLeft="@dimen/margem2dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="12.0" />
+                <TextView android:textSize="@dimen/tam_texto13" android:textStyle="bold" android:textColor="@color/branco" android:id="@id/txtCpe" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="0.5" />
+                <ImageView android:layout_gravity="center" android:id="@id/imgestrela" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="1.0dip" android:layout_weight="2.0" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/tam_texto13" android:textStyle="bold" android:textColor="@color/branco" android:gravity="top" android:id="@id/posicao" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <LinearLayout android:gravity="left" android:layout_gravity="left" android:orientation="horizontal" android:id="@id/infoLay" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <TextView android:textSize="@dimen/tam_texto13" android:textColor="@color/branco" android:gravity="start" android:layout_gravity="left" android:id="@id/txtInfo1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="7.0" />
+                <TextView android:textSize="@dimen/tam_texto11" android:textColor="@color/branco" android:gravity="end" android:id="@id/txtinfoD" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <ProgressBar android:id="@id/prJunior" android:layout_width="0.0dip" android:layout_height="wrap_content" android:max="100" android:progressDrawable="@drawable/splash_progress" android:layout_weight="4.0" style="?android:progressBarStyleHorizontal" />
+            </LinearLayout>
+            <LinearLayout android:gravity="left" android:layout_gravity="left" android:orientation="horizontal" android:id="@id/infoLay2" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <TextView android:textSize="@dimen/tam_texto11" android:textColor="@color/branco" android:gravity="left" android:layout_gravity="left" android:id="@id/txtinfo2" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="right" android:layout_gravity="left" android:orientation="vertical" android:id="@id/lay_valor" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <TextView android:textSize="@dimen/tam_texto13" android:textStyle="bold" android:textColor="@color/branco" android:gravity="bottom|center|right" android:layout_gravity="center" android:id="@id/valor" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="6.0" />
+        <TextView android:textSize="@dimen/tam_texto13" android:textColor="@color/branco" android:gravity="right" android:layout_gravity="center" android:id="@id/salario" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="6.0" />
+    </LinearLayout>
+</LinearLayout>

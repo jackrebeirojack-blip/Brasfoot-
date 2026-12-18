@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/mainlay" android:paddingBottom="@dimen/margem2dp" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margem2dp">
+        <TextView android:textSize="@dimen/tam_texto11" android:textColor="@color/gelo_texto" android:id="@id/data" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/tam_texto11" android:textColor="@color/branco" android:gravity="end" android:id="@id/listaeteam1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="3.0" />
+        <ImageView android:id="@id/cal_esc1" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/margem2dp" android:layout_weight="0.5" />
+        <TextView android:textSize="@dimen/tam_texto11" android:textStyle="bold" android:textColor="@color/branco" android:gravity="center" android:id="@id/placar" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <ImageView android:id="@id/cal_esc2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="0.5" />
+        <TextView android:textSize="@dimen/tam_texto11" android:textColor="@color/branco" android:gravity="start|center" android:id="@id/listaeteam2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="3.0" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/tam_texto11" android:textColor="@color/cinzaclaro" android:gravity="start" android:id="@id/camp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="5.0" />
+        <TextView android:textSize="@dimen/tam_texto11" android:textColor="@color/gelo_texto" android:gravity="end" android:id="@id/penal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.3" />
+        <TextView android:textSize="@dimen/tam_texto11" android:textColor="@color/amarelo_texto" android:gravity="end" android:id="@id/pub" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="2.0" />
+        <TextView android:textSize="@dimen/tam_texto11" android:textColor="@color/amarelo_texto" android:gravity="end" android:id="@id/renda" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="2.0" />
+    </LinearLayout>
+</LinearLayout>

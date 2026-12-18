@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/fundo" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:customSeekBar="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:background="@drawable/sh_fundo" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Button android:id="@id/btpfiltro" android:paddingBottom="@dimen/margem4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/search_tab_filters" android:layout_weight="1.0" style="@style/padrao_btnavigator" />
+        <Button android:id="@id/btplista" android:paddingBottom="@dimen/margem4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/search_tab_list" android:layout_weight="1.0" style="@style/padrao_btnavigatorCinza" />
+        <Button android:id="@id/btpmapa" android:paddingBottom="@dimen/margem4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Mapa" android:layout_weight="1.0" android:onClick="clickMapaProc" style="@style/padrao_btnavigatorCinza" />
+        <Button android:paddingBottom="@dimen/margem4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="⭐ Favoritos" android:layout_weight="1.0" android:onClick="clickFavProc" style="@style/padrao_btnavigatorCinza" />
+    </LinearLayout>
+    <ViewFlipper android:id="@id/flipFiltro" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:background="@drawable/sh_back_grad_azul" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="@dimen/margem10dp">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem5dp">
+                    <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege_claro" android:gravity="end" android:id="@id/txtpNome" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margem10dp" android:text="@string/search_name" android:layout_weight="3.0" />
+                    <EditText android:textColorHint="@color/cinzaclaro" android:id="@id/editpNome" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margem10dp" android:hint="@string/search_leave_empty_to_any" android:ems="10" android:layout_weight="7.0" android:inputType="text" />
+                </LinearLayout>
+                <TableLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginLeft="@dimen/margem10dp" android:layout_marginTop="@dimen/margem5dp" android:layout_marginRight="@dimen/margem10dp" android:stretchColumns="1" android:layout_weight="1.5">
+                    <TableRow android:layout_weight="1.0">
+                        <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege_claro" android:gravity="left" android:id="@id/txtPos" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margem4dp" android:text="@string/search_position" android:layout_weight="3.0" />
+                        <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege_claro" android:gravity="left" android:id="@id/txtpFor" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margem4dp" android:text="@string/search_skills" android:layout_weight="3.0" />
+                    </TableRow>
+                    <TableRow android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <Spinner android:id="@id/spinpPos" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="3.0" android:spinnerMode="dropdown" />
+                        <Spinner android:id="@id/spinpFor" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="3.0" android:spinnerMode="dropdown" />
+                    </TableRow>
+                    <TableRow android:layout_marginTop="@dimen/margem10dp" android:layout_weight="1.0">
+                        <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege_claro" android:gravity="left" android:id="@id/txtLado" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margem4dp" android:text="@string/search_side" android:layout_weight="3.0" />
+                        <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege_claro" android:gravity="left" android:id="@id/txtValor" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margem4dp" android:text="@string/search_valor" android:layout_weight="3.0" />
+                    </TableRow>
+                    <TableRow android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <Spinner android:id="@id/spinpLado" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="3.0" android:spinnerMode="dropdown" />
+                        <Spinner android:id="@id/spinpValor" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="3.0" android:spinnerMode="dropdown" />
+                    </TableRow>
+                    <TableRow android:layout_marginTop="@dimen/margem10dp" android:layout_weight="1.0">
+                        <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege_claro" android:gravity="left" android:id="@id/txtCar" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margem4dp" android:text="@string/search_position_quality" android:layout_weight="3.0" />
+                        <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege_claro" android:gravity="left" android:id="@id/txtAtuando" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margem4dp" android:text="@string/search_playing_on" android:layout_weight="3.0" />
+                    </TableRow>
+                    <TableRow android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <Spinner android:id="@id/spinpCar" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="3.0" android:spinnerMode="dropdown" />
+                        <Spinner android:id="@id/spinpAtua" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="3.0" android:spinnerMode="dropdown" />
+                    </TableRow>
+                </TableLayout>
+                <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem10dp" android:layout_marginRight="@dimen/margem10dp">
+                    <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege_claro" android:gravity="left" android:id="@id/txtIdade" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margem4dp" android:text="@string/search_age" />
+                    <field.RangeSeekBar android:id="@id/seekBarAge" android:layout_width="fill_parent" android:layout_height="wrap_content" customSeekBar:absoluteMaxValue="48" customSeekBar:absoluteMinValue="16" customSeekBar:textAboveThumbsColor="@color/branco" />
+                    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem5dp">
+                        <CheckBox android:textSize="@dimen/tam_texto14" android:id="@id/ckpStar" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:text="@string/search_star" android:layout_weight="2.7" />
+                        <CheckBox android:textSize="@dimen/tam_texto14" android:id="@id/ckpTop" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/search_world_top" android:layout_weight="3.0" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <CheckBox android:textSize="@dimen/tam_texto14" android:id="@id/ckpVenda" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:text="@string/search_to_sell" android:layout_weight="2.7" />
+                        <CheckBox android:textSize="@dimen/tam_texto14" android:id="@id/ckpEmp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/search_to_borrow" android:layout_weight="3.0" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <Button android:id="@id/btProcurar" android:layout_width="fill_parent" android:layout_marginLeft="30.0dip" android:layout_marginRight="@dimen/margem10dp" android:layout_marginBottom="@dimen/margem5dp" android:text="@string/search_bt_search" android:layout_weight="1.0" style="@style/padrao_btAzul" />
+                <Button android:id="@id/btReset" android:layout_height="@dimen/botao_h" android:layout_marginLeft="@dimen/margem10dp" android:layout_marginRight="20.0dip" android:layout_marginBottom="@dimen/margem5dp" android:text="@string/search_bt_reset" android:layout_weight="1.0" style="@style/padrao_btAzul" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:background="@drawable/sh_fundo" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:gravity="center" android:id="@id/txtpInfo" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/margem10dp" android:text="@string/search_empty_list" />
+            <ListView android:id="@id/lvProcura" android:background="@drawable/sh_back_rounde_azul" android:padding="@dimen/margem10dp" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_margin="@dimen/margem5dp" android:listSelector="@layout/shape_lista" android:divider="@color/azul_principal" android:dividerHeight="2.0dip" android:layout_weight="12.0" android:layout_marginStart="5.0dip" android:layout_marginEnd="5.0dip" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/laycompra" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" android:layout_alignParentBottom="true">
+                <ImageView android:id="@id/btCompra" android:background="@drawable/sh_fundo" android:layout_width="0.0dip" android:layout_height="@dimen/bt_procura_bar" android:layout_marginRight="@dimen/margem2dp" android:src="@drawable/ic_moneybag_128" android:layout_weight="1.0" />
+                <ImageView android:id="@id/btEmp" android:background="@drawable/sh_fundo" android:layout_width="0.0dip" android:layout_height="@dimen/bt_procura_bar" android:layout_marginRight="@dimen/margem2dp" android:src="@drawable/ic_empr_128" android:layout_weight="1.0" />
+                <ImageView android:id="@id/btOfer" android:background="@drawable/sh_fundo" android:layout_width="0.0dip" android:layout_height="@dimen/bt_procura_bar" android:layout_marginRight="@dimen/margem2dp" android:src="@drawable/ic_offer_128" android:layout_weight="1.0" />
+                <ImageView android:id="@id/btprplayinfo" android:background="@drawable/sh_fundo" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="@dimen/bt_procura_bar" android:layout_marginRight="@dimen/margem2dp" android:src="@drawable/ic_player_info" android:layout_weight="1.0" />
+            </LinearLayout>
+        </LinearLayout>
+    </ViewFlipper>
+</LinearLayout>

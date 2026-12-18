@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/mainLayout" android:background="@layout/selec_fundo" android:padding="4.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:minWidth="@dimen/dialog_width"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/amarelo_texto" android:gravity="center" android:id="@id/txtpTitulo" android:padding="@dimen/margem5dp" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/branco" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/dNome" android:padding="@dimen/margem5dp" android:paddingLeft="@dimen/margem4dp" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/branco" android:gravity="center" android:id="@id/txtValue" android:padding="@dimen/margem5dp" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/branco" android:gravity="center" android:id="@id/txtYouroffer" android:paddingLeft="@dimen/margem5dp" android:paddingTop="20.0dip" android:paddingRight="@dimen/margem5dp" android:paddingBottom="@dimen/margem5dp" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <EditText android:id="@id/editOffer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:ems="10" android:inputType="number" />
+    <TextView android:textSize="@dimen/tam_texto14" android:id="@id/txtFormatado" android:padding="@dimen/margem5dp" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/button_height">
+        <Button android:id="@id/btno" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginRight="@dimen/margem2dp" android:text="@string/bt_cancel" android:layout_weight="1.0" style="@style/padrao_bt" />
+        <Button android:id="@id/btyes" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/margem2dp" android:text="@string/bt_send" android:layout_weight="1.0" style="@style/padrao_bt" />
+    </LinearLayout>
+</LinearLayout>

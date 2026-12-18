@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@color/preto60" android:padding="@dimen/margem10dp" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/branco" android:id="@id/tvGrupo" android:paddingLeft="35.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="@dimen/margem2dp" android:layout_weight="8.0" />
+    <TextView android:textColor="@color/branco" android:gravity="right" android:id="@id/tvQtde" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="5.0dip" android:layout_weight="2.0" />
+</LinearLayout>

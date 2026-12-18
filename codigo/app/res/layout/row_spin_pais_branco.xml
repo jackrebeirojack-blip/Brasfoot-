@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:id="@id/flag" android:paddingRight="@dimen/margem4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem7dp" />
+    <TextView android:textSize="@dimen/tam_texto18" android:textColor="@color/azul_principal" android:layout_gravity="center" android:id="@id/pais" android:paddingLeft="1.0dip" android:paddingTop="@dimen/margem3dp" android:paddingBottom="@dimen/margem3dp" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

@@ -1,0 +1,10 @@
+# Anos de elenco disponiveis para baixar dentro do time (Editor).
+# Formato: ano|pasta nos assets com os .ban daquele ano|temporada das fotos
+# A caixinha "Atualizar por ano" lista SOMENTE os anos deste arquivo
+# em que o .ban do time aberto existe na pasta indicada.
+# Ano sem elenco com fonte conferida NAO entra aqui: nao se inventa elenco.
+# Para acrescentar um ano: colocar os .ban em assets/elencos_anos/<ano>/
+# e acrescentar a linha "<ano>|elencos_anos/<ano>|<saison_id>".
+# saison_id e a temporada da pagina de fotos do Transfermarkt
+# (ex.: 2025 = temporada 2025/26); vazio = pagina atual do time.
+2027|teams|

@@ -1,0 +1,2988 @@
+# chaveEscudo|idTransfermarkt|nomeNoSite|pais|nomeNoJogo|confianca  (id 0 = nao achou)
+12deoctubre_par|109915|12 de Octubre SD|Paraguai|12 de Octubre|4.0
+12junio_par|110977|Club 12 de Junio |Paraguai|12 de Junio|4.0
+1deagosto_ang|14503|CD 1º de Agosto|Angola|1º de Agosto|4.0
+1ºdezembro_por|13573|SU 1º Dezembro|Portugal|1º Dezembro|3.5
+25april_crn|0|?|?|25 Abril|-2.5
+2demayo_par|17484|Club Sportivo 2 de Mayo|Paraguai|2 de Mayo|4.3
+3defebrero_par|17485|CA 3 de Febrero|Paraguai|3 de Febrero|4.0
+ACV_hol|2958|ACV Assen|Holanda|ACV Assen|4.0
+ADO'20_hol|9547|ADO '20 Heemskerk|Holanda|ADO '20|3.5
+AFC_hol|0|?|?|Amsterdamsche|0.0
+ASWH_hol|10790|ASWH Hendrik-Ido-Ambacht|Holanda|ASWH|2.5
+AZAL_aze|0|?|?|AZAL Baku|1.4
+Aalen_ale|83|VfR Aalen|Alemanha|Aalen|2.5
+AdanaDemirspor_tur|3840|Adana Demirspor|Turquia|Adana Demirspor|4.0
+AfjetAfyonspor_tur|49078|Afjet Afyonspor|Turquia|Afjet Afyonspor|4.0
+Al-Bataeh_EMI|78312|Al Bataeh Club|Emirados Árabes Unidos|Al-Bataeh CSC|5.0
+Al-DhafraFC|14456|Al-Dhafra SCC|Emirados Árabes Unidos|Al-Dhafra FC|3.3
+Al-Shahaniya|0|Al-Shahania SC|Qatar|Al-Shahaniya|1.8#conf<2
+Al-Shamal|6297|Al-Gharafa SC|Qatar|Al-Gharafa|4.3
+Al-ula-ara|107818|Al-Ula FC|Arábia Saudita|Al-Ula FC |3.0
+AlbinoLeffe_it|4541|UC AlbinoLeffe|Itália|AlbinoLeffe|2.5
+AlemanniaAachen_ale|8|Alemannia Aachen|Alemanha|Alemannia Aachen|4.0
+AlmiranteBrown_arg|12672|Club Almirante Brown|Argentina|Almirante Brown|4.0
+AltayIzmir_tur|2375|Altay SK|Turquia|Altay SK|3.0
+Altınordu_tur|0|?|?|Altınordu FK|0.0
+AmiensAC_fra|0|?|?|Athletic Amiens|-2.1
+AnadoluSelcukspor_tur|74691|Selcukspor|Turquia|Anadolu Selcukspor|3.0
+Andrezieux_fra|21676|Andrézieux-Bouthéon FC|França|Andrezieux|2.5
+AnkaraDemirspor_tur|12524|Ankara Demirspor|Turquia|Ankara Demirspor|4.0
+Ankaragucu_tur|868|MKE Ankaragücü|Turquia|Ankaragücü|2.5
+Anyang_CRS|0|?|?|FC Anyang|1.3
+Anzoátegui_ven|18006|Deportivo Anzoátegui SC|Venezuela|Deportivo Anzoátegui|4.0
+Arras_fra|16051|Arras Football Association|França|Arras|2.5
+AstoriaWalldorf_ale|1348|FC-Astoria Walldorf|Alemanha|Astoria Walldorf|4.0
+AtleticoGuemes_arg|58188|Club Atletico Güemes|Argentina|Güemes|3.0
+AyrUnited_esc|1192|Ayr United FC|Escócia|Ayr United|4.0
+BBErzurumspor_tur|39722|Büyüksehir Belediye Erzurumspor|Turquia|BB Erzurumspor|3.3
+BIT_chn|0|Beijing Sinobo Guoan|China|Beijing BIT|2.8#id_duplicado
+Babelsberg_ale|90|SV Babelsberg 03|Alemanha|Babelsberg|5.0#conferido_wikidata_2411
+Balıkesirspor_tur|0|?|?|Balıkesirspor Kulübü|0.0
+BaodingYingliYitong_chn|36629|Baoding Yingli ETS (-2020)|China|Baoding Yingli Yitong|3.0
+BaotouNanjiao_chn|0|?|?|Baotou Nanjiao|0.0
+Barendrecht_hol|13642|BVV Barendrecht|Holanda|Barendrecht|2.5
+BatmanPetrolspor_tur|3211|Batman Petrolspor|Turquia|Batman Petrolspor|4.0
+BayburtIOI_tur|51123|Bayburt Belediyespor|Turquia|Bayburt IOI|2.5
+Bayrampasaspor_tur|0|?|?|Bayrampasaspor|0.0
+Bayreuth_ale|752|SpVgg Bayreuth|Alemanha|SpVgg Bayreuth|4.0
+BeQuick1887_hol|2879|Be Quick 1887|Holanda|Be Quick 1887|5.0
+BeauvaisOise_fra|3135|AS Beauvais Oise|França|Beauvais Oise|4.0
+BeitarJer_isr|3793|Beitar Jerusalem|Israel|Beitar Jerusalem|2.3
+Bergerac_fra|28334|Bergerac Périgord FC|França|Bergerac|2.5
+BerlinerDynamo_ale|14410|Berliner SC|Alemanha|Berliner Dynamo|3.0
+BlauwGeel '38_hol|18586|Blauw Geel '38|Holanda|Blauw Geel '38|5.0
+Boluspor_tur|3207|Boluspor|Turquia|Boluspor|3.0
+BoulogneBillancourt_fra|23390|AC Boulogne-Billancourt|França|Boulogne Billancourt|4.0
+BrownDeAdrogue_arg|0|?|?|Brown de Adrogué|0.0
+Bucheon_CRS|35759|Bucheon FC 1995|Coreia do Sul|Bucheon FC 1995|2.3
+Bugsasspor_tur|0|?|?|Bugsasspor|0.0
+CalaisRUFC_fra|114322|Racing Club de Calais|França|Calais|2.5
+Caninde_SE|82617|CD Caninde|Brasil|Canindé|3.0
+CarlZeissJena_ale|113|FC Carl Zeiss Jena|Alemanha|Carl Zeiss Jena|5.0
+Casertana_it|4106|Casertana FC|Itália|Casertana|3.0
+CentralNorte_arg|14670|Club Atlético Central Norte|Argentina|Central Norte|4.0
+ChacoForEver_arg|12681|Chaco For Ever|Argentina|Chaco For Ever|5.0
+Chartres_fra|93795|Chartres Horizon|França|Chartres|2.5
+ChasselayMDA_fra|0|?|?|Monts D'Or Azergues|0.0
+Choletais_fra|3525|SO Cholet|França|Cholet|2.5
+Colegiales_Arg|13339|Club Atlético Colegiales|Argentina|Atlético Colegiales|4.0
+Coleraine_irn|3831|Coleraine FC|Irlanda do Norte|Coleraine|3.3
+ConsolatMarseille_fra|0|Olympique Marseille|França|Consolat Marseille|2.8#id_duplicado
+CorumBelediyespor_tur|0|Karaman Belediyespor|Turquia|Çorum Belediyespor|2.5#id_duplicado
+CreteilLusitanos_fra|2067|US Créteil-Lusitanos|França|Créteil-Lusitanos|4.0
+CrucerDelNorte_arg|26157|Club Mutual Crucero del Norte|Argentina|Crucero Del Norte|3.5
+DBatumi_Geo|11344|Dinamo Batumi|Geórgia|Dinamo Batumi|2.3
+DOVO_hol|0|?|?|DOVO|0.0
+DVS'33_hol|3569|DVS '33 Ermelo|Holanda|DVS '33 Ermelo|5.0
+Daejeon_CRS|6499|Daejeon Hana Citizen|Coreia do Sul|Daejeon Hana Citizen|3.3
+DaricaGenclerbirligi_tur|12380|Darica Genclerbirligi|Turquia|Darıca Genclerbirligi|2.5
+DeDijk_hol|21965|ASV De Dijk|Holanda|De Dijk|2.5
+DeTreffers_hol|6160|De Treffers|Holanda|De Treffers|3.0
+DefensoresDeBelgranovilla_arg|0|Defensores de Belgrano|Argentina|Defensores Belgrano VR|4.0#id_duplicado
+DefensoresUnidos_arg|24749|Defensores Unidos (Zarate)|Argentina|Defensores Unidos|3.5
+Denizlispor_tur|833|Denizlispor|Turquia|Denizlispor|3.0
+DeportivoMadryn_arg|14318|CSD Madryn|Argentina|Deportivo Madryn|4.0
+DeportivoMaipu_arg|19523|CD Maipu (Mendoza)|Argentina|Deportivo Maipú|4.0
+DeportivoMoron_arg|12458|CD Morón|Argentina|Deportivo Morón|4.0
+DesportivoSantamarina_arg|9638|Deportivo Santamarina|Argentina|Santamarina|2.5
+DibbaSCC|44289|Dibba Al-Fujairah|Emirados Árabes Unidos|Dibba SCC|3.0
+Differdange_Lux|11914|FC Differdingen 03|Luxemburgo|Differdange 03|2.3
+Dongen_hol|28858|VV Dongen|Holanda|Dongen|2.5
+Dragovoljac_cro|30129|NK Dragovoljac Policnik|Croácia|NK Dragovoljac|2.5
+Drancy_fra|0|?|?|Drancy|0.0
+Drita_kos|33741|FC Drita Gjilan|Kosovo|Drita Gjilan|2.3
+Dumfermline_esc|1270|Dunfermline Athletic FC|Escócia|Dunfermline|2.5
+EVV_hol|8994|EVV Echt|Holanda|EVV Echt|4.0
+EintrachtNorderstedt_ale|117|Eintracht Norderstedt|Alemanha|Eintracht Norderstedt|4.0
+Elazigspor_tur|2292|Elazigspor|Turquia|Elazigspor|3.0
+EntenteSSG_fra|0|?|?|Entente SSG|0.0
+ErgeneVelimese_tur|44031|Ergene Velimese Spor|Turquia|Ergene Velimese|3.5
+Erokspor_tur|45269|Esenler Erokspor|Turquia|Esenler Erokspor|4.0
+Eskisehirspor_tur|825|Eskisehirspor|Turquia|Eskisehirspor|3.0
+EstudiantesDeCaseros_arg|0|CA Estudiantes (Buenos Aires)|Argentina|Estudiantes de Caseros|3.0#id_duplicado
+EstudiantesDeRioCuarto_arg|14602|AA Estudiantes de Río Cuarto|Argentina|Estudiantes Río Cuarto|5.3
+EtimesgutBelediye_tur|44290|Etimesgut Belediyespor|Turquia|Etimesgut Belediye|3.0
+ExcelsiorMaassluis_hol|3410|Excelsior Maassluis|Holanda|Excelsior Maassluis|4.0
+Eyupspor_tur|7160|Eyüpspor|Turquia|Eyupspor|3.3
+FA2000_din|21035|FA 2000|Dinamarca|FA 2000|4.0
+FerrocarrilMidland_arg|14686|Ferrocarril Midland|Argentina|Ferrocarril Midland|4.0
+Fethiyespor_tur|7088|Fethiyespor|Turquia|Fethiyespor|3.0
+Fola_Lux|11976|CS Fola Esch|Luxemburgo|Fola Esch|1.5
+FortunaKoln_ale|92|SC Fortuna Köln|Alemanha|Fortuna Köln|4.0
+GVVV_hol|19964|GVVV Veenendaal|Holanda|GVVV|2.5
+Garching_ale|6708|VfR Garching|Alemanha|Garching|5.0#conferido_wikidata_2411
+GermaniaEgestorf_ale|10381|1.FC Germania Egestorf/Langreder|Alemanha|Germania Egestorf|3.5
+Gimcheon_CRS|6505|Gimcheon Sangmu|Coreia do Sul|Gimcheon Sangmu|2.3
+GimnasiEsgrima_arg|27834|Concepción Futbol Club|Argentina|Gimnasia Concepción|2.9
+GimnasiaTiroDeSalta_arg|0|Gimnasia y Tiro (Salta)|Argentina|Gimnasia y Tiro|4.0#id_duplicado
+GimnasiaYEsgrima_arg|10885|Gimnasia y Esgrima de Jujuy|Argentina|Gimnasia de Jujuy|3.5
+Giresunspor_tur|11688|Giresunspor|Turquia|Giresunspor|3.0
+Glentoran_irn|9026|Glentoran FC|Irlanda do Norte|Glentoran|3.3
+Gloriense_SE|0|?|?|Atlético Gloriense|0.0
+Gwangju_CRS|0|?|?|Gwangju FC|1.3
+HHC_hol|11312|HHC Hardenberg|Holanda|HHC Hardenberg|4.0
+HV&CVQuick_hol|27088|HV & CV Quick Den Haag|Holanda|HV & CV Quick|4.0
+Hacettepe_tur|0|?|?|Hacettepespor|0.0
+Hafnarfjordur_isl|1185|FH Hafnarfjördur|Islândia|Hafnarfjördur|2.8
+HainanBoying_chn|50968|Hainan Boying|China|Hainan Boying|4.0
+Hallesche_ale|440|Hallescher FC|Alemanha|Hallescher|3.0
+Hatayspor_tur|7775|Hatayspor|Turquia|Hatayspor|3.0
+Havelse_ale|476|TSV Havelse|Alemanha|Havelse|2.5
+HebeiElite_chn|43433|Hebei Olle Elite|China|Hebei Elite|3.5
+HunanBillows_chn|28377|Hunan Billows|China|Hunan Billows|4.0
+IJsselmeervogels_hol|7116|VV IJsselmeervogels|Holanda|IJsselmeervogels|2.5
+Incheon_CRS|2996|Incheon United|Coreia do Sul|Incheon United|2.3
+Independienteridavia_arg|12179|Independiente Rivadavia|Argentina|Independiente Rivadavia|4.3
+Inegolspor_tur|2319|Inegölspor|Turquia|İnegolspor|3.0
+Instituto_arg|1829|Instituto AC Córdoba|Argentina|Instituto|2.8
+Istanbulspor_tur|924|Istanbulspor|Turquia|Istanbulspor|3.0
+Itacoatiara_am|142112|Itacoatiara FC|Brasil|Itacoatiara FC|3.0
+Jeju_CRS|0|?|?|Jeju SK|1.3
+JiangsuYanchengDingli_chn|0|?|?|Jiangsu Yancheng Dingli|0.0
+JiangxiLiansheng_chn|0|?|?|Jiangxi Liansheng|0.0
+JilinBaijia_chn|56189|Jilin Baijia (-2019)|China|Jilin Baijia|3.5
+Kahramanmarasspor_tur|12452|Kahramanmarasspor|Turquia|Kahramanmarasspor|3.0
+Kalisz_pol|42565|KKS 1925 Kalisz|Polônia|KKS Kalisz|3.5
+Kastamonuspor_tur|8690|Kastamonuspor|Turquia|Kastamonuspor|3.0
+Katwijk_hol|9933|VV Katwijk|Holanda|VV Katwijk|4.0
+Khor_EMI|26351|Khor Fakkan|Emirados Árabes Unidos|Khor Fakkan SSC|5.3
+KickersOffenbacher_ale|0|SG Rosenhöhe Offenbach|Alemanha|Kickers Offenbacher|2.5#nome_sem_token_comum
+Kirklarelispor_tur|0|?|?|Kırklarelispor|0.0
+Kladno_cze|6380|SK Kladno|República Checa|Kladno|3.0
+KocaeliBirlikspor_tur|0|?|?|Kocaeli Birlikspor|0.0
+Kocaelispor_tur|120|Kocaelispor|Turquia|Kocaelispor|3.3
+KoninklijkeHFC_hol|28378|Koninklijke HFC Haarlem|Holanda|Koninklijke HFC|3.5
+KozakkenBoys_hol|12285|Kozakken Boys|Holanda|Kozakken Boys|4.0
+Kudrivka_ucr|87883|Nyva Buzova|Ucrânia|Kudrivka|3.3
+Larne_irn|3461|Larne FC|Irlanda do Norte|Larne|3.3
+LePuyFootball43Auvergne_fra|0|?|?|Le Puy|0.0
+Lienden_hol|11055|FC Lienden|Holanda|Lienden|3.0
+Linfield_irn|3471|Linfield FC|Irlanda do Norte|Linfield|3.3
+Lisse_hol|2821|FC Lisse|Holanda|Lisse|3.0
+Lleidaesportiu_esp|0|?|?|Lleida Esportiu|0.0
+LocoTbilisi_Geo|6365|FC Locomotive Tiflis|Geórgia|Locomotive Tbilisi|2.0
+Lodz_pol|114501|ŁKS Łódź III|Polônia|ŁKS Łódź|3.5
+Lubin_pl|168|Zaglebie Lubin|Polônia|Zagłębie Lubin|2.8
+MaccaiTel_isr|119|Maccabi Tel Aviv|Israel|Maccabi Tel Aviv|3.3
+ManisaBBSK_tur|0|Manisa FK|Turquia|Manisa BBSK|3.0#id_duplicado
+Manisaspor_tur|48913|Manisa FK|Turquia|Manisa|2.5
+MarignameGignac_fra|0|?|?|Marigname Gignac|0.0
+Martigues_fra|1165|FC Martigues|França|Martigues|3.0
+Melilla_esp|16492|UD Melilla|Espanha|Melilla|3.0
+Menemenspor|0|?|?|Menemenspor|0.0
+MotorLublin_pol|3527|Motor Lublin|Polônia|Motor Lublin|4.3
+Muglaspor_tur|2378|Muglaspor|Turquia|Muglaspor|3.0
+NigdeBelediyespor_tur|0|Karaman Belediyespor|Turquia|Nigde Belediyespor|2.5#id_duplicado
+NingxiaHelanshan_chn|0|?|?|Ningxia Helanshan|0.0
+Noah_Arm|60368|FC Noah Erewan|Arménia|Noah Yerevan|2.3
+Nybergsund_nor|9028|Nybergsund|Noruega|Nybergsund|3.0
+OlimpiaElblag_pol|6116|Olimpia Elblag|Polônia|Olimpia Elblag|4.0
+OlympiqueSafi|22944|Olympique Safi|Marrocos|Olympique Safi|3.0
+Paraíso_toc|0|?|?|Paraíso|1.0
+Partickthistle_esc|2760|Partick Thistle FC |Escócia|Partick Thistle|4.0
+Pendikspor_tur|3209|Pendikspor|Turquia|Pendikspor|3.0
+PoloniaWarszawa_pol|82932|Mks Polonia Warszawa|Polônia|Polonia Warszawa|3.5
+Portoviejo_equ|19310|LDU de Portoviejo|Equador|LDU Portoviejo|4.0
+Preussen06Munster_ale|91|Preußen Münster|Alemanha|Preußen Münster|4.0
+Prishtina_kos|0|?|?|Pristina|0.0
+QATARSC|0|Qatar SC|Qatar|Qatar SC|2.3#id_duplicado
+QingdaoJonoon_chn|70662|Qingdao Zhongchuang Hengtai|China|Qingdao West Coast|5.3
+QuickBoys_hol|7110|Quick Boys|Holanda|Quick Boys|4.0
+RacingDeCordoba_arg|0|?|?|Racing Córdoba|0.0
+RenaissanceZ|74953|Renaissance Zemamra|Marrocos|Renaissance Zemamra|3.3
+Resovia_pol|10704|Resovia Rzeszów|Polônia|Resovia |2.5
+RijnsburgseBoys_hol|9545|Rijnsburgse Boys|Holanda|Rijnsburgse Boys|4.0
+Rot-WeissEssen_ale|56|Rot-Weiss Essen|Alemanha|Rot-Weiss Essen|5.0
+SERC_bra|35597|SERC (MS)|Brasil|SERC|2.9
+Saarbrucken_ale|1|1.FC Saarbrücken|Alemanha|Saarbrücken|3.0
+Saburtalo_Geo|41133|FC Saburtalo|Geórgia|Saburtalo|3.3
+Sakaryaspor_tur|2463|Sakaryaspor|Turquia|Sakaryaspor|3.0
+SanJorgeDeTucuman_arg|0|CA San Martín (Tucumán)|Argentina|San Jorge Tucumán|3.5#id_duplicado
+SanMiguel_arg|19634|CA San Miguel|Argentina|San Miguel|4.0
+SanTelmo_arg|13651|CA San Telmo|Argentina|San Telmo|4.0
+SantaColoma_AND|10854|FC Santa Coloma|Andorra|Santa Coloma|2.3
+Sariyer_tur|518|Sariyer|Turquia|Sariyer|3.0
+SarmientoDeResistencia_arg|0|?|?|Sarmiento Resistencia|0.0
+Scheveningen_hol|6614|SVV Scheveningen|Holanda|Scheveningen|2.5
+Schweinfurt_ale|103|1.FC Schweinfurt 05|Alemanha|Schweinfurt|2.5
+Sete_fra|3520|FC Sète 34|França|Sete|2.4#renomeado_no_site:Sporting Club Sétois
+ShanghaiJuJuSports_chn|43669|Shanghai JuJuSports|China|Shanghai JuJu|2.5
+ShanghaiSunfun_chn|56193|Shanghai Sunfun|China|Shanghai Sunfun|4.0
+ShenyangDongjin_chn|27751|Shenyang Dongjin|China|Shenyang Dongjin|4.0
+ShenzhenRenren_chn|50671|Shenzhen Renren|China|Shenzhen Renren|4.0
+Shirak_Arm|0|?|?|Shirak Giumri|0.0
+Sibenik_cro|223|HNK Sibenik|Croácia|HNK Sibenik|4.0
+SivasBelediyespor_tur|0|Karaman Belediyespor|Turquia|Sivas Belediyespor|2.5#id_duplicado
+SolDeMayo_arg|63109|Club Sol de Mayo|Argentina|Sol de Mayo|4.0
+Spakenburg_hol|10803|SV Spakenburg|Holanda|Spakenburg|2.5
+SportingToulon_fra|0|?|?|Sporting Toulon|0.0
+StadeBrionchin_fra|0|?|?|Stade Brionchin|0.0
+SuzhouDongwu_chn|39268|Suzhou Dongwu|China|Suzhou Dongwu|4.0
+TEC_hol|0|?|?|TEC|0.0
+TalleresRemedios_arg|14519|CA Talleres (Remedios de Escalada)|Argentina|Talleres de Remedios|3.5
+TarsusIdmanYurdu_tur|12399|Tarsus Idman Yurdu|Turquia|Tarsus İdman Yurdu|5.0
+Tromso|0|Strömmen IF|Noruega|Strømmen IF|1.5#conf<2
+UNA_hol|0|?|?|UNA Zeelst|0.0
+UPetange_Lux|48712|Union Titus Petingen|Luxemburgo|Union Pétange|3.5
+Ulm1846_ale|69|SSV Ulm 1846|Alemanha|Ulm 1846|3.5
+UnionTouarga|0|Union de Touarga|Marrocos|Union Touarga Sportif|4.3#id_duplicado
+UtasUsakspor_tur|37978|Usak Spor|Turquia|Uşak Spor|4.0
+VVSB_hol|12732|VVSB Noordwijkerhout|Holanda|VVSB Noordwijkerhout|4.0
+VanBB_tur|0|?|?|Van Belediyespor|0.0
+Verl1924_ale|93|SC Verl|Alemanha|Verl 1924|3.0
+ViktoriaKoln_ale|1622|FC Viktoria Köln|Alemanha|Viktoria Köln|4.0
+Villefranche_fra|18633|FC Villefranche-Beaujolais|França|Villefranche|2.5
+Vukovar1991_cro|456|HNK Vukovar 1991|Croácia|HNK Vukovar 1991 |5.0
+WaldhofMannheim_ale|85|SV Waldhof Mannheim|Alemanha|Waldhof Mannheim|3.5
+WartaPoznan_pol|7146|Warta Posen|Polônia|Warta Poznań|4.0
+WidzewLodz_pol|88|Widzew Lodz|Polônia|Widzew Łódź|2.8
+YunnanLijiang_chn|93753|Yunnan Yukun Steel|China|Yunnan Yukun|4.3
+ZhenjiangHuasa_chn|99001|Zhenjiang Groupway|China|Zhenjiang Huasa|2.5
+ZonguldakKomurspor_tur|1515|Zonguldak Kömürspor|Turquia|Zonguldak Komurspor|4.0
+aalborg_din|1053|Aalborg BK|Dinamarca|Aalborg BK|2.5
+aalst_bel|0|KVC Jong Lede|Bélgica|Eendracht Aalst|3.5#nome_sem_token_comum
+aarau_sui|116|FC Aarau|Suiça|FC Aarau|3.0
+aarhus_den|678|Aarhus GF|Dinamarca|Aarhus|2.8
+abcrn_bra|7209|ABC Futebol Clube (RN)|Brasil|ABC|2.9
+abdb_brn|44338|MS ABDB FC|Brunei Darussalam|MS ABDB|2.3
+abecat|115027|ABECAT Ouvidorense|Brasil|ABECAT|2.5
+aberdeen_esc|370|Aberdeen FC|Escócia|Aberdeen|3.3
+abha_ara|40039|Abha Club|Arábia Saudita|Abha|3.3
+abiawarriors_nga|43417|Abia Warriors FC|Nigéria|Abia Warriors|4.3
+aboqir_egi|39575|Asmadat Abou Kheir|Egito|Abo Qir|3.8
+abs_nga|0|?|?|ABS FC|0.0
+academia_ven|45193|Academia Puerto Cabello|Venezuela|Acad. Puerto Cabello|3.8
+academicacoimbra_por|2990|Académica Coimbra|Portugal|Académica Coimbra|4.0
+academicoviseu_por|7788|Académico Viseu FC|Portugal|Académico Viseu|4.3
+acao_mt|0|?|?|Ação - MT|0.0
+accrington_ing|3688|Accrington Stanley|Inglaterra|Accrington Stanley|4.0
+achilles29_hol|817|Achilles Veen|Holanda|Achilles|2.5
+adanaspor_tur|6|Adanaspor|Turquia|Adanaspor|3.0
+adceuta_esp|0|AD Ceuta|Espanha|AD Ceuta|3.0#id_duplicado
+adec_ap_br|0|?|?|ADEC|0.0
+adesgac_bra|0|?|?|ADESG|0.0
+adhyaksa_idn|112918|Adhyaksa FC|Indonésia|Adhyaksa|3.0
+admirawacker_aut|503|FC Admira Wacker Mödling|Áustria|Admira Wacker|4.0
+adodenhaag_hol|1268|ADO Den Haag|Holanda|ADO Den Haag|5.3
+adt_per|35588|Asociación Deportiva Tarma|Perú|Asociación Deportiva Tarma |5.3
+aek_gre|2441|AEK Athen|Grécia|AEK Atenas|4.3
+aeklarnaca_chi|0|?|?|AEK Larnaca|-0.7
+aelkalloni_gre|28956|AEL Kalloni|Grécia|AEL Kalloni|4.0
+aellimassol_cyp|786|AEL Limassol|Chipre|AEL Limassol |4.3
+afcunited_sue|8877|Athletic Eskilstuna|Suécia|Athletic Eskilstuna|4.0
+afogadospe_bra|73545|Afogados da Ingazeira|Brasil|Afogados|2.5
+agmk_uzb|0|?|?|FC AGMK|0.0
+agradaesperanca_ang|26741|Grupo Desportivo Sagrada Esperança|Angola|Sagrada Esperança|3.0
+agropecuario_arg|38545|Argentino Agropecuario|Argentina|Agropecuario|3.0
+aguasantasp_bra|45176|Esporte Clube Água Santa (SP)|Brasil|Água Santa|4.0
+aguianegra_bra|19709|Esporte Clube Águia Negra (MS)|Brasil|Águia Negra|4.0
+aguiapa_bra|27642|Águia de Marabá Futebol Clube (PA)|Brasil|Águia|3.0
+ahli_uae|60529|FC Shabab Al-Ahli Dubai|Emirados Árabes Unidos|Shabab Al-Ahli|3.3
+ahrobiznes_ucr|53629|Agrobiznes Volochysk|Ucrânia|Agrobiznes|2.5
+aik_sue|272|AIK Solna|Suécia|AIK|3.3
+aimorers_bra|29501|Clube Esportivo Aimoré (RS)|Brasil|Aimoré|3.0
+airdrieonians_esc|2802|Airdrieonians FC|Escócia|Airdrieonians|3.0
+airforce_tai|55257|Ayutthaya United|Tailândia|Ayutthaya United |4.3
+ajaccio_fr|1147|AC Ajaccio|França|Ajaccio|3.0
+ajax_hol|610|Ajax Amsterdam|Holanda|Ajax|3.3
+akhdoud_sau|0|Al Akhdoud Club|Arábia Saudita|Al-Akhdoud|2.0#id_duplicado
+akishar_tur|19771|Akhisarspor|Turquia|Akhisarspor|3.0
+akron_rus|71985|Akron Togliatti|Rússia|Akron Togliatti|4.3
+akropolis_sue|13427|Akropolis IF|Suécia|Akropolis IF|2.5
+aktobe_caz|10157|FK Aktobe|Cazaquistão|Aktobe|2.8
+akwa_nga|16953|Akwa United|Nigéria|Akwa United|4.0
+al_ahli_ara|18487|Al-Ahli Dschidda|Arábia Saudita|Al-Ahli|3.8
+al_ain_ara|67913|Al-Ain|Arábia Saudita|Al-Ain|4.0
+al_ain_emi|0|?|?|Al Ain|0.0
+al_batin_ara|28597|Al-Batin|Arábia Saudita|Al Batin|4.0
+al_faisaly_ara|28848|Al-Faisaly Harmah|Arábia Saudita|Al-Faisaly|4.3
+al_fateh_ara|27221|Al-Fateh|Arábia Saudita|Al-Fateh|4.3
+al_fayha_ara|50531|Al-Fayha FC|Arábia Saudita|Al-Fayha|4.3
+al_hazem_ara|9131|Al-Hazm|Arábia Saudita|Al-Hazem|4.3
+al_hilal|1114|Al-Hilal Riad|Arábia Saudita|Al-Hilal|3.8
+al_kawkab_ara|61644|Al-Kawkab Club|Arábia Saudita|Al-Kawkab|4.0
+al_khaleej_ara|6070|Al-Khaleej|Arábia Saudita|Al-Khaleej|4.3
+al_nahda_ara|5033|Al-Nahda|Arábia Saudita|Al-Nahda|4.0
+al_najoom_ara|0|Al-Nojoom FC|Arábia Saudita|Al-Najoom|2.5#nome_sem_token_comum
+al_nasr|0|Al-Nasr Benghazi|Líbia|Al-Nasr|2.3#id_duplicado
+al_qadisiya_ara|26069|Al Qadisiyah FC|Arábia Saudita|Al-Qadisiya|2.8
+al_qaisoma_ara|0|?|?|Al-Qaisoma|0.0
+al_raed_ara|22381|Al-Raed|Arábia Saudita|Al-Raed|4.0
+al_shabab_ara|9840|Al-Shabab Riad|Arábia Saudita|Al-Shabab|4.3
+al_shoalah_ara|37372|Al-Shoalah FC|Arábia Saudita|Al-Shoalah|4.0#renomeado_no_site:Al-Shoulla FC
+al_taawon_ara|28844|Al-Taawoun FC|Arábia Saudita|Al-Taawon|2.8
+al_taee_ara|0|?|?|Al-Ta'i|-2.5
+al_wehda_ara|17209|Al-Wahda Mekka|Arábia Saudita|Al-Wehda|4.0
+alacranes_mex|12714|Alacranes de Durango|México|Alacranes|2.5
+alahli_cat|3612|Al-Ahli SC|Qatar|Al Ahli Doha|4.3
+alahly_egi|7|El Ahly Kairo|Egito|Al Ahly|4.3
+alahlytripoli_lib|13504|Al-Ahly Tripoli|Líbia|Al-Ahly Tripoli|5.3
+alajuelense_crc|6478|LD Alajuelense|Costa Rica|Alajuelense|2.8
+alania_rus|75506|Alania Vladikavkaz|Rússia|Alania|2.5
+alansar_leb|2468|Al-Ansar|Líbano|Al-Ansar|2.3
+alanyaspor_tur|11282|Alanyaspor|Turquia|Alanyaspor|3.3
+alashkertyerevan_arm|37914|Alashkert Yerevan|Arménia|Alashkert Yerevan|2.3
+alaves_esp|1108|Deportivo Alavés|Espanha|Alavés|2.8
+albacete_esp|1532|Albacete Balompié|Espanha|Albacete|2.5
+albion_uru|42149|Albion FC|Uruguai|Albion|3.3
+albionrovers_esc|3014|Albion Rovers FC|Escócia|Albion Rovers|4.0
+albânia - Copia (2)|588|FK Dinamo Tirana|Albânia|Dinamo City|3.3
+alcorcon_esp|11596|AD Alcorcón|Espanha|Alcorcón|3.0
+aldiriyah_ara|52358|Al-Diriyah|Arábia Saudita|Al-Diriyah|4.3
+aldosivi_arg|12301|Club Atlético Aldosivi|Argentina|Aldosivi|3.3
+alduhail_cat|26091|Al-Duhail SC|Qatar|Al-Duhail|2.3
+alebrijes_mex|30111|Alebrijes de Oaxaca|México|Oaxaca|2.5
+alecrim_rn|25219|Alecrim Futebol Clube (RN)|Brasil|Alecrim|3.5
+alessandria_ita|2721|US Alessandria Calcio 1912|Itália|Alessandria|2.5
+alexandria_egi|0|?|?|Al-Ittihad|-0.7
+alfonsougarte_per|36900|CD Alfonso Ugarte de Puno|Perú|Alfonso Ugarte|3.5
+alfredo_per|57127|Alfredo Salinas|Perú|Alfredo Salinas|4.0
+alianza_col|22902|Alianza Petrolera|Colômbia|Alianza|3.3
+alianza_els|14078|Alianza FC|El Salvador|Alianza|3.2
+alianza_per|0|Club Alianza Lima|Perú|Alianza Huánuco|2.8#id_duplicado
+alianzaatletico_per|17479|Alianza Atlético Sullana|Perú|Alianza Atlético|3.8
+alianzalima_per|184|Club Alianza Lima|Perú|Alianza Lima|4.3
+alittihad_ara|8023|Al-Ittihad Dschidda|Arábia Saudita|Al-Ittihad|4.3
+aljabalain_ara|68028|Al-Jabalain FC|Arábia Saudita|Al-Jabalain|4.0
+aljazira_emi|59053|Al Jazira Al Hamra Club|Emirados Árabes Unidos|Al Jazira|3.0
+alkholood_ara|91427|Al-Kholood |Arábia Saudita|Al-Kholood|4.3
+alkhor_cat|5381|Al-Khor SC|Qatar|Al-Khor|4.0
+allboys_arg|12100|CA All Boys Buenos Aires|Argentina|All Boys|4.0
+allerheiligen_aut|10281|SV Allerheiligen|Áustria|Allerheiligen|2.5
+almagro_arg|14977|Club Almagro|Argentina|Almagro|3.0
+almerecity_hol|723|Almere City FC|Holanda|Almere City|4.0
+almeria_esp|3302|UD Almería|Espanha|Almería|3.0
+almerrikh_sud|10721|Al Merreikh Omdurman|Ruanda|Al-Merrikh|2.3
+almokawloon_egi|3369|El Mokawloon SC|Egito|Al Mokawloon|3.3
+alnajma|32328|Al-Najma|Arábia Saudita|Al-Najma|3.0
+alnasr_egi|0|?|?|Al Nasr|-1.5
+alnasr_lib|13508|Al-Nasr Benghazi|Líbia|Al-Nasr|2.3
+alnassr_ara|18544|Al-Nasr Riad|Arábia Saudita|Al-Nassr|4.3
+alokhdood_ara|0|Al Akhdoud Club|Arábia Saudita|Al-Okhdood Club|4.0#id_duplicado
+alorobah_ara|0|Al-Orubah|Arábia Saudita|Al-Orobah|4.0#nome_sem_token_comum
+alrayyan_cat|3229|Al-Rayyan SC|Qatar|Al-Rayyan|2.3
+alriyadh_ara|31008|Al-Riad|Arábia Saudita|Al-Riyadh|4.3
+alsad_cat|656|Al-Sadd SC|Qatar|Al-Sadd|2.3
+alsailiya_cat|4630|Al-Sailiya SC|Qatar|Al-Sailiya|4.3
+alshorta_ira|0|?|?|Al Shorta|-1.5
+altay_caz|118378|Altay Oskemen|Cazaquistão|Altay|2.8
+altos_pi|62794|Associacao Atlética de Altos (PI)|Brasil|Altos|3.0
+aluminiumarak_ira|42894|Aluminium Arak FC|Irão|Aluminium Arak|4.3
+alverca_por|2521|FC Alverca|Portugal|Alverca|3.3
+alvorado_arg|12563|CA Alvarado|Argentina|Alvarado|3.0
+alwahda_emi|161|Al-Wahda FC Abu Dhabi|Emirados Árabes Unidos|Al Wahda|2.3
+alwahda_sir|0|?|?|Al-Wahda Damasco|0.0
+alwaysready_bol|42208|Club Always Ready|Bolívia|Always Ready|4.3
+alwehdat_jor|15796|Al-Wehdat|Jordânia|Al-Wehdat|2.3
+alyans_ucr|0|?|?|Alyans|-2.0
+amal_mar|85473|Amal Tiznit|Marrocos|Amal Tiznit |4.3
+amapa_bra|0|?|?|Amapá|0.0
+amarante_por|7789|Amarante FC|Portugal|Amarante|3.0
+amazonas_am|87727|Amazonas FC|Brasil|Amazonas|3.0
+amazoniaindependente_br|94529|Amazônia Independente FC|Brasil|Amazônia Independente|2.0
+amazulu_rsa|9370|AmaZulu FC|África do Sul|AmaZulu FC|3.3
+amedsk_tur|12382|Amed SK|Turquia|Amed SK|4.3
+america_mex|3631|CF América|México|América|3.3
+america_pe|0|?|?|América - PE|0.0
+americacali_col|2352|CD América de Cali|Colômbia|América de Cali|4.3
+americamg_bra|2863|América Futebol Clube (MG)|Brasil|América-MG|3.4
+americano_ma|0|?|?|Americano - MA|0.0
+americanorj_bra|19080|Americano Futebol Clube (RJ)|Brasil|Americano|3.5
+americarj_bra|0|América Futebol Clube (MG)|Brasil|América RJ|2.4#id_duplicado
+americarn|0|?|Brasil|América RN|0.0
+americase_bra|0|América Futebol Clube (MG)|Brasil|América-SE|2.4#id_duplicado
+amiens_fra|1416|Amiens SC|França|Amiens|3.0
+amorebieta_esp|16575|SD Amorebieta|Espanha|Amorebieta|3.0
+amsterdam_hol|2838|AFC Amsterdam|Holanda|AFC Amsterdam|3.0
+amstetten_aut|0|SKU Amstetten|Áustria|SKU Amstetten|4.0#id_duplicado
+anadiafc_por|4747|Anadia FC|Portugal|Anadia|3.0
+ananindeua_bra|0|?|?|Ananindeua|0.0
+anapolina_go|7319|Associação Atlética Anapolina (GO)|Brasil|Anapolina|3.0
+anapolisgo_bra|17568|Anápolis Futebol Clube (GO)|Brasil|Anápolis|3.0
+anderlecht_bel|58|RSC Anderlecht|Bélgica|Anderlecht|2.8
+andijon_uzb|20099|FK Andijon|Uzbequistão|Andijon|2.8
+andira_ac|87722|Andirá EC|Brasil|Andirá|3.0
+andraus_bra|27782|Clube Andraus Brasil (PR)|Brasil|Andraus|2.5
+angers_fr|1420|SCO Angers|França|Angers|2.8
+anif_aut|0|?|?|FC Anif|0.0
+annanathletic_esc|3015|Annan Athletic FC |Escócia|Annan Athletic|4.0
+annecy_fra|30204|FC Annecy|França|Annecy|3.0
+anorthosisfamag_cyp|3899|Anorthosis Famagusta|Chipre|Anorthosis Famagusta|2.3
+antalyspor_tur|589|Antalyaspor|Turquia|Antalyaspor|3.0
+antigua_gua|19006|Antigua GFC|Guatemala|Antigua GFC|2.3
+antofagasta_chi|17222|Club de Deportes Antofagasta|Chile|Antofagasta|2.5
+anzoategui_ven|97642|Academia Anzoátegui FC|Venezuela|Anzoátegui|3.3
+ap_santana|0|?|?|Santana|1.0
+ap_saopaulo|0|FC São Paulo|Brasil|São Paulo - AP|2.3#id_duplicado
+ap_trem|0|?|?|Trem|0.5
+aparecidense_go|25209|AA Aparecidense (GO)|Brasil|Aparecidense|3.0
+apoel_chp|2784|APOEL Nikosia|Chipre|APOEL|2.8
+apollonlarissa_gre|8699|Apollon Larisas|Grécia|Apollon Larisas|4.0
+apollonlemesos_chp|429|Apollon Limassol|Chipre|Apollon Limassol|2.3
+apollonpontou_gre|3392|Apollon Pontou|Grécia|Apollon Pontou|4.0
+apollonsmyrnis_gre|441|Apollon Smyrnis|Grécia|Apollon Smyrnis|4.0
+arabeunido_pan|17522|CD Árabe Unido|Panamá|Árabe Unido|4.3
+aragua_ven|8331|Aragua FC|Venezuela|Aragua|3.0
+araguaiamt_bra|82820|AA Araguaia|Brasil|Araguaia|3.0
+araguaina_to|32639|Araguaína Futebol e Regatas (TO)|Brasil|Araguaína|3.0
+araraterewan_arm|53453|FC Ararat-Armenia|Arménia|Ararat-Armenia|2.3
+araratmoscou_ba_rus|0|?|?|Ararat Moscou|-2.2
+araruamarj_bra|115211|Araruama Futebol Clube|Brasil|Araruama|3.0
+araucariapr_bra|90753|Araucária Esporte Clube (PR)|Brasil|Araucária|3.5
+arbroath_esc|3021|Arbroath FC|Escócia|Arbroath|3.0
+arcahaie_hai|78984|Arcahaie FC|Haiti|Arcahaie|3.0
+arcoleiros_por|56595|ARC Oleiros|Portugal|Oleiros|2.5
+arda_bul|40604|PFC Arda Kardzhali|Bulgária|Arda Kardzhali|4.3
+arema_idn|12971|Arema FC|Indonésia|Arema|3.3
+arezzo_it|4255|SS Arezzo|Itália|Arezzo|3.0
+argentinojnrs_arg|1030|Argentinos Juniors|Argentina|Argentinos Juniors|4.3
+arges_rom|2418|FC Arges Pitesti (ext.)|Roménia|Arges Pitesti|3.5
+aris_gre|605|Aris Thessaloniki|Grécia|Aris |2.8
+arislimassol_chp|10586|Aris Limassol|Chipre|Aris Limassol|4.3
+arka_pl|6107|Arka Gdynia|Polônia|Arka Gdynia|4.0
+armavir_rus|22810|FK Armavir|Rússia|Armavir|3.0
+arminia_ale|10|Arminia Bielefeld|Alemanha|Arminia Bielefeld|4.0
+arouca_por|8024|FC Arouca|Portugal|Arouca|3.3
+arrows_rsa|0|Lamontville Golden Arrows|África do Sul|Lamontville Golden Arrows|5.3#id_duplicado
+arsenal|11|FC Arsenal|Inglaterra|Arsenal|2.3
+arsenal_bie|72822|Arsenal Dzerzhinsk|Bielorrússia|Arsenal Dzerzhinsk|4.3
+arsenal_ucr|9007|Arsenal Kiew|Ucrânia|Arsenal Kiev|2.5
+arsenalsarandi_arg|4673|Arsenal Fútbol Club|Argentina|Arsenal Sarandi|3.0
+arsenaltula_rus|3729|Arsenal Tula|Rússia|Arsenal Tula|4.0
+aruc|7015|ARUC (DF)|Brasil|ARUC|3.0
+asaarapiracaal_bra|0|?|?|ASA|0.0
+asantekotoko_nig|502|Asante Kotoko SC|Gana|Asante Kotoko|2.3
+ascoli_ita|408|Ascoli Calcio|Itália|Ascoli|3.0
+asconcorde_van|68382|AS Concorde FC|Vanuatu|Concorde|3.0
+asecmimosas_cma|3891|ASEC Mimosas|Costa do Marfim|ASEC Mimosas|2.0
+asfa_bkf|0|Cherno More Varna|Bulgária|Cherno More Varna|3.3#id_duplicado
+asmarsa_tun|18792|AS Marsa|Tunísia|AS Marsa|3.3
+asochlef_arl|13364|ASO Chlef|Argélia|ASO Chlef|4.3
+asotoho_con|65118|AS Otôho|Congo|As Otohô|3.0
+assurn|0|?|?|ASSU|0.0
+astana_caz|22220|FC Astana|Cazaquistão|Astana|3.3
+asteras_gre|6676|Asteras Tripolis|Grécia|Asteras Tripolis|4.3
+astonvilla_ing|405|Aston Villa|Inglaterra|Aston Villa|4.3
+atalanta_it|800|Atalanta Bergamo|Itália|Atalanta|2.8
+atenas_uru|132875|Atenas de Tala|Uruguai|Atenas|2.4
+athleticclub_mg|64918|Athletic Club (MG)|Brasil|Athletic|2.9
+atlanta_arg|8057|Club Atlético Atlanta|Argentina|Atlanta|3.0
+atlantaunited_eua|51663|Atlanta United FC|Estados Unidos|Atlanta United|4.3
+atlante_mex|6709|CF Atlante|México|Atlante|3.3
+atlantico_ba|94136|Grapiúna AC|Brasil|Grapiúna|3.0
+atlas_mex|8590|Atlas Guadalajara|México|Atlas|2.8
+atleticclub_and|0|?|?|Atlètic Club|-2.5
+atletico_ac|36960|Atlético Acreano (AC)|Brasil|Atlético Acreano|4.0
+atletico_col|0|Atlético Nacional|Colômbia|Atlético de Cali|2.7#id_duplicado
+atletico_rr|73575|Atlético Roraima Clube (RR)|Brasil|Atlético Roraima |4.5
+atleticoalagoinhas_bra|25229|Alagoinhas Atlético Clube (BA)|Brasil|Atlético Alagoinhas|3.5
+atleticobaleares_esp|18687|Atlético Baleares|Espanha|Atlético Baleares|4.0
+atleticobilbao_esp|621|Athletic Bilbao|Espanha|Athletic Bilbao|4.3
+atleticoce_bra|0|?|Brasil|Atlético-CE|0.0
+atleticocp_por|0|?|?|Atlético Portugal|0.0
+atleticogo_bra|15172|Atlético Clube Goianiense|Brasil|Atlético-GO|5.0
+atleticograu_per|27861|Club Atlético Grau|Perú|Atlético Grau|4.3
+atleticohuila_col|0|CD Atlético Huila|Colômbia|Atlético Huila|4.0#titulo_nao_bate:Independiente Valle del Cauca
+atleticoibirama_bra|0|Clube Atlético Mineiro|Brasil|Atlético de Ibirama|2.8#id_duplicado
+atleticolapaz_mex|100124|Atlético La Paz|México|Atlético La Paz|4.0
+atleticomadrid_esp|13|Atlético Madrid|Espanha|Atlético Madri |2.8
+atleticomg_bra|330|Clube Atlético Mineiro|Brasil|Atlético-MG|3.8
+atleticominero_per|21129|Atletico Minero Matucana|Perú|Atlético Minero|3.5
+atleticomitre_arg|30038|Club Atlético Mitre|Argentina|Mitre|3.0
+atleticomorelia_mex|5623|Club Atlético Morelia|México|Atlético Morelia|4.0
+atleticopalmaflor_bol|78591|Atlético Palmaflor|Bolívia|Atlético Palmaflor|4.0
+atleticopb_bra|0|?|Brasil|Atlético-PB|0.0
+atleticopi|0|Clube Atlético Mineiro|Brasil|Atlético-PI|2.8#id_duplicado
+atleticoporteno_equ|60316|Atlético Porteño|Equador|Atlético Porteño|4.0
+atleticopr_bra|679|Club Athletico Paranaense|Brasil|Athletico-PR|3.8
+atleticorafaela_arg|10233|Atlético de Rafaela|Argentina|Atletico Rafaela|4.0
+atleticosanluiz_mex|40188|Atlético de San Luis|México|San Luis|3.8
+atleticotorino_per|26475|Club Atlético Torino|Perú|Atlético Torino|4.0
+atleticotubarao_sc|23838|Clube Atlético Tubarão (SC)|Brasil|Tubarão|3.0
+atleticotucaman_arg|14554|Club Atlético Tucumán|Argentina|Atlético Tucumán|4.3
+atlfrancanasp_bra|4251|Associação Atlética Francana (SP)|Brasil|Francana|3.0
+atlsantodomingoba_equ|57613|Atlético Santo Domingo|Equador|Atlético Santo Domingo|5.0
+atromitos_gre|3060|Atromitos Athen|Grécia|Atromitos|2.8
+atsvwolfsberg_aut|18140|ATSV Wolfsberg|Áustria|ATSV Wolfsberg|4.0
+atyra_par|100960|Atyrá Fútbol Club|Paraguai|Atyrá|2.5
+atyrau_caz|16198|FK Atyrau|Cazaquistão|Atyrau|2.8
+aucas_equ|6362|SD Aucas|Equador|Aucas|3.3
+auckland_nze|11391|Auckland City FC|Nova Zelândia|Auckland City|2.3
+audax_chi|6363|Audax Italiano|Chile|Audax Italiano|4.3
+audaxrj_bra|35559|Audax Rio de Janeiro EC (RJ)|Brasil|Audax RJ|3.0
+augsburg_ale|167|FC Augsburg|Alemanha|Augsburg|3.3
+austin433_eua|72309|Austin FC|Estados Unidos|Austin FC|3.3
+austriaklagenfurt_aut|28760|SK Austria Klagenfurt|Áustria|Austria Klagenfurt|4.0
+austrialustenau_aut|541|SC Austria Lustenau|Áustria|Austria Lustenau|4.3
+austriasalzburg_aut|11853|SV Austria Salzburg|Áustria|Austria Salzburg|3.5
+austriawien_aut|14|FK Austria Wien|Áustria|Austria Wien|4.3
+auxerre_fr|290|AJ Auxerre|França|Auxerre|2.8
+avai_bra|2035|Avaí FC (SC)|Brasil|Avaí|3.0
+avangard_rus|11122|Avangard Kursk|Rússia|Avangard Kursk |4.0
+avangard_ucr|105819|Avangard Lozova|Ucrânia|Avangard|2.5
+avellino_ita|2331|US Avellino 1912|Itália|Avellino|2.5
+avenida_bra|12777|Esporte Clube Avenida (RS)|Brasil|Avenida|3.0
+aviaswidnik_pol|10768|Avia Swidnik|Polônia|Avia Swidnik|4.0
+avilesindustrial_bol|92885|Avilés Industrial FC|Bolívia|Industrial Avilés|3.9
+avispafukuoka_jap|9597|Avispa Fukuoka|Japão|Avispa Fukuoka|4.3
+avranches_fra|26871|US Avranches|França|Avranches|3.0
+avs_por|110302|Avs Futebol SAD|Portugal|AVS|3.0
+ayacucho_per|21178|Ayacucho FC|Perú|Ayacucho|3.0
+aymoresmg_bra|98872|Sport Club Aymorés|Brasil|Aymorés|3.0
+azalkmaar_hol|1090|AZ Alkmaar|Holanda|AZ Alkmaar|4.3
+azurizpr_bra|85931|Azuriz Futebol Clube (PR)|Brasil|Azuriz|3.0
+b36torshavn_fro|10532|B36 Tórshavn|Ilhas Faroe|B36 Tórshavn|2.3
+backatopola_srb|3137|FK TSC Backa Topola|Sérvia|Bačka Topola|3.5
+badajoz_esp|2923|CD Badajoz|Espanha|Badajoz|3.0
+badalona_esp|6638|FC Badalona|Espanha|Badalona|3.0
+badgleichenberg_aut|27189|TuS Bad Gleichenberg|Áustria|Bad Gleichenberg|3.5
+bage_rs|24903|Guarany Bagé Futebol Clube|Brasil|Bagé|2.5
+bahia|10010|Esporte Clube Bahia|Brasil|Bahia|3.3
+bahiafeira_ba|28707|AD Bahia de Feira (BA)|Brasil|Bahia de Feira|4.0
+balatown_wal|27843|Bala Town FC|País de Gales|Bala Town|2.0
+bali_idn|49425|Bali United FC|Indonésia|Bali United|4.3
+balkany_ucr|49306|Balkany Zorya|Ucrânia|Balkany Zoria|2.5
+ballkani_kos|28082|KF Ballkani|Kosovo|Ballkani|3.3
+baltika_rus|2741|Baltika Kaliningrad|Rússia|Baltika|2.8
+bandeirante_cg_br|0|?|?|Bandeirante - SP|0.0
+bandirmaspor_tur|0|?|?|Bandırmaspor|0.0
+banfield_arg|830|Club Atlético Banfield|Argentina|Banfield|3.3
+bangkok_tai|35380|Bangkok FC|Tailândia|Bangkok|3.0
+bangu_bra|4745|Bangu Atlético Clube (RJ)|Brasil|Bangu|2.9
+banik_cze|377|FC Banik Ostrau|República Checa|Baník Ostrava|4.3
+banyas_uae|4785|FC Baniyas|Emirados Árabes Unidos|Baniyas|3.3
+barakaldo_esp|3708|FC Barakaldo|Espanha|Barakaldo|3.0
+baranovichi_bie|24009|FK Baranovichi|Bielorrússia|Baranovichi|2.8
+barau_nga|132451|Barau Football Club|Nigéria|Barau|3.3
+baraunas_rn|32657|AC Esporte Clube Baraúnas (RN)|Brasil|Baraúnas|3.5
+barbalhace_bra|75584|Barbalha FC (CE)|Brasil|Barbalha|3.0
+barcelona_equ|3523|Barcelona SC Guayaquil|Equador|Barcelona Guayaquil|4.3
+barcelona_esp|131|FC Barcelona|Espanha|Barcelona|3.3
+barcelona_ro|72476|Barcelona Futebol Clube (RO)|Brasil|Barcelona-RO |3.4
+barcelonaba_bra|0|?|Brasil|Barcelona-BA|0.0
+bare_rr|0|?|?|Baré|0.0
+bari_ita|332|SSC Bari|Itália|Bari|2.5
+baritoputera_idn|36633|PS Barito Putera|Indonésia|Barito Putera|3.5
+barnechea_chi|32073|AC Barnechea|Chile|Barnechea|3.0
+barnet_ing|2804|FC Barnet|Inglaterra|Barnet|3.0
+barnsley_ing|349|FC Barnsley|Inglaterra|Barnsley|3.0
+baroka_rsa|30657|Baroka FC|África do Sul|Baroka|3.0
+barra_sc|52519|Barra Futebol Clube (SC)|Brasil|Barra|3.0
+barracascentral_arg|25184|Club Atlético Barracas Central|Argentina|Barracas Central|4.3
+barranquilla_col|18127|Barranquilla FC|Colômbia|Barranquilla|3.0
+barras_pi|31579|Barras Futebol Club (PI)|Brasil|Barras|3.5
+barreiras_ba|8358|Barreiras Esporte Clube (BA)|Brasil|Barreiras Esporte Clube |3.5
+barretos_sp|32812|Barretos Esporte Clube (SP)|Brasil|Barretos|3.5
+barrytown_wal|1115|Barry Town United FC|País de Gales|Barry Town|1.8
+basaksehir_tur|6890|Istanbul Basaksehir FK|Turquia|Istanbul Basaksehir|3.8
+basel_sui|26|FC Basel 1893|Suiça|Basel|3.3
+bastia_fra|595|SC Bastia|França|Bastia|3.0
+basáñez_uru|18079|CA Basáñez|Uruguai|CA Basáñez|3.0
+bataguassums_br|0|?|?|Bataguassu|1.0
+batau_rsa|25239|Batau FC|África do Sul|Batau|3.0
+bateborisov_bie|713|BATE Borisov|Bielorrússia|BATE Borisov|4.3
+batel_pr|4965|Associação Atlética Batel (PR)|Brasil|Batel|2.5
+bavois_sui|8650|FC Bavois|Suiça|FC Bavois|3.0
+bayerleverkusen_ale|15|Bayer 04 Leverkusen|Alemanha|Bayer Leverkusen|3.8
+bayern_ale|27|FC Bayern München|Alemanha|Bayern Munique|4.3
+bayolympic_nze|26275|Wellington Olympic AFC|Nova Zelândia|Olympic|2.7
+beerschot_bel|0|?|?|Beerschot Wilrijk|0.0
+beijingeg_chn|29301|Beijing BSU|China|Beijing BSU|4.0
+beijinggoan_chn|3176|Beijing Sinobo Guoan|China|Beijing Guoan|2.3
+beijingrenhe_chn|0|?|?|Beijing Renhe|0.0
+belavista_bra|93602|Bela Vista|Brasil|Bela Vista-TO|4.0
+belenenses_pt|68608|CF Os Belenenses|Portugal|Belenenses|2.5
+belfort_fra|17131|ASM Belfort|França|Belfort|2.5
+belgrano_arg|2417|CA Belgrano|Argentina|Belgrano|3.3
+belinzona_sui|2047|AC Bellinzona|Suiça|AC Bellinzona|3.0
+bellavista_uru|10679|Club Atlético Bella Vista|Uruguai|CA Bella Vista|4.0
+belojardim_pe|35505|Belo Jardim Futebol Clube (PE)|Brasil|Belo Jardim|4.5
+belshina_bie|3886|Belshina Bobruisk|Bielorrússia|Belshina Bobruisk|4.3
+benaknoun_arl|42517|ES Ben Aknoun|Argélia|ES Ben Aknoun|5.3
+bendel_nga|2979|Bendel Insurance|Nigéria|Bendel|2.8
+benevento_ita|4171|Benevento Calcio|Itália|Benevento|3.0
+benfica_por|294|SL Benfica|Portugal|Benfica|9.9#corrigido_1711
+bengaluru_ind|41030|Bengaluru FC|Índia|Bengaluru|3.3
+benguerdane_tun|30507|Union Sportive de Ben Guerdane|Tunísia|US Ben Guerdane|3.3
+benisuef_egi|57055|Beni Suef Club|Egito|Beni Suef Club|4.0
+berkane_mar|37176|Renaissance de Berkane|Marrocos|RS Berkane|2.8
+berwickrangers_esc|2801|Berwick Rangers FC|Escócia|Berwick Rangers|4.0
+besiktas_tur|114|Besiktas Istanbul|Turquia|Besiktas|2.8
+betimmg_bra|98702|Betim Futebol|Brasil|Betim|3.0
+betis_esp|150|Real Betis Sevilla|Espanha|Real Bétis|3.8
+beziers_fra|10867|AS Béziers|França|Avenir Béziers|3.0
+bhayangkara_idn|53944|Bhayangkara FC|Indonésia|Bhayangkara|3.3
+bidda_cat|69892|Al-Bidda SC|Qatar|Al Bidda|4.0
+bidvest_afs|10680|Bidvest Wits FC|África do Sul|Bidvest Wits|4.0
+binacional_per|41054|Deportivo Binacional|Perú|Binacional|2.5
+biolog_rus|33535|Biolog Novokubansk|Rússia|Biolog Novokubansk|4.0
+birmingham_ing|337|Birmingham City|Inglaterra|Birmingham|2.5
+bisceglie_Ita|22275|AS Bisceglie 1913|Itália|Bisceglie|2.5
+bischofshofen_aut|4436|SK Bischofshofen|Áustria|Bischofshofen|3.0
+bizertin_tun|12717|CA Bizertin|Tunísia|CA Bizertin|3.3
+blackburn_ing|164|Blackburn Rovers|Inglaterra|Blackburn|2.5
+blackleopards_rsa|13487|Black Leopards FC|África do Sul|Black Leopards FC|4.0
+blackpool_ing|1181|FC Blackpool|Inglaterra|Blackpool|3.0
+blackrock_eua|73759|Black Rock FC|Estados Unidos|Black Rock|4.0
+blackstar_sui|10724|FC Black Stars Basel|Suiça|FC Black Stars Basel |5.0
+blansko_cze|46811|FK Blansko|República Checa|Blansko|3.0
+blauweisslinz_aut|2157|FC Blau-Weiß Linz|Áustria|Blau Weiss Linz|5.0
+blooming_bol|8056|Club Blooming|Bolívia|Blooming|5.0#conferido_wikidata_2411
+blumenau_sc|66492|Blumenau Esporte Clube (SC)|Brasil|Blumenau|3.0
+boaesporte_bra|17561|Boa Esporte Clube (MG)|Brasil|Boa Esporte|3.0
+boavista_bra|11266|Boavista Sport Club (RJ)|Brasil|Boavista|3.0
+boavista_por|2503|Boavista Porto FC|Portugal|Boavista|2.9
+bocajunior_se|21845|Sociedade Boca Júnior Futebol Clube (SE)|Brasil|Boca Junior|3.5
+bocajuniors_arg|189|Club Atlético Boca Juniors|Argentina|Boca Juniors|4.3
+bocaunidos_arg|13549|CA Boca Unidos|Argentina|Boca Unidos|4.0
+bochum_ale|80|VfL Bochum|Alemanha|Bochum|2.5
+bodoglimt_nor|501|FK Bodø/Glimt|Noruega|Bodo Glimt|2.8
+bodrumspor_tur|44006|Bodrumspor|Turquia|Bodrumspor|3.0
+bogota_col|20466|Bogotá FC|Colômbia|Bogotá|3.0
+bohemians_cze|715|FC Bohemians Prag 1905|República Checa|Bohemians 1905|3.8
+bohemians_irl|9211|Bohemian FC|Irlanda|Bohemians|5.0#conferido_wikidata_2411
+bolamense_df_bra|83811|Bolamense Futebol Clube|Brasil|Bolamense|3.0
+boldklubben1893_din|947|Boldklubben af 1893|Dinamarca|Boldklubben af 1893|5.0
+bolivar_bol|6878|Bolívar La Paz|Bolívia|Bolívar|2.8
+bologna_it|1025|FC Bologna|Itália|Bologna|3.3
+bolognesi_per|2731|Coronel Bolognesi|Perú|Coronel Bolognesi|4.0
+bolton_ing|355|Bolton Wanderers|Inglaterra|Bolton Wanderers|4.0
+bomsucesso_rj|3972|Bonsucesso Futebol Clube (RJ)|Brasil|Bonsucesso|3.5
+bonnyriggroseba_esc|20603|Bonnyrigg Rose Athletic FC|Escócia|Bonnyrigg Rose|3.5
+borac_bih|3900|FK Borac Banja Luka|Bósnia-Herzegovina|Borac Banja Luka|4.8
+bordeaux_fr|40|FC Girondins Bordeaux|França|Bordeaux|2.5
+borussia_ale|16|Borussia Dortmund|Alemanha|Borussia Dortmund|4.3
+bostonbolts_eua|45635|Boston Bolts|Estados Unidos|Boston Bolts|4.0
+bostonriver_uru|18074|CA Boston River|Uruguai|Boston River|4.3
+botafogopb_bra|17964|Botafogo Futebol Clube (PB)|Brasil|Botafogo PB|3.5
+botafogorj_bra|537|Botafogo de Futebol e Regatas|Brasil|Botafogo|5.0
+botafogosp_bra|9030|Botafogo Futebol Clube (SP)|Brasil|Botafogo SP|3.5
+botev_bul|2531|Botev Plovdiv|Bulgária|Botev Plovdiv|4.3
+botevvratsa_bul|26462|POFK Botev Vratsa|Bulgária|Botev Vratsa|4.3
+botosani_rom|8818|FC Botosani|Roménia|Botosani |3.3
+boulogne_fra|7042|US Boulogne|França|Boulogne|3.0
+bournemouth_ing|989|AFC Bournemouth|Inglaterra|Bournemouth|3.3
+boyaca_col|14649|Boyacá Chicó FC|Colômbia|Boyacá Chicó|4.3
+brabrand_din|5874|Brabrand IF|Dinamarca|Brabrand|2.5
+bradford_ing|1027|Bradford City|Inglaterra|Bradford City|4.0
+bragantino_bra|8793|Red Bull Bragantino|Brasil|RB Bragantino|4.3
+bragantino_pa|0|?|Brasil|Bragantino-PA|0.0
+brage_sue|3362|IK Brage|Suécia|IK Brage|4.0
+brann_nor|1100|SK Brann|Noruega|Brann Bergen|3.3
+brasilfar_rs|38786|Grêmio Atlético Farroupilha (RS)|Brasil|Brasil de Farroupilha|2.5
+brasilia_df_bra|27832|Brasília Futebol Clube (DF)|Brasil|Brasilia|3.5
+brasiliense_bra|3973|Brasiliense Futebol Clube (DF)|Brasil|Brasiliense|3.0
+brasilpelotas_bra|10560|Grêmio Esportivo Brasil (RS)|Brasil|Brasil de Pelotas|2.5
+bravo_svn|0|?|?|Bravo|1.3
+brazosvalley_eua|39144|Virginia Cavalry FC|Estados Unidos|Brazos Valley Cavalry|2.5
+brechincity_esc|3194|Brechin City FC|Escócia|Brechin City|4.0
+breda_hol|132|NAC Breda|Holanda|NAC Breda|4.0
+breidablik_isl|3737|Breidablik Kópavogur|Islândia|Breidablik|2.8
+breitenrain_sui|17574|FC Breitenrain|Suiça|FC Breitenrain|3.0
+brentford_ing|1148|FC Brentford|Inglaterra|Brentford|3.3
+brescia_it|19|Brescia Calcio|Itália|Brescia|2.9
+brest_fr|3911|Stade Brest 29|França|Stade Brestois|3.8
+brighton_ing|1237|Brighton & Hove Albion|Inglaterra|Brighton|5.0
+brisbaneroar_aus|7831|Brisbane Roar|Austrália|Brisbane Roar|2.3
+briska_arl|31757|US Biskra|Argélia|US Biskra|3.3
+bristolcity_eng|698|Bristol City|Inglaterra|Bristol City|4.0
+bristolrovers_ing|2455|Bristol Rovers|Inglaterra|Bristol Rovers|4.0
+brno_cze|5225|FC Zbrojovka Brünn|República Checa|Zbrojovka Brno|4.3
+bromley_ing|8981|FC Bromley|Inglaterra|Bromley|3.0
+brondby_din|206|Bröndby IF|Dinamarca|Bröndby|2.8
+bruck_aut|14601|ASK-BSC Bruck/Leitha|Áustria|Bruck/Leitha|3.0
+brugge_bel|2282|FC Brügge|Bélgica|Club Brugge|3.3
+brujas_chi|76406|Brujas de Salamanca|Chile|Brujas de Salamanca|4.0
+brusquesc_bra|14390|Brusque Futebol Clube (SC)|Brasil|Brusque|3.0
+brühl_sui|13544|SC Brühl SG|Suiça|SC Brühl SG|2.5
+bucaramanga_col|6495|Atlético Bucaramanga|Colômbia|Bucaramanga|2.8
+budapeste_hun|0|?|?|Budapest Honvéd|0.0
+buducnost_mon|4391|Buducnost Podgorica|Montenegro|Buducnost|2.8
+bukovyna_ukr|21903|Bukovyna Chernivtsi|Ucrânia|Bukovyna Chernivtsi|2.3
+bulobulo_bol|92979|San Antonio Bulo|Bolívia|Bulo Bulo|3.8
+bunyodkor_uzb|19401|Bunyodkor Tashkent|Uzbequistão|Bunyodkor|2.8
+burgos_esp|1536|Burgos CF|Espanha|Burgos|3.0
+buriram_tai|25449|Buriram United|Tailândia|Buriram United|2.3
+burnley_ing|1132|FC Burnley|Inglaterra|Burnley|3.0
+bursaspor_tur|20|Bursaspor|Turquia|Bursaspor|3.0
+burton_ing|2963|Burton Albion|Inglaterra|Burton Albion|4.0
+buxoro_uzb|20151|FK Bukhara|Uzbequistão|Buxoro|3.3
+cabastia_fra|0|?|?|Bastia-Borgo|0.0
+cabermejo_bol|92820|Atlético Bermejo|Bolívia|Atlético Bermejo|4.0
+cabofriense_bra|11932|Associação Desportiva Cabofriense (RJ)|Brasil|Cabofriense|3.0
+cacerense_br|0|?|?|Cacerense|1.0
+cachoeiroes_bra|57005|Cachoeiro Futebol Clube (ES)|Brasil|Cachoeiro|3.5
+cacoalense_bra|54241|União Cacoalense (RO)|Brasil|União Cacoalense|4.0
+cadiz_esp|2687|FC Cádiz|Espanha|Cádiz|3.0
+caen_fr|1162|SM Caen|França|Caen|2.5
+caete_br|0|?|?|Caeté|1.0
+cagliari_it|1390|Cagliari Calcio|Itália|Cagliari|3.3
+caicara_pi|97242|Caiçara Esporte Clube|Brasil|Caiçara|3.0
+caldassc_por|4275|Caldas SC|Portugal|Caldas|3.0
+caldense_bra|22736|AA Caldense (MG)|Brasil|Caldense|3.0
+camboriu_sc|22925|Camboriú Futebol Clube (SC)|Brasil|Camboriú|3.0
+cambridge_ing|986|Cambridge United|Inglaterra|Cambridge United|4.0
+cambuur_hol|133|SC Cambuur-Leeuwarden|Holanda|Cambuur|2.8
+cameta_pa|33211|Cametá Sport Club (PA)|Brasil|Cametá|3.5
+campinensepb_bra|1753|Campinense Clube (PB)|Brasil|Campinense|3.0
+canadian_uru|39782|Canadian Soccer Club|Uruguai|Canadian|2.5
+cancunfc_mex|83082|Cancún FC|México|Cancún|3.0
+canoasrs_bra|31501|Canoas Sport Club (RS)|Brasil|Canoas|3.5
+cantolao_per|11247|Academia Deportiva Cantolao|Perú|Academia Cantolao|3.5
+capetown_rsa|2303|Cape Town City FC |África do Sul|Cape Town City|5.0
+capital_df_bra|38023|Capital Clube de Futebol (DF)|Brasil|Capital-DF|3.4
+capitalto_bra|82329|Capital Futebol Clube (TO)|Brasil|Capital-TO|3.4
+capitaopoco_pa|119509|Capitão Poço EC|Brasil|Capitão Poço|4.0
+capivariano_bra|3297|Capivariano Futebol Clube (SP)|Brasil|Capivariano|3.0
+capixabaes|55042|Sport Club Capixaba|Brasil|Capixaba|4.0
+capoise_hai|35263|AS Capoise|Haiti|Capoise|3.0
+cappellen_bel|8427|Royal Cappellen FC|Bélgica|Cappellen|2.5
+carabobo_ven|14682|Carabobo FC|Venezuela|Carabobo|3.3
+caracas_ven|531|Caracas FC|Venezuela|Caracas|3.3
+cardiff_ing|603|Cardiff City|Inglaterra|Cardiff|2.5
+caririce_bra|91101|Cariri Football Club|Brasil|Cariri|3.0
+carlosmannucci_per|19520|Carlos A. Mannucci|Perú|Carlos Mannucci|3.5
+carlosrenaux_sc|73041|Clube Atletico Carlos Renaux|Brasil|Carlos Renaux|4.0
+carpi_ita|4102|Carpi FC 1909|Itália|Carpi|3.0
+carrarese_ita|4159|Carrarese Calcio 1908|Itália|Carrarese|2.5
+cartagena_esp|7077|FC Cartagena |Espanha|Cartagena|3.0
+caruarucity_pe|94135|Caruaru City SC|Brasil|Caruaru City|2.0
+casapio_pt|3268|Casa Pia AC|Portugal|Casa Pia|2.3
+cascavel_pr|28621|Futebol Clube Cascavel (PR)|Brasil|Cascavel|3.0
+castanhalpa_bra|20799|Castanhal Esporte Clube (PA)|Brasil|Castanhal|3.0
+castellon_esp|2502|CD Castellón|Espanha|Castellón|3.0
+catanduvasp_br|0|?|?|Catanduva|1.0
+catania_ita|1627|Catania Calcio|Itália|Catania|3.0
+catanzaro_ita|4097|US Catanzaro|Itália|Catanzaro|3.0
+caucaiace_bra|25115|Caucaia Esporte Clube (CE)|Brasil|Caucaia|3.0
+cavalry_can|67000|Cavalry FC|Canadá|Cavalry|3.3
+cavese_ita|115557|US Cavese|Itália|Cavese|3.0
+caxias|0|?|Brasil|Caxias|0.0
+caxiasc_bra|18796|Caxias Futebol Clube (SC)|Brasil|Caxias SC|3.0
+caykur_tur|126|Caykur Rizespor|Turquia|Çaykur Rizespor|4.3
+ceara_bra|2029|Ceará Sporting Club|Brasil|Ceará|3.0
+ceilandia|12279|Ceilândia Esporte Clube (DF)|Brasil|Ceilândia|3.0
+celje_elv|710|NK Celje|Eslovénia|NK Celje|2.3
+celtadevigo_esp|940|Celta Vigo|Espanha|Celta de Vigo|4.3
+central_bra|0|?|?|Central|-2.2
+central_trt|0|?|?|Central FC|0.8
+centralcordoba_arg|31284|Club Atlético Central Córdoba (SdE)|Argentina|Central Córdoba|3.8
+centralespanol_uru|10960|Central Español|Uruguai|Central Español|4.3
+centrooeste_go|0|?|?|Centro Oeste SAF|0.0
+ceoal_bra|0|?|?|CEO|0.0
+ceramicacleopatra_egi|57439|Cleopatra FC|Egito|Cleopatra FC|3.3
+cerclebrugge_bel|520|Cercle Brügge|Bélgica|Cercle Brugge|4.3
+cerezoosaka_jap|1022|Cerezo Osaka|Japão|Cerezo Osaka|4.3
+cerrito_uru|18077|CS Cerrito|Uruguai|Cerrito|3.0
+cerro_par|1214|Club Cerro Porteño|Paraguai|Cerro|2.8
+cerrolargo_uru|20189|Cerro Largo FC|Uruguai|Cerro Largo|4.3
+cerroporteno_par|1214|Club Cerro Porteño|Paraguai|Cerro Porteño|4.3
+cesarvallejo_per|6889|Universidad César Vallejo|Perú|U. César Vallejo|3.5
+cesena_ita|1429|Cesena FC|Itália|Cesena|3.0
+ceske_cze|1321|SK Dynamo Ceske Budejovice|República Checa|Dynamo České|3.5
+ceuta_esp|8568|AD Ceuta|Espanha|Ceuta|3.0
+cfarmacenenses_por|0|CF Os Belenenses|Portugal|CF Os Belenenses|4.0#id_duplicado
+cfrcluj_rom|7769|CFR Cluj|Roménia|CFR Cluj|4.3
+chacaritajrs_arg|2154|CA Chacarita Juniors|Argentina|Chacarita Juniors|4.0
+chacaritasba_equ|63587|Chacaritas FC|Equador|Chacaritas|3.0
+chainat_tai|34292|Chainat Hornbill FC|Tailândia|Chainat Hornbill|4.0
+cham_sui|5504|SC Cham|Suiça|SC Cham|3.0
+chambly_fra|35012|FC Chambly|França|Chambly|3.0
+chapada_mt|137868|Chapada Futebol Clube|Brasil|Chapada|3.0
+chapecoense_bra|17776|Chapecoense|Brasil|Chapecoense|3.3
+charleroi_bel|172|RSC Charleroi|Bélgica|Charleroi|2.8
+charleston433_eua|4115|Charleston Battery|Estados Unidos|Charleston|2.5
+charlotte433_eua|78435|Charlotte FC|Estados Unidos|Charlotte FC|3.3
+charlotteeagles_eua|4303|Charlotte Eagles|Estados Unidos|Charlotte Eagles|4.0
+charlotteindependence433_eua|46717|Charlotte Independence|Estados Unidos|Charlotte Independence|4.0
+charlton_eng|358|Charlton Athletic|Inglaterra|Charlton Athletic|4.0
+chaves_por|3325|GD Chaves|Portugal|Chaves|2.5
+chayka_rus|36972|Chaika Peschanokopskoe|Rússia|Chaika|2.5
+chelsea|631|FC Chelsea|Inglaterra|Chelsea|2.3
+cheltenham_ing|3371|Cheltenham Town|Inglaterra|Cheltenham Town|4.0
+chelyabinsk _rus|23110|FK Chelyabinsk|Rússia|Chelyabinsk|2.5
+chengdu_chn|65791|Chengdu Better City|China|Chengdu Rongcheng|2.3
+cherkashna_ucr|33179|OPFK Cherkashchyna|Ucrânia|Cherkashchyna|2.5
+chernigiv_ucr|0|?|?|Chernihiv|0.0
+chernomorets_rus|5287|Chernomorets Novorossijsk|Rússia|Chernomorets|2.4
+chernovarna_bul|967|Cherno More Varna|Bulgária|Cherno More|3.8
+chertanovo_rus|43502|Chertanovo Moskau|Rússia|Chertanovo|2.5
+chesterfield_ing|1219|FC Chesterfield|Inglaterra|Chesterfield|3.0
+chiangmai_tai|0|?|?|Chiang Mai|0.0
+chiangrai_tai|6759|Singha Chiangrai United|Tailândia|Singha Chiangrai United|5.3
+chiasso_sui|510|FC Chiasso|Suiça|FC Chiasso|3.0
+chicago433_eua|432|Chicago Fire FC|Estados Unidos|Chicago Fire|4.3
+chievoverona_it|862|Chievo Verona|Itália|Chievo Verona|4.0
+chimbarongo_chi|79114|Chimbarongo FC|Chile|Chimbarongo|3.0
+chindia_rom|12680|AFC Chindia Targoviste|Roménia|AFC Chindia|2.5
+chippa_rsa|31283|Chippa United|África do Sul|Chippa United|4.3
+chita_rus|12049|FK Chita|Rússia|Chita|3.0
+chojniczanka_pol|28887|Chojniczanka Chojnice|Polônia|Chojniczanka|2.5
+chonburi_tai|12533|Chonburi FC|Tailândia|Chonburi|3.3
+chongqinglifan_chn|99249|Chongqing Tongliang Dragon|China|Chongqing Tonglianglong|4.3
+chornomorets_ucr|6992|Chornomorets Odessa|Ucrânia|Chornomorets|2.8
+chrobry_pol|8377|Chrobry Glogow|Polônia|Chrobry Głogów|2.5
+chrudim_cze|7805|MFK Chrudim|República Checa|MFK Chrudim|4.0
+châteauroux_fra|1175|LB Châteauroux|França|Châteauroux|2.5
+cianorte_pr|16837|Cianorte Futebol Clube (PR)|Brasil|Cianorte|3.0
+cibalia_cro|314|HNK Cibalia Vinkovci|Croácia|Cibalia Vinkovci|3.5
+cibao_rdo|47345|Cibao FC|República Dominicana|Cibao|3.3
+ciclon_bol|30039|Club Ciclón de Tarija|Bolívia|Ciclón|2.5
+cienciano_per|2729|Club Cienciano|Perú|Cienciano|3.3
+cincinnati433_eua|51772|FC Cincinnati|Estados Unidos|FC Cincinnati|3.3
+ciney_bel|18764|RUW Ciney|Bélgica|Ciney|2.5
+cittadella_ita|4084|AS Cittadella|Itália|Cittadella|3.0
+clanjuvenil_equ|0|?|?|Clan Juvenil|0.0
+clermont_fr|3524|Clermont Foot 63|França|Clermont|5.0#conferido_wikidata_2411
+cliper_br|0|?|?|Cliper|0.5
+clubabb_bol|0|?|?|Club A.B.B.|0.0
+clubafricain_tun|819|Club Africain Tunis|Tunísia|Club Africain|3.3
+clubaurora_bol|12621|Club Aurora|Bolívia|Aurora|3.3
+clubdestroyers_bol|14595|Club Destroyers|Bolívia|Destroyers|3.0
+clubjuanpablo_per|0|?|?|Club Juan Pablo II|0.0
+clyde_esc|2575|Clyde FC|Escócia|Clyde|3.0
+cnaps_mad|0|?|?|CNaPS Sport|1.0
+cobreloa_chi|9103|Deportes Cobreloa|Chile|Cobreloa|3.0
+cobresal_chi|17482|CD Cobresal|Chile|Cobresal|3.3
+coimbramg_bra|27323|Coimbra Esporte Clube Ltda (MG)|Brasil|Coimbra|2.5
+coimbroes_por|24257|SC Coimbrões|Portugal|Coimbrões|3.0
+colatina_bra|87798|Pinheiros FC|Brasil|Pinheiros Futebol Clube|3.0
+colchagua_chi|24425|Colchagua Club de Deportes|Chile|Colchagua|3.0
+colina_chi|71953|AC Colina|Chile|Colina|3.0
+colocolo_ba|0|?|?|Colo Colo - BA|-1.3
+colocolo_chi|2433|CSD Colo Colo|Chile|Colo-Colo|3.8
+colon_arg|1070|Club Atlético Colón|Argentina|Colón|3.0
+coloradocaieirassp_br|98873|Colorado Caieiras Futebol Clube|Brasil|Colorado Caieiras|2.0
+coloradorapids433_eua|1247|Colorado Rapids|Estados Unidos|Colorado Rapids|4.3
+columbuscrew_eua|813|Columbus Crew SC|Estados Unidos|Columbus Crew|4.3
+comercial_pi|0|?|?|Comercial - PI|0.0
+comercial_sp|0|?|?|Comercial - SP|0.0
+comerciantes_per|88406|FC Comerciantes Loreto|Perú|Comerciantes|3.0
+como_ita|1047|Como 1907|Itália|Como|2.8
+comunicaciones_gua|9709|Comunicaciones FC|Guatemala|Comunicaciones|3.3
+concarnoise_fra|21688|US Concarneau|França|Concarneau|3.0
+concordiasc_bra|0|?|?|Concórdia|-2.5
+confianca_se|3280|Associação Desportiva Confiança (SE)|Brasil|Confiança|3.0
+confiaçapb_br|0|?|?|Confiança - PB|0.0
+connahsquay_wal|22499|Connah's Quay Nomads FC|País de Gales|Connah's Quay|2.8
+conquistafc_ba|31994|Camaçari Futebol Clube (BA)|Brasil|Camaçari|3.5
+constantine_arg|0|?|?|CS Constantine|-1.7
+copenhague_din|190|FC Kopenhagen|Dinamarca|Copenhague|3.3
+coquimbounido_chi|11004|Coquimbo Unido|Chile|Coquimbo Unido|4.3
+cordino_ma|71210|Cordino Esporte Clube|Brasil|Cordino|3.0
+cordoba_esp|993|FC Córdoba|Espanha|Córdoba|3.0
+corinthians_bra|199|Corinthians São Paulo|Brasil|Corinthians|3.3
+corintians_rn|0|?|?|Corintians - RN|0.0
+corissaba_pi|96020|Associação Atlética Corisabbá|Brasil|Corisabbá|3.0
+coritiba_bra|776|Coritiba FC|Brasil|Coritiba|3.3
+cork_irl|0|?|?|Beroe Stara Zagora|-0.5
+corpuschristi_eua|80095|Corpus Christi FC|Estados Unidos|Corpus Christi|4.0
+correcaminos_mex|13354|Correcaminos de la UAT|México|Correcaminos|2.5
+cortulua_col|0|?|?|Cortuluá|0.0
+corum_tur|37951|Corum FK|Turquia|Çorum|2.8
+corumbaense_ms|7096|Corumbaense Futebol Clube (MS)|Brasil|Corumbaense|3.5
+coruripe_al|12600|AA Coruripe (AL)|Brasil|Coruripe|3.5
+coruxo_esp|13227|FC Coruxo|Espanha|Coruxo|3.0
+corvinul_rom|41061|CS Hunedoara|Roménia|Corvinul Hunedoara|4.3
+cosenza_ita|4031|Cosenza Calcio|Itália|Cosenza|3.0
+costadosol_moc|26743|CD Costa do Sol|Moçambique|Costa do Sol|2.0
+costarica_bra|77648|Costa Rica Esporte Clube (MS)|Brasil|Costa Rica-MS|4.5
+cotonsport_cam|4675|Cotonsport de Garoua|Camarões|Coton Sport|2.5
+covapiedade_por|25817|CD Cova Piedade|Portugal|Cova da Piedade|4.0
+coventry_ing|990|Coventry City|Inglaterra|Coventry|2.8
+coverangers_esc|8933|Cove Rangers FC|Escócia|Cove Rangers|4.0
+covilha_por|10140|SC Covilha|Portugal|Covilhã|3.0
+cowdenbeath_esc|3027|Cowdenbeath FC|Escócia|Cowdenbeath|3.0
+coxim_bra|96404|Coxim Atlético Clube|Brasil|Coxim|3.0
+coxyde_bel|24279|KVV Coxyde|Bélgica|Coxyde|2.5
+coyotestlaxcala|42781|Tlaxcala FC|México|Tlaxcala|2.0
+cracgo_bra|12602|Clube Recreativo e Atlético Catalano (GO)|Brasil|CRAC|2.9
+craiova_rom|40812|Universitatea Craiova|Roménia|CSU Craiova|2.8
+crateus_ce|25295|Crateús Esporte Clube (CE)|Brasil|Crateús|3.0
+crato_ce|27418|Crato Esporte Clube (CE)|Brasil|Crato|3.0
+crb_bra|11449|Clube de Regatas Brasil (AL)|Brasil|CRB|3.0
+crbelouizdad_arl|13365|CR Belouizdad|Argélia|CR Belouizdad|3.3
+cremonese_ita|2239|US Cremonese|Itália|Cremonese|3.0
+criciuma_bra|7178|Criciúma Esporte Clube|Brasil|Criciúma|3.0
+cristal_ap|123477|Clube Atlético Cristal|Brasil|Cristal|3.0
+croatiazmijavci_cro|22558|NK Croatia Zmijavci|Croácia|Croatia Zmijavci|4.0
+crotone_ita|4083|FC Crotone|Itália|Crotone|3.0
+cruzazul_mex|3711|CD Cruz Azul|México|Cruz Azul|4.3
+cruzeiro_al|96022|Esporte Clube Cruzeiro (AL)|Brasil|Cruzeiro-AL|3.5
+cruzeiro_bra|609|EC Cruzeiro Belo Horizonte|Brasil|Cruzeiro|3.3
+cruzeiropb_bra|0|?|?|Cruzeiro - PB|0.0
+crystalpalace_ing|873|Crystal Palace|Inglaterra|Crystal Palace|4.3
+csa_bra|0|?|?|CSA|-2.5
+cseal_bra|52513|Clube Sociedade Esportiva (AL)|Brasil|CSE|3.0
+csikszereda_rom|0|?|?|Csikszereda|0.0
+cska1948_bul|61955|CSKA 1948|Bulgária|CSKA 1948|4.3
+cskamoscow_rus|2410|ZSKA Moskau|Rússia|CSKA Moscow|2.8
+cskasofia_bul|208|ZSKA Sofia|Bulgária|CSKA Sofia|4.3
+cucuta_col|13379|Cúcuta Deportivo|Colômbia|Cúcuta Deportivo|4.3
+cuiaba_bra|28022|Cuiabá EC (MT)|Brasil|Cuiabá|3.0
+cukaricki_srb|6621|FK Cukaricki|Sérvia|Čukarički|2.8
+cultural_per|54478|Cultural Santa Rosa|Perú|Cultural Santa Rosa|5.3
+cumbaya_equ|41301|Cumbayá FC|Equador|Cumbayá|3.0
+curicounido_chi|19027|CDP Curicó Unido|Chile|Curicó Unido|4.0
+cuscofcba_per|28999|Cusco FC|Perú|Cusco|3.3
+cutiasap_br|0|?|?|Cutias - AP|0.0
+dacdunajskastreda_slk|4529|DAC Dunajska Streda|Eslováquia|Dunajská Streda|1.8
+daegu_cor|6504|Daegu FC|Coreia do Sul|Daegu|3.0
+dalianyifang_chn|98080|Dalian Duxing|China|Dalian Yingbo|4.3
+dalkurd_sue|23302|Dalkurd FF|Suécia|Dalkurd FF|2.5
+dallas433_eua|8816|FC Dallas|Estados Unidos|FC Dallas|3.3
+damacfc_ara|50532|Damac FC|Arábia Saudita|Damac FC|3.0
+danubio_uru|1306|Danubio FC|Uruguai|Danubio|3.3
+darmstadt98_ale|105|SV Darmstadt 98|Alemanha|Darmstadt 98|3.5
+dbkl_may|14320|Brunei DPMM FC|Malásia|Brunei DPMM FC|2.3
+dconcepcion_chi|14604|Deportes Concepción|Chile|D. Concepción|2.8
+dcunited433_eua|0|?|?|DC United|-1.5
+debrecen_hun|136496|MGM Debrecen|Hungria|Debrecen|2.4
+decisaope_bra|76155|SE Decisão Futebol Clube|Brasil|Decisão|3.0
+defenceforce_trt|8622|Defence Force|Trinidad e Tobago|Defence Force|2.0
+defensayjusticia_ar|2402|Defensa y Justicia|Argentina|Defensa y Justicia|4.3
+defensor_per|51896|Defensor La Bocana|Perú|Defensor La Bocana|4.0
+defensor_uru|2619|Defensor SC|Uruguai|Defensor Sporting|3.3
+defensoresdebelgrano_arg|0|Defensores de Belgrano|Argentina|Defensores Belgrano|4.0#id_duplicado
+degerfors_sue|3641|Degerfors IF|Suécia|Degerfors IF|2.8
+degraafschap_hol|642|De Graafschap Doetinchem|Holanda|De Graafschap|2.5
+deinze_bel|2321|KMSK Deinze|Bélgica|Deinze|2.5
+delfin_equ|19304|Delfín SC|Equador|Delfín|3.3
+democratasl_bra|0|EC Democrata (MG)|Brasil|Democrata SL|3.0#id_duplicado
+denbosch_hol|404|FC Den Bosch|Holanda|Den Bosch|4.0
+dender_bel|0|?|?|Dender|-2.1
+dep_guadalajara_mex|6711|Deportivo Guadalajara|México|Guadalajara|2.8
+depalianca_al|0|?|?|Desportivo Aliança|-2.5
+depgarcilaso_ba_per|76945|Deportivo Garcilaso|Perú|Deportivo Garcilaso|4.3
+deplaguaira_ven|26468|Deportivo La Guaira|Venezuela|Deportivo La Guaira|4.3
+depllacuabambaba_per|78641|Deportivo Llacuabamba|Perú|Deportivo Llacuabamba|4.0
+depmaldonado_uru|18075|CD Maldonado|Uruguai|Deportivo Maldonado|4.3
+depmoquegua_per|0|UCV Moquegua|Perú|Deportivo Moquegua |4.3#id_duplicado
+deportesconcepcion_chi|0|Deportes Concepción|Chile|Deportes Concepción|4.3#id_duplicado
+deportesiquique_chi|18076|Club Deportes Iquique|Chile|Deportes Iquique|4.0
+deportesquindio_col|2351|Deportes Quindío|Colômbia|Deportes Quíndio|4.0
+deportestolima_col|10503|Deportes Tolima|Colômbia|Deportes Tolima|4.3
+deportivaaracajuse_br|122240|Desportiva Aracaju |Brasil|Desportiva Aracaju|2.0
+deportivocaaguazu_par|0|?|?|Deportivo Caaguazú|-2.2
+deportivocali_col|9961|Deportivo Cali|Colômbia|Deportivo Cali|4.3
+deportivocapiata_par|28609|Deportivo Capiatá|Paraguai|Deportivo Capiatá|4.0
+deportivocoopsol_per|17965|Deportivo Coopsol|Perú|Deportivo Coopsol|4.0
+deportivocuenca_equ|8781|Deportivo Cuenca|Equador|Deportivo Cuenca|4.3
+deportivohualgayoc_per|57819|Deportivo Hualgayoc|Perú|Deportivo Hualgayoc|4.0
+deportivolacoruna_esp|897|Deportivo La Coruna |Espanha|La Coruña|2.8
+deportivolara_ven|25380|Deportivo Lara|Venezuela|Deportivo Lara|4.0
+deportivoliberacion_par|0|?|?|Deportivo Liberación|-2.0
+deportivomiranda_ven|29750|Deportivo Petare FC|Venezuela|Deportivo Miranda|4.0
+deportivopasto_col|10090|Deportivo Pasto|Colômbia|Deportivo Pasto|4.3
+deportivopereira_col|9811|Deportivo Pereira|Colômbia|Deportivo Pereira|4.3
+deportivoriestra_arg|19775|CD Riestra|Argentina|Deportivo Riestra|4.3
+deportivosantani_par|29423|CD Santaní|Paraguai|Deportivo Santaní|3.0
+deportivosapri_cos|4720|Deportivo Saprissa|Costa Rica|Deportivo Saprissa|2.3
+deptachira_ven|13297|Deportivo Táchira|Venezuela|Deportivo Táchira|4.3
+derby_ing|22|Derby County|Inglaterra|Derby County|4.0
+derry_irl|920|Derry City|Irlanda|Derry City|2.3
+desna_ucr|16239|Desna Chernigiv|Ucrânia|Desna|2.5
+desportiva_pb|87812|AD Guarabira|Brasil|Desportiva Guarabira|3.0
+desportivaferroviaria_es|22013|Desportiva Ferroviária (ES)|Brasil|Desportiva Ferroviária |4.5
+desportivobrasil_sp|17300|Desportivo Brasil Ltda (SP)|Brasil|Desportivo Brasil|4.0
+dessel_bel|1910|KFC Dessel Sport|Bélgica|Dessel Sport|2.5
+detroit433_eua|38647|Detroit City FC|Estados Unidos|Detroit City|4.0
+dewaunited_idn|72710|Dewa United FC|Indonésia|Dewa United Banten|5.3
+diaraf_sen|0|?|?|ASC Diaraf|0.0
+difaa_mar|14462|Difaâ El Jadida|Marrocos|Difaâ El Jadidi|2.8
+dijon_fr|2969|Dijon FCO|França|Dijon|2.5
+dimensao_al|85386|Associação Atlética Dimensão Saúde (AL)|Brasil|Dimensão Saúde|4.0
+dinamo_rom|102149|CS Dinamo Bucuresti|Roménia|Dinamo Bucuresti|3.5
+dinamo_srb|11043|FK Dinamo Vranje|Sérvia|Dinamo Vranje|4.0
+dinamo_uzb|0|?|?|Dinamo|-1.7
+dinamoauto_mol|38921|FC Dinamo-Auto Tiraspol|Moldávia|Dinamo-Auto|3.5
+dinamobryansk_rus|11121|Dinamo Bryansk|Rússia|Dinamo Bryansk|4.0
+dinamokiev_ucr|338|Dynamo Kiew|Ucrânia|Dinamo Kiev|4.3
+dinamomakhachkala_rus|75231|FK Makhachkala|Rússia|Dinamo Makhachkala|4.3
+dinamominsk_bie|1180|Dinamo Minsk|Bielorrússia|Dinamo Minsk|4.3
+dinamostavropol_rus|12045|Dinamo Stavropol|Rússia|Dinamo Stavropol|4.0
+dinamotbilisi_geo|663|Dinamo Tiflis|Geórgia|Dinamo Tbilisi|2.3
+dinamozagreb_cro|419|GNK Dinamo Zagreb|Croácia|Dinamo Zagreb |3.8
+djurgardens_sue|1044|Djurgardens IF|Suécia|Djurgardens IF|2.3
+dneprmogilev_bie|73273|Dnyapro Mogilev|Bielorrússia|Dnyapro Mogilev|4.0
+dnipro1_ucr|60551|SK Dnipro-1|Ucrânia|Dnipro-1|3.0
+dobanovici_srb|0|?|?|Budućnost Dobanovici|0.0
+docemelba_bra|83618|Doce Mel EC|Brasil|Doce Mel|4.0
+dolgoprudny_rus|99200|Kosmos Dolgoprudnyi|Rússia|Dolgoprudnyi|2.5#renomeado_no_site:Kosmos Khimki
+domaunited_nga|102773|Doma United|Nigéria|Doma United|4.3
+domboscomt|36604|Clube Esportivo Dom Bosco (MT)|Brasil|Dom Bosco|4.0
+domzale_svn|0|?|?|Domžale|1.0
+doncaster_ing|2454|Doncaster Rovers|Inglaterra|Doncaster Rovers|4.0
+dorados_mex|10091|Dorados de Sinaloa|México|Dorados Sinaloa|4.0
+dordrecht_hol|1455|FC Dordrecht|Holanda|Dordrecht|3.0
+dorense_bra|56342|Dorense Futebol Clube (SE)|Brasil|Dorense|3.0
+dornbirn_aut|7448|FC Dornbirn|Áustria|Dornbirn|3.0
+dourados_ms|88545|Dourados AC|Brasil|Dourados|3.0
+doxadramas_gre|3706|Doxa Dramas|Grécia|Doxa Dramas|4.0
+dpaves_por|3336|Desportivo Aves|Portugal|Desportivo Aves|4.0
+drassburg_aut|0|?|?|Draßburg|0.0
+druzhba_rus|12048|Druzhba Maikop|Rússia|Druzhba Maikop|4.0
+dsc_aut|10979|Deutschlandsberger SC|Áustria|Deutschlandsberger|3.0
+dubocica_srb|42813|FK Dubocica Leskovac|Sérvia|Dubocica|2.5
+dugopolje_cro|11148|NK Dugopolje|Croácia|Dugopolje|3.0
+duisburg_ale|52|MSV Duisburg|Alemanha|Duisburg|2.5
+dukla_cze|450|FK Dukla Prag|República Checa|Dukla Praha|2.5
+dumbarton_esc|3023|Dumbarton FC|Escócia|Dumbarton|3.0
+dunav_bul|19780|FK Dunav Ruse|Bulgária|Dunav|2.8
+dundalk_irl|6066|Dundalk FC|Irlanda|Dundalk|3.3
+dundee_esc|511|Dundee FC|Escócia|Dundee FC|3.3
+dundeeunited_esc|1519|Dundee United FC|Escócia|Dundee United|4.3
+dunkerque_fra|9202|USL Dunkerque|França|Dunkerque|2.5
+duquedecaxias_rj|15656|Duque de Caxias Futebol Clube (RJ)|Brasil|Duque de Caxias|4.5
+dvtk_hun|9241|Diósgyőri VTK|Hungria|Diósgyőri VTK|4.0
+dynamo_rus|0|?|?|Dynamo Moscow|0.0
+dynamobrest_bie|6131|Dynamo Brest|Bielorrússia|Dynamo Brest|4.3
+dynamodresden_ale|129|SG Dynamo Dresden|Alemanha|Dynamo Dresden|3.5
+dynamos_zim|2052|Dynamos FC Harare|Zimbabué|Dynamos|3.0
+eastern_hk|15974|Eastern SC|Hong Kong|Eastern SC|3.3
+eastfife_esc|3024|East Fife FC|Escócia|East Fife|4.0
+ebreichsdorf_aut|18519|ASK Ebreichsdorf|Áustria|Ebreichsdorf|2.5
+ecdemocrata_mg|3364|EC Democrata (MG)|Brasil|Democrata GV|3.0
+ecsaobernardosp_bra|40195|Esporte Clube Sao Bernardo (SP)|Brasil|EC São Bernardo|5.0
+ecussp_br|0|?|?|Ecus|0.0
+edinburghcity_esc|12886|Edinburgh City FC|Escócia|Edinburgh City|4.0
+eibar_esp|1533|SD Eibar|Espanha|Eibar|3.0
+eindhoven_hol|3892|FC Eindhoven|Holanda|Eindhoven|3.0
+eintrachtbraunschweig_ale|23|Eintracht Braunschweig|Alemanha|Braunschweig|2.5
+elbiar_arl|56165|JS El Biar|Argélia|JS El Biar|4.3
+elche_esp|1531|FC Elche|Espanha|Elche|3.3
+eldakhlia_egi|0|?|?|El Dakhleya|0.0
+eldense_esp|12567|CD Eldense|Espanha|Eldense|3.0
+elfsborg_sue|1101|IF Elfsborg Boras|Suécia|IF Elfsborg|4.3
+elgaish_egi|0|?|?|El Gaish|0.0
+elgincity_esc|3028|Elgin City FC|Escócia|Elgin City|4.0
+elgouna_egi|20572|El Gouna FC|Egito|El Gouna|3.3
+elhoudoud_egi|12093|Harras El Hodoud|Egito|Haras El Hodoud|2.5
+elmasry_egi|9094|El Masry SC|Egito|Al Masry|3.3
+elnacional_equ|1143|CD El Nacional|Equador|El Nacional|3.0
+elpaso433_eua|67375|El Paso Locomotive FC|Estados Unidos|El Paso|2.5
+eltanquesisley_uru|18078|El Tanque Sisley|Uruguai|El Tanque Sisley|4.0
+elversberg_ale|0|?|?|Elversberg|0.0
+emelec_equ|4561|CS Emelec|Equador|Emelec|2.8
+empoli_it|749|FC Empoli|Itália|Empoli|3.0
+enegu_nga|0|?|?|Enugu Rangers|0.0
+energiecottbus_ale|25|FC Energie Cottbus|Alemanha|Energie Cottbus|4.0
+engordany_and|26326|UE Engordany|Andorra|Engordany|2.5
+enppiclub_egi|9218|Enppi SC|Egito|ENPPI|3.3
+enriquehapp_bol|85385|CD Enrique Happ|Bolívia|Enrique Happ|4.0
+envigado_col|7136|Envigado FC|Colômbia|Envigado|3.0
+enyimba_nig|645|Enyimba Aba|Nigéria|Enyimba|2.8
+epicentr_ucr|84122|Epicentr Dunaivtsi|Ucrânia|Epicentr|2.8
+erakor_van|18407|Erakor Golden Star|Vanuatu|Erakor Golden Star|5.0
+ergotelis_gre|5220|GS Ergotelis|Grécia|Ergotelis|3.0
+erzgebirgeaue_ale|94|FC Erzgebirge Aue|Alemanha|Erzgebirge Aue|4.0
+esbjerg_din|3426|Esbjerg fB|Dinamarca|Esbjerg fB|4.0
+escuelamacul_chi|0|?|?|Escuela Macul|0.0
+espanyol_esp|714|Espanyol Barcelona|Espanha|Espanyol|2.8
+esporte_pb|0|?|?|Esporte|0.0
+esportivors_bra|0|?|?|Esportivo|0.0
+essetif_arl|18272|ES Sétif|Argélia|ES Sétif|4.3
+estacioncentral_chi|0|?|?|Estación Central|-2.5
+estanciano_se|52840|Estanciano Esporte Clube (SE)|Brasil|Estanciano|3.0
+esteghlal_irn|0|?|?|Esteghlal|-1.7
+esteghlalkhuz_iri|40472|Esteghlal Khuzestan|Irão|Esteghlal Khuzestan|2.3
+estoril_por|0|?|?|Estoril|0.0
+estrelaamadora_por|0|?|?|Estrela Amadora|0.0
+estreladonorte_es|10426|Estrela do Norte Futebol Clube (ES)|Brasil|Estrela do Norte|4.5
+estrelavermelha_ser|96316|Crvena Zvezda Pavlis|Sérvia|Crvena Zvezda|3.5
+estudiantes_ar|288|Estudiantes de La Plata|Argentina|Estudiantes|9.9#corrigido_1711
+estudiantesderiocuarto_arg|0|?|Argentina|Estudiantes RC|0.0
+estudiantesmerida_ven|14555|Estudiantes de Mérida|Venezuela|Estudiantes de Mérida|4.3
+estunis_tun|3342|Esperance Tunis|Tunísia|Espérance Tunis|4.3
+etoile_sui|1292|Etoile Carouge FC|Suiça|Etoile Carouge FC|4.0
+etoilesahel_tun|250|Etoile Sportive du Sahel|Tunísia|Étoile Sahel|3.3
+ettifaq_ara|7732|Al-Ettifaq|Arábia Saudita|Al-Ettifaq|4.3
+eupen_bel|8441|FC Eupen|Bélgica|Eupen|3.0
+europa_gib|42246|Europa FC|Gibraltar|Europa FC|3.3
+everton_chi|7020|CD Everton|Chile|Everton|3.3
+everton_ing|29|FC Everton|Inglaterra|Everton|3.3
+excelsior_hol|798|SBV Excelsior Rotterdam|Holanda|Excelsior|2.8
+excelsiorvirton_bel|1199|Royal Excelsior Virton|Bélgica|Excelsior Virton|3.5
+exeter_ing|6699|Exeter City|Inglaterra|Exeter City|4.0
+expressinho_ma|71342|Expressinho Futebol Clube (MA)|Brasil|Expressinho|3.5
+extremadura_esp|29095|Extremadura UD|Espanha|Extremadura|3.0
+fafe_por|3326|AD Fafe|Portugal|Fafe|3.0
+fagianookayama_jap|22171|Fagiano Okayama|Japão|Fagiano Okayama|4.3
+faisaly_jor|13592|Al-Faisaly Amman|Jordânia|Al Faisaly de Amã|4.3
+fajr_iri|6075|Fajr Sepasi Shiraz|Irão|Fajr Sepasi|1.8
+fakel_rus|1124|Fakel Voronezh|Rússia|Fakel|2.8
+falcon433_bra|94168|Falcon FC|Brasil|Falcon FC |3.0
+falkenbergs_sue|5196|Falkenbergs FF|Suécia|Falkenbergs FF|2.5
+falkirk_esc|1191|Falkirk FC|Escócia|Falkirk|3.3
+famalicao_por|3329|FC Famalicão|Portugal|Famalicão|3.3
+far_mar|9099|FAR Rabat|Marrocos|FAR Rabat|4.3
+farense_por|4294|SC Farense|Portugal|Farense|3.0
+farul_rom|29831|FC Viitorul Constanța|Roménia|Farul Constanta|3.8
+fatihkaragumruk_tur|6646|Fatih Karagümrük|Turquia|Fatih Karagümrük|4.0
+fatima_por|6987|CD Fátima|Portugal|Fátima|3.0
+fcandorra_esp|10718|FC Andorra|Espanha|FC Andorra|3.0
+fccajamarca_per|120792|FC Cajamarca|Perú|FC Cajamarca|3.3
+fcemmen_hol|1283|FC Emmen|Holanda|FC Emmen|3.0
+fcgoa_ind|45321|FC Goa|Índia|FC Goa|3.3
+fchelios_ucr|88027|FK AF Kobra Kharkiv|Ucrânia|Kobra Kharkiv|3.5
+fckoln_ale|3|1.FC Köln|Alemanha|Köln|3.3
+fclviv_ucr|48726|Rukh Lviv|Ucrânia|Rukh Lviv|4.0
+fcplatinum_zim|33945|FC Platinum|Zimbabué|FC Platinum|3.0
+fcseoul_cor|6500|FC Seoul|Coreia do Sul|FC Seoul|3.3
+fcsochi_rus|41231|FK Sochi|Rússia|Sochi|2.5
+fctokyo_jap|6631|FC Tokyo|Japão|FC Tokyo|3.3
+feira_ba|0|AD Bahia de Feira (BA)|Brasil|Feira FC|3.5#id_duplicado
+feirense_por|3349|CD Feirense|Portugal|Feirense|3.0
+felgueiras_por|37449|CA Felgueiras|Portugal|Felgueiras|3.0
+fenerbahce_tur|36|Fenerbahce Istanbul|Turquia|Fenerbahce|3.3
+feniksmariupol_ucr|65423|Yarud Mariupol|Ucrânia|Feniks-Mariupol|4.0
+fenix_uru|3829|CA Fénix|Uruguai|Fénix|3.0
+feralpisalo_ita|9439|Feralpisalò|Itália|FeralpiSalò|3.0
+ferencvaros_hun|279|Ferencváros Budapest|Hungria|Ferencváros|2.8
+fernandezvial_chi|19647|CD Fernández Vial|Chile|Fernández Vial|4.0
+fernando_par|18730|Club Fernando de la Mora|Paraguai|Fernando de la Mora|4.0
+ferrocarril_arg|4557|Club Ferro Carril Oeste|Argentina|Ferro Carril|3.5
+ferrol_esp|1176|Racing Ferrol|Espanha|Racing Ferrol|4.0
+ferroviaria_sp|15882|Associação Ferroviária de Esportes (SP)|Brasil|Ferroviária|3.0
+ferroviarioce_bra|11931|Ferroviário Atlético Clube (CE)|Brasil|Ferroviário|3.0
+feynoord_hol|234|Feyenoord Rotterdam|Holanda|Feyenoord|3.3
+ffsports_al|0|?|?|FF Sports|-1.7
+figueirense|4064|Figueirense FC|Brasil|Figueirense|3.0
+fiorentina_ita|430|AC Florenz|Itália|Fiorentina|2.8
+fkkukesi_alb|27116|FK Kukësi|Albânia|FK Kukësi|2.0
+fkturan_caz|77711|FK Turan|Cazaquistão|Turan|2.5
+fkvozdovac_ser|0|FK Vozdovac|Sérvia|FK Vozdovac ll|3.0#id_duplicado
+flamengo_pi|0|?|?|Flamengo - PI|0.0
+flarj|614|Flamengo Rio de Janeiro|Brasil|Flamengo|3.3
+flintcitybucks_eua|16890|Flint City Bucks|Estados Unidos|Flint City Bucks|5.0
+floratallinn_est|1002|FC Flora Tallinn|Estónia|Flora Tallinn|2.3
+florestace|65477|Floresta Esporte Clube (CE)|Brasil|Floresta|3.0
+floriana_mta|10603|Floriana FC|Malta|Floriana|3.3
+floridsdorfer_aut|7443|Floridsdorfer AC|Áustria|Floridsdorfer AC|3.0
+fluminense_sc|0|Fluminense Rio de Janeiro|Brasil|Fluminense do Itaum|3.3#id_duplicado
+fluminenseba_bra|25116|Fluminense de Feira Futebol Clube (BA)|Brasil|Fluminense de Feira|4.5
+fluminensepi_bra|87817|Fluminense EC (PI)|Brasil|Fluminense-PI|3.5
+flurj|2462|Fluminense Rio de Janeiro|Brasil|Fluminense|3.3
+foolad_ira|6076|Foolad FC|Irão|Foolad |3.3
+forcaeluzal_bra|27422|Centro Esportivo Força e Luz (RN)|Brasil|Força e Luz|4.0
+forestrangers_zam|23037|Forest Rangers FC|Zâmbia|Forest Rangers|4.0
+forfarathletic_esc|3016|Forfar Athletic FC|Escócia|Forfar Athletic|4.0
+forge_can|68029|Forge FC|Canadá|Forge|3.3
+formosa_df_bra|34191|Bosque Formosa Esporte Clube (GO)|Brasil|Formosa|2.5
+fortaleza|10870|Fortaleza Esporte Clube|Brasil|Fortaleza|3.0
+fortaleza_col|32041|Fortaleza CEIF|Colômbia|Fortaleza|2.8
+fortefc|137890|Forte Futebol Clube|Brasil|Forte Fc|3.0
+fortuna_ale|38|Fortuna Düsseldorf|Alemanha|Fortuna Düsseldorf|4.0
+fortuna_hol|385|Fortuna Sittard|Holanda|Fortuna Sittard|4.3
+forward433_eua|69748|Forward Madison FC|Estados Unidos|Forward Madison|4.0
+fozdoiguacu_pr|33226|Foz do Iguaçu Futebol Clube (PR)|Brasil|Foz do Iguaçu|4.5
+freedom_blz|0|?|?|Freedom|0.9
+freestatestars_rsa|45783|ORBIT College FC|África do Sul|Orbit College FC|4.0
+freiburg_ale|60|SC Freiburg|Alemanha|Freiburg|3.3
+freipaulistano_se|0|?|Brasil|Frei Paulistano|0.0
+frej_sue|6012|IK Frej Täby|Suécia|IK Frej|3.5
+frem_din|444|BK Frem|Dinamarca|Frem|2.5
+friburguense_bra|12037|Friburguense Atlético Clube (RJ)|Brasil|Friburguense|3.0
+frosinone_ita|8970|Frosinone Calcio|Itália|Frosinone|3.3
+fsvfrankfurt_ale|24|Eintracht Frankfurt|Alemanha|Eintracht Frankfurt|4.3
+fsvmainz_ale|39|1.FSV Mainz 05|Alemanha|Mainz 05|3.8
+fuego433_eua|0|?|?|CV Fuego FC|0.0
+fuenlabrada_esp|16486|FC Fuenlabrada |Espanha|Fuenlabrada|3.0
+fuerzaamarilla_equ|25715|Fuerza Amarilla SC|Equador|Fuerza Amarilla|4.0
+fulgencio_par|80371|Club Fulgencio Yegros|Paraguai|Fulgencio Yegros|4.0
+fulham|931|FC Fulham|Inglaterra|Fulham|2.3
+fusrabat_mar|6371|FUS Rabat|Marrocos|FUS Rabat|4.3
+gafanha_por|30208|GD Gafanha|Portugal|Gafanha|2.5
+gais_sue|7009|GAIS Göteborg|Suécia|GAIS Göteborg|4.3
+gaitcha_nca|0|?|?|Gaïtcha|-2.5
+galatasaray_tur|141|Galatasaray Istanbul|Turquia|Galatasaray |3.3
+galaxy_rsa|67074|TS Galaxy FC|África do Sul|TS Galaxy|4.3
+galaxy_van|60038|ABM Galaxy FC|Vanuatu|Galaxy|2.5
+galicia_ba|33313|Galícia Esporte Clube (BA)|Brasil|Galícia|3.5
+galomaringa_pr|0|Aruko Sports Brasil|Brasil|Galo Maringá|4.0#nome_sem_token_comum
+galvez_bra|69424|Galvez Esporte Clube|Brasil|Galvez|3.0
+gama_df_bra|7014|Sociedade Esportiva do Gama (DF)|Brasil|Gama|3.0
+gambaosaka_jap|596|Gamba Osaka|Japão|Gamba Osaka|4.3
+gangwon_cor|21459|Gangwon FC|Coreia do Sul|Gangwon FC|3.3
+garudayaksa_idn|72750|PSKC Cimahi|Indonésia|Garudayaksa|3.3
+gas_rr|87822|GA Sampaio|Brasil|GA Sampaio|4.0
+gasparin_chi|61494|Gasparín FC|Chile|Gasparín|3.0
+gaucho_rs|13187|Sport Club Gaúcho (RS)|Brasil|Gaúcho|4.0
+geel_bel|9681|AS Verbroedering Geel|Bélgica|Verbroedering Geel |4.0
+gel_ba_es|37864|Grêmio Esportivo Laranjeiras (ES)|Brasil|Grêmio Esportivo Laranjeiras|4.5
+gelios_ucr|16242|Gelios Kharkiv|Ucrânia|Gelios Kharkiv|4.0
+generalcaballero_par|95573|Club General Caballero (JLM)|Paraguai|General Caballero|3.5
+generaldiaz_par|17483|Club General Díaz de Luque|Paraguai|General Díaz|3.5
+generalvelasquez_chi|64176|General Velásquez|Chile|General Velásquez|4.0
+generation_sen|30031|Génération Foot|Senegal|Génération Foot|4.3
+genk_bel|1184|KRC Genk|Bélgica|Genk|2.8
+genoa_it|252|Genua CFC|Itália|Gênoa|3.3
+gent_bel|157|KAA Gent|Bélgica|Gent|2.8
+genus_bra|68823|Sport Club Genus de Porto Velho|Brasil|Genus|3.0
+getafe_esp|3709|FC Getafe|Espanha|Getafe|3.3
+gfcajaccio_fr|3558|GFC Ajaccio|França|Gazélec Ajaccio|2.5
+ghazlelmahalla_egi|13446|Ghazl Mahalla|Egito|Ghazi El Mahalla|2.8
+gif_sue|2843|GIF Sundsvall|Suécia|GIF Sundsvall|4.0
+gilvicente_por|2424|Gil Vicente FC|Portugal|Gil Vicente|4.3
+gimnasialp_arg|1106|Gimnasia y Esgrima La Plata|Argentina|Gimnasia-LP|5.0#conferido_wikidata_2411
+gimnasiamendoza_arg|14687|Gimnasia y Esgrima de Mendoza|Argentina|Gimnasia de Mendoza|3.8
+gimnastic_esp|5648|Gimnàstic de Tarragona |Espanha|Gimnástic|2.5
+girona_esp|12321|FC Girona|Espanha|Girona|3.0
+gjilani_kos|29053|SC Gjilani|Kosovo|Gjilani|3.3
+glasgowceltic_esc|371|Celtic Glasgow|Escócia|Celtic|3.3
+globo_fc|0|?|?|Globo FC|1.0
+gloria_rs|0|?|?|Glória de Vacaria|0.0
+goaheadeagles_hol|1435|Go Ahead Eagles Deventer|Holanda|Go Ahead Eagles|5.3
+godoycruz_ar|133715|Club Municipal de Godoy Cruz|Argentina|Godoy Cruz|3.5
+goianesiago_bra|31428|Goianésia Esporte Clube (GO)|Brasil|Goianésia|3.0
+goias|3197|Goiás EC|Brasil|Goiás|3.0
+goiatubago_bra|8567|Goiatuba Esporte Clube (GO)|Brasil|Goiatuba|3.0
+goldenarrows_rsa|7011|Lamontville Golden Arrows|África do Sul|Golden Arrows|3.8
+golgohar_ira|34744|Gol Gohar Sirjan FC|Irão|Gol Gohar|3.8
+gomel_bie|10694|FK Gomel|Bielorrússia|Gomel|2.8
+gorica_cro|24575|HNK Gorica|Croácia|HNK Gorica|4.3
+gornikpolkowice_pol|4868|Gornik Polkowice|Polônia|Górnik Polkowice|4.0
+gosk_bih|9544|NK GOSK Gabela|Bósnia-Herzegovina|GOŠK Gabela|3.5
+gotenborg_sue|801|IFK Göteborg|Suécia|IFK Göteborg|2.3
+goytacazrj|27413|Goytacaz Futebol Clube (RJ)|Brasil|Goytacaz|3.5
+goztepe_tur|1467|Göztepe|Turquia|Göztepe|3.3
+graficar_srb|4655|Graficar Belgrad|Sérvia|Grafičar|2.5
+gramadensers_br|0|?|?|Gramadense|1.0
+granada_esp|16795|FC Granada|Espanha|Granada|3.0
+grasshoppers_sui|504|Grasshopper Club Zürich|Suiça|Grasshopper Club Zurich|4.3
+grazer_aut|316|Grazer AK 1902|Áustria|Grazer AK 1902|5.3
+greenville433_eua|66416|Greenville FC|Estados Unidos|Greenville|3.0
+gremio|210|Grêmio Porto Alegre|Brasil|Grêmio|3.3
+gremioanapolisgo_bra|25243|Grêmio Esportivo Anápolis (GO)|Brasil|Grêmio Anápolis|4.5
+gremioprudente_cg_br|0|?|?|Grêmio Prudente|0.0
+gremiosorriso_mt|75805|Associação Grêmio Sorriso (MG)|Brasil|Grêmio Sorriso|3.5
+grenoble_fra|1290|Grenoble Foot 38|França|Grenoble|5.0#conferido_wikidata_2411
+greuther_ale|65|SpVgg Greuther Fürth|Alemanha|Greuther Fürth|3.5
+grimsby_ing|1034|Grimsby Town|Inglaterra|Grimsby Town|4.0
+grodig_aut|10131|SV Grödig|Áustria|SV Grödig|4.0
+groningen_hol|202|FC Groningen|Holanda|FC Groningen|3.3
+gsloures_por|34504|GS Loures|Portugal|Loures|2.5
+guairena_par|63181|Guaireña FC|Paraguai|Guaireña|3.0
+gualaceo_equ|25698|Gualaceo SC|Equador|Gualaceo|3.0
+guangzhourf_chn|107713|Guangzhou E-Power|China|Guangzhou R&F|2.5#renomeado_no_site:Guangdong GZ-Power
+guapore_bra|87821|Guaporé FC|Brasil|Guaporé|3.0
+guaradf_bra|0|?|?|Guará|0.0
+guarai_to|114114|Sport Club Guaraí|Brasil|Guaraí|3.0
+guarani_par|11855|Club Guaraní|Paraguai|Guarani|3.3
+guarani_sc|25213|SERC Guarani (SC)|Brasil|Guarani de Palhoça|3.5
+guaranidejuazeiro_ce|29475|Guarani Esporte Clube (CE)|Brasil|Guarani de Juazeiro|4.0
+guaranimg_bra|0|Guarani FC (SP)|Brasil|Guarani MG|3.0#id_duplicado
+guaranisp_bra|1755|Guarani FC (SP)|Brasil|Guarani|3.0
+guarany_se|82391|AA Guarany (SE)|Brasil|Guarany-SE|3.0
+guaranyrs_bra|0|?|Brasil|Guarany-RS|0.0
+guayaquilcity_equ|25569|Guayaquil City FC|Equador|Guayaquil City|4.3
+gubbio_it|4326|AS Gubbio 1910|Itália|Gubbio|2.5
+guillermobrown_arg|0|?|?|Guilhermo Brown|0.0
+guingamp_fr|855|EA Guingamp|França|Guingamp|2.5
+guizhou_chn|0|?|?|Guizhou Hengfeng|0.0
+gullegem_bel|36414|FC Gullegem|Bélgica|Gullegem|3.0
+gurten_aut|19644|Union Gurten|Áustria|Union Gurten|4.0
+gurupi_bra|36477|Gurupi Esporte Clube (TO)|Brasil|Gurupi|3.0
+gyor_hun|6055|ETO FC Győr |Hungria|Györ ETO|4.3
+hacken_sue|1109|BK Häcken|Suécia|BK Häcken|4.3
+hades_bel|44374|RC Hades|Bélgica|Hades|2.5
+hailstorm433_eua|0|?|?|Hailstorm FC|0.0
+hajduk_cro|447|HNK Hajduk Split|Croácia|Hajduk Split|3.8
+hajer_ara|32343|Hajer Club|Arábia Saudita|Hajer Club|3.0
+halmstads_sue|1011|Halmstads BK|Suécia|Halmstads BK|2.8
+hamburgo_ale|41|Hamburger SV|Alemanha|Hamburger SV|4.3
+hamilton_esc|2999|Hamilton Academical FC|Escócia|Hamilton|2.5
+hamilton_nze|31806|Hamilton Wanderers|Nova Zelândia|Hamilton Wanderers|4.0
+hamkam_nor|4309|Hamarkameratene|Noruega|Hamarkameratene|3.3
+hammanlif_tun|22815|CS Hammam-Lif|Tunísia|CS Hammam-Lif|5.3
+hammansousse_tun|22817|ES Hammam Sousse|Tunísia|Hammam-Sousse|3.8
+hammarby_sue|1059|Hammarby IF|Suécia|Hammarby IF|2.3
+hamme_bel|0|?|?|Vigor Wuitens Hamme|0.0
+hamoir_bel|18760|RRC Hamoir|Bélgica|Hamoir|2.5
+hangzhou_chn|17276|Zhejiang FC|China|Zhejiang Greentown|3.3
+hannover96_ale|42|Hannover 96|Alemanha|Hannover 96|4.0
+hanoi_vie|24971|Hanoi FC|Vietname|Hanoi FC|3.3
+hansarostock_ale|30|FC Hansa Rostock|Alemanha|Hansa Rostock|4.0
+hapoelbeersheva_isr|2976|Hapoel Beer Sheva|Israel|Hapoel Be'er Sheva|1.8
+hapoeltelaviv_isr|1017|Hapoel Tel Aviv|Israel|Hapoel Tel Aviv|5.3
+harelbeke_bel|10370|Racing Harelbeke|Bélgica|Harelbeke|2.5
+hartford433_eua|67984|Hartford Athletic|Estados Unidos|Hartford|2.5
+hask_cro|10138|NK HASK Zagreb|Croácia|HAŠK|2.5
+hassania_mar|22935|Hassania Union Sport d'Agadir|Marrocos|Hassania Agadir|3.8
+hasselt_bel|3789|Koninklijke Sporting Hasselt|Bélgica|Sporting Hasselt|3.0
+haugesund_nor|2761|FK Haugesund|Noruega|Haugesund|3.0
+haynesville_brb|0|?|?|Haynesville United FC|0.0
+hbtorshavn_fro|4313|HB Tórshavn|Ilhas Faroe|HB Tórshavn|2.3
+hearts_esc|43|Heart of Midlothian FC|Escócia|Heart of Midlothian|4.3
+hearts_gha|3601|Hearts of Oak|Gana|Hearts of Oak|2.3
+hebar_bul|26563|Hebar Pazardzhik|Bulgária|Hebar|3.0
+hebei_chn|36630|Hebei FC|China|Hebei China Fortune|3.0
+heerenveen_hol|306|SC Heerenveen|Holanda|Heerenveen|3.3
+heidenheim_ale|2036|1.FC Heidenheim 1846|Alemanha|Heidenheim|2.5
+heilongjiang_chn|73423|Heilongjiang FA|China|Heilongjiang Lava Spring|2.5
+heist_bel|9888|KSK Heist|Bélgica|Heist|2.5
+hekari_png|18016|PRK Hekari United FC|Papua Nova Guiné|Hekari United|1.5
+hellerup_din|3732|Hellerup IK|Dinamarca|Hellerup|2.5
+helmond_hol|500|Helmond Sport|Holanda|Helmond Sport|3.0
+helsingborg_sue|0|Helsingborgs IF|Suécia|Helsingborg IF|2.5#nome_sem_token_comum
+helsinki_fin|1008|HJK Helsinki|Finlândia|HJK Helsinki|4.3
+henanjianye_chn|9982|Henan Songshan Longmen|China|Henan Jianye|3.3
+heracles_hol|1304|Heracles Almelo|Holanda|Heracles Almelo|4.0
+hercilioluzsc_bra|40196|Hercílio Luz Futebol Clube (SC)|Brasil|Hercílio Luz|4.0
+hercules_esp|7971|Hércules Alicante|Espanha|Hércules|3.0
+herediano_crc|2677|CS Herediano|Costa Rica|Sport Herediano|3.3
+hermanoscolmenarez_ven|67224|CD Hermanos Colmenarez|Venezuela|Hermanos Colmenarez|4.0#renomeado_no_site:Inter de Barinas
+herthaberlim_ale|44|Hertha BSC|Alemanha|Hertha Berliner|2.5
+herthawels_aut|23158|WSC Hertha Wels|Áustria|Hertha Wels|4.0
+hibernian_esc|903|Hibernian FC|Escócia|Hibernian|3.3
+hibernians_mta|10604|Hibernians FC|Malta|Hibernians|3.3
+hidalgo_mex|28185|CD Cruz Azul Hidalgo|México|Cruz Azul Hidalgo|5.0
+hienghene_nca|0|?|?|Hienghene Sport|-2.0
+hifk_fin|0|Helsinki IFK|Finlândia|Helsingfors IFK|2.5#nome_sem_token_comum
+hirnyk_ucr|0|?|?|Girnyk Sport|0.0
+hobro_din|5818|Hobro IK|Dinamarca|Hobro IK|2.5
+hoffebheim_ale|0|?|?|Hoffenheim|0.0
+hohenems_aut|4478|VfB Hohenems|Áustria|Hohenems|2.5
+holsteinkiel_ale|269|Holstein Kiel|Alemanha|Holstein Kiel|4.0
+honka_fin|5411|FC Honka|Finlândia|Honka|3.0
+hoogstraten_bel|11057|Hoogstraten VV|Bélgica|Hoogstraten|2.5
+horizonte_ce|22332|Horizonte Futebol Clube (CE)|Brasil|Horizonte|3.0
+horn_aut|10044|SV Horn|Áustria|SV Horn|4.0
+horoya_gui|8474|Horoya AC|Guiné|Horoya|3.0
+horsens_din|2414|AC Horsens|Dinamarca|AC Horsens|3.3
+houstondynamo433_eua|9168|Houston Dynamo FC|Estados Unidos|Houston Dynamo|4.3
+hradeckralove_cze|1897|FC Hradec Králové|República Checa|Hradec Králové|4.3
+huachipato_chi|6368|Huachipato FC|Chile|Huachipato|3.3
+huddersfield_ing|1110|Huddersfield Town|Inglaterra|Huddersfield|2.5
+huesca_esp|5358|SD Huesca |Espanha|Huesca|3.0
+hullcity_ing|3008|Hull City|Inglaterra|Hull City|4.3
+humaita|60741|Sport Clube Humaita (AC)|Brasil|Humaitá|3.0
+huracan_arg|2063|Club Atlético Huracán|Argentina|Huracán|3.3
+huracan_uru|0|Liverpool FC Montevideo|Uruguai|Huracan Montevideo|2.8#id_duplicado
+hutnikkrakow_pol|530|Hutnik Krakau|Polônia|Hutnik Kraków|4.0
+iape_ma|87160|IAPE Futebol Clube|Brasil|IAPE|3.0
+iberia_chi|0|?|?|Iberia|-2.6
+ibis_pe|76157|Íbis Sport Club|Brasil|Íbis|3.0
+ibiza_esp|13241|UD Ibiza|Espanha|UD Ibiza|3.0
+icasa_ce|16441|Icasa Esporte Clube|Brasil|Icasa|3.0
+igaci_al|84668|Igaci Futebol Clube (AL)|Brasil|Igaci|3.5
+igdir_tur|74664|76 Igdir Belediye Spor|Turquia|Igdir|2.5
+igmankonjic_bih|11100|FK Igman Konjic|Bósnia-Herzegovina|Igman Konjic|3.5
+iguatu_ce|39555|Associaçao Desportiva Iguatu (CE)|Brasil|Iguatu|3.0
+ikorodu_nga|105792|Ikorodu City FC|Nigéria|Ikorodu|2.8
+ilves_fin|3189|Ilves Tampere|Finlândia|Ilves Tampere|4.3
+imolese_ita|4324|Imolese Calcio 1919|Itália|Imolese|2.5
+imperatriz_ma|23778|Sociedade Imperatriz de Desportos (MA)|Brasil|Imperatriz|3.5
+imtbeograd_srb|32113|FK IMT Belgrad|Sérvia|IMT Novi Beograd|2.8
+independencia_bra|32612|Independência Futebol Clube (AC)|Brasil|Independência-AC|3.0
+independente_ap|54247|Independente Esporte Clube (AP)|Brasil|Independente-AP |3.5
+independente_pr|80647|Independente Futebol São-Joseense (PR)|Brasil|São Joseense|3.5
+independentepa|32094|Independente Atlético Clube (PA)|Brasil|Independente-PA|3.0
+independiente_arg|1234|Club Atlético Independiente|Argentina|Independiente|3.3
+independiente_chi|0|?|?|Independiente Cauquenes|-1.7
+independiente_equ|19309|Independiente del Valle|Equador|Indep. del Valle|2.8
+independientejnrs_equ|62074|Independiente Juniors|Equador|Independiente Juniors|4.0
+indepmedellin_col|10093|Independiente Medellín|Colômbia|Indep. Medellín|2.8
+indeppetro_ba_bol|36134|Petrolero de Yacuiba|Bolívia|Indep. Petrolero |3.0
+indeppetro_bol|30854|Club Independiente Petrolero|Bolívia|Independiente Petrolero |4.3
+indija_srb|0|?|?|Inđija|0.0
+indmirafloresba_per|59436|Independiente Miraflores|Perú|Independiente Miraflores|4.0
+indonesia_idn|14107|Persija Jakarta|Indonésia|Persija|2.8
+indyeleven433_eua|39148|Indy Eleven|Estados Unidos|Indy Eleven|4.0
+ingolstadt_ale|4795|FC Ingolstadt 04|Alemanha|Ingolstadt|2.5
+inhulets_ucr|49364|Ingulets Petrove|Ucrânia|Ingulets Petrove|4.0
+inhumasgo_bra|25296|Inhumas Esporte Clube (GO)|Brasil|Inhumas|3.5
+innsbruck_aut|2444|FC Wacker Innsbruck|Áustria|Wacker Innsbruck|4.0
+inter_and|41916|Inter Club d'Escaldes|Andorra|Inter d'Escaldes|5.3
+inter_it|0|?|?|Internazionale |-2.5
+interbogota_col|17425|CD La Equidad Seguros SA|Colômbia|Inter Bogotá|2.8
+interdebebedourosp_br|0|?|?|Inter de Bebedouro|0.5
+interdebogota_arg|0|?|?|Internacional de Bogotá|-0.7
+interlagos_nga|114695|Inter Lagos Football Club|Nigéria|Inter Lagos|4.3
+interlimeirasp_bra|308|AA Internacional Limeira|Brasil|Inter de Limeira|2.5
+intermiami_eua|69261|Inter Miami CF|Estados Unidos|Inter Miami|4.3
+internacional_bra|6600|SC Internacional Porto Alegre|Brasil|Internacional|3.3
+interpalmira_col|17467|Cortuluá|Colômbia|Inter Palmira|2.5
+interporto_to|82328|Interporto Futebol Clube (TO)|Brasil|Interporto|3.5
+intersm_rs|0|?|?|Inter de Santa Maria|-2.2
+interturku_fin|8042|FC Inter Turku|Finlândia|Inter Turku|4.3
+interzapresic_cro|918|NK Inter Zapresic|Croácia|Inter Zapresic|4.0#renomeado_no_site:NK Inker
+inverness_esc|2451|Inverness Caledonian Thistle FC|Escócia|Inverness|5.0#conferido_wikidata_2411
+ionikos_gre|0|?|?|Ionikos Nikeas|0.0
+ipatinga_bra|3270|Ipatinga Futebol Clube (MG)|Brasil|Ipatinga|3.0
+ipojuca_pe|76159|Ipojuca Futebol Clube|Brasil|Ipojuca|3.0
+iporago_bra|57652|Iporá Esporte Clube|Brasil|Iporá|3.0
+ipswichtown_ing|677|Ipswich Town|Inglaterra|Ipswich Town|4.3
+iraklis_gre|47|Iraklis Thessaloniki|Grécia|Iraklis|2.8
+iranduba_am|72939|Esporte Clube Iranduba|Brasil|Iranduba|3.0
+iraty_bra|12583|Iraty Sport Club (PR)|Brasil|Iraty|2.9
+irtysh_caz|10540|Irtysh Pavlodar|Cazaquistão|Irtysh Pavlodar|4.3
+irtysh_rus|12420|Irtysh Omsk|Rússia|Irtysh|2.5
+isidrometapan_els|11167|AD Isidro Metapán|El Salvador|Isidro Metapán|4.3
+iskra_mon|35545|FK Iskra Danilovgrad|Montenegro|Iskra Danilovgrad|1.5
+isloch_bie|36755|Isloch Minskiy Rayon|Bielorrússia|Isloch Minsk|3.8
+ismaily_egi|3595|Ismaily SC|Egito|Ismaily|3.0
+istiklol_taj|34828|Istiklol Dushanbe|Tajiquistão|Istiklol|2.8
+istra_cro|999|NK Istra 1961|Croácia|NK Istra|2.8
+itabaiana_se|8547|Associação Olímpica de Itabaiana (SE)|Brasil|Itabaiana|2.5
+itabirito_mg|104773|Itabirito Futebol Clube (MG)|Brasil|Itabirito |3.0
+itabuna_br|0|?|?|Itabuna|1.0
+itacoatiara_am_br|0|?|?|Itacoatiara - AM|0.0
+itapipoca_ce|25221|Itapipoca Esporte Clube (CE)|Brasil|Itapipoca|3.0
+itapirense_cg_br|0|?|?|Itapirense|1.0
+ittihad_mar|12721|Ittihad Tanger|Marrocos|Ittihad Tanger|4.3
+ittihad_uae|38040|Al Ittihad Kalba Sports Club|Emirados Árabes Unidos|Al Ittihad Kalba|4.8
+ituano_sp|4773|Ituano Futebol Clube (SP)|Brasil|Ituano|3.0
+itzsport_bra|75260|ITZ Sport (MA)|Brasil|ITZ Sport|3.0
+ivinhema_ms|36962|Ivinhema Futebol Clube (MS)|Brasil|Ivinhema|3.5
+izegem_bel|0|?|?|Izegem|0.0
+jabaquarasp_br|0|?|?|Jabaquara|1.0
+jablonec_tch|1322|FK Jablonec|República Checa|Jablonec|3.3
+jacksonville_eua|43305|Jacksonville Armada FC|Estados Unidos|Jacksonville Armada|4.0
+jacobina_ba|12659|Jacobina EC|Brasil|Jacobina|3.0
+jacuipense_bra|33050|EC Jacuipense (BA)|Brasil|Jacuipense|3.0
+jacyobaal_bra|89574|Jaciobá Atlético Clube|Brasil|Jaciobá|3.0
+jagiellonia_pl|2300|Jagiellonia Białystok III|Polônia|Jagiellonia Białystok|3.5
+jaguar_pe|103699|Associação Desporitva Jaguar|Brasil|Jaguar|3.0
+jaguare_bra|36959|Associação Jaguaré Esporte Clube (ES)|Brasil|Jaguaré|2.5
+jaguares_col|39252|Jaguares de Córdoba|Colômbia|Jaguares |2.8
+jahnregensburg_ger|109|SSV Jahn Regensburg|Alemanha|Jahn Regensburg|2.0
+jamshedpur_ind|60816|Jamshedpur FC|Índia|Jamshedpur|3.0
+jarabacoafc_rdo|18282|Jarabacoa FC|República Dominicana|Jarabacoa|3.3
+jataiense_go|25244|Associação Esportiva Jataiense (GO)|Brasil|Jataiense|2.5
+javorivanjica_srb|8819|FK Javor-Matis Ivanjica|Sérvia|Javor-Matis|3.0
+jayapura_idn|14111|Persipura Jayapura|Indonésia|Persipura|2.5
+jeddah_ara|0|?|?|Jeddah Club|0.0
+jefunitedchiba_jap|672|JEF United Chiba|Japão|JEF United|3.8
+jeonbuk_cor|6502|Jeonbuk Hyundai Motors|Coreia do Sul|Jeonbuk|5.0#conferido_wikidata_2411
+jequie_ba|66813|AD Jequié|Brasil|Jequié|3.0
+jiangsu_chn|22219|Jiangsu FC|China|Jiangsu Suning|3.0
+jihlava_cze|7975|FC Vysocina Jihlava|República Checa|Vysočina Jihlava|4.0
+jiparana_bra|64303|Ji-Paraná Futebol Clube (RO)|Brasil|Ji-Paraná|4.0
+johordarul_mal|15817|Johor Darul Ta'zim|Malásia|Johor Darul|3.3
+joinville|3330|Joinville EC (SC)|Brasil|Joinville|3.0
+jonkoping_sue|7411|Jönköpings Södra IF|Suécia|Jönköpings Södra IF|3.5
+jorgewil_bol|4862|Club Jorge Wilstermann |Bolívia|Jorge Wilstermann|4.0
+josegalvez_per|16700|José Gálvez FBC|Perú|José Gálvez|4.0
+jskabylie_arg|0|?|?|JS Kabylie|-0.7
+jsomrane_tun|0|?|?|JS Omrane|0.0
+jssaoura_arl|37160|JS Saoura|Argélia|JS Saoura|4.3
+jssoualem_mar|0|?|?|JS Soualem|0.0
+juanaurich_per|4576|Club Juan Aurich|Perú|Juan Aurich|4.0
+juarez_mex|49283|FC Juárez|México|Juárez|3.3
+juazeirense_ba|32991|Sociedade Desportiva Juazeirense (BA)|Brasil|Juazeirense|3.0
+junior_col|11854|Junior FC|Colômbia|Junior|3.3
+juniorsoo_aut|935|FC Juniors OÖ|Áustria|Juniors OÖ|4.0#renomeado_no_site:LASK Amateure OÖ
+juventud_uru|17428|Juventud de Las Piedras|Uruguai|Juventud|3.3
+juventude|10492|Esporte Clube Juventude|Brasil|Juventude|3.0
+juventudema_bra|0|?|Brasil|Juventude-MA|0.0
+juventudunida_arg|18911|Club Atlético Juventud Unida Universitario|Argentina|Juventud Unida|3.5
+juventus_ap_ba|0|?|?|Juventus - AP|0.0
+juventus_it|506|Juventus Turin|Itália|Juventus|3.3
+juventus_sp|0|?|?|Juventus - SP|0.0
+juventus_sui|2395|SC YF Juventus Zürich|Suiça|YF Juventus|3.5
+juventussc_bra|0|?|Brasil|Juventus-SC|0.0
+juvestabia_it|5587|SS Juve Stabia|Itália|Juve Stabia|4.0
+juárez_mex|0|FC Juárez|México|FC Juárez|3.3#id_duplicado
+kabel_srb|2389|FK Kabel Novi Sad|Sérvia|Kabel Novi Sad|4.0
+kairat_caz|10482|Kairat Almaty|Cazaquistão|Kairat Almaty|4.3
+kaisar_caz|19294|Kaysar Kyzylorda|Cazaquistão|Kaysar Kyzylorda|4.3
+kaiserchiefs_afs|568|Kaizer Chiefs|África do Sul|Kaizer Chiefs|2.3
+kaiserslautern_ale|2|1.FC Kaiserslautern|Alemanha|Kaiserslautern|3.0
+kalamata_gre|9|PS Kalamata|Grécia|Kalamata|3.3
+kalju_est|22783|Kalju FC|Estónia|Kalju|3.3
+kalmar_sue|3654|Kalmar FF|Suécia|Kalmar FF|2.8
+kalsdorf_aut|2466|SC Kalsdorf|Áustria|Kalsdorf|3.0
+kaluga_rus|28098|FK Kaluga|Rússia|Kaluga|3.0
+kamaz_rus|0|?|?|KamAZ|0.0
+kampala_uga|18777|Kampala City Council|Uganda|Kampala City|3.8
+kanopillars_nga|6799|Kano Pillars|Nigéria|Kano Pillars|4.3
+kansascity433_eua|4284|Sporting Kansas City|Estados Unidos|Sporting Kansas City|4.3
+kapaz_azb|7090|Kapaz PFK|Azerbaijão|Kapaz|2.8
+kapfenberg_aut|2394|SV Kapfenberg|Áustria|Kapfenberg|2.5
+karabukspor_tur|1506|Kardemir Karabükspor|Turquia|Karabükspor|2.5
+karaiskakis_gre|0|?|?|Karaiskakis|0.0
+karlsruher_ale|48|Karlsruher SC|Alemanha|Karlsruher|3.0
+karpaty_ucr|85465|Karpaty Lviv (2020)|Ucrânia|Karpaty Lviv|4.3
+karvina_cze|81655|FC Karvina|República Checa|Karviná|3.0
+kashimaantlers_jap|2241|Kashima Antlers|Japão|Kashima Antlers|4.3
+kashiwareysol_jap|6632|Kashiwa Reysol|Japão|Kashiwa Reysol|4.3
+kasimpasa_tur|10484|Kasimpasa|Turquia|Kasimpasa|3.3
+kaspiy_caz|34239|Kaspiy Aktau|Cazaquistão|Kaspiy|2.8
+katallertoyama_jap|22173|Kataller Toyama|Japão|Kataller Toyama|4.0
+katowice_pol|6456|GKS Katowice|Polônia|GKS Katowice|4.3
+katsina_nga|62574|Katsina United FC|Nigéria|Katsina United|4.3
+kauno_lit|40090|FK Kauno Zalgiris|Lituânia|Kauno Zalgiris|1.8
+kawasakifrontale_jap|9598|Kawasaki Frontale|Japão|Kawasaki Frontale|4.3
+kawkabmarrakech_mar|4697|Kawkab Marrakech|Marrocos|Kawkab Marrakech|4.3
+kayserispor_tur|3205|Kayserispor|Turquia|Kayserispor|3.0
+kazanka_rus|0|?|?|Kazanka Moscou|0.0
+kazincbarcika_hun|24031|Kazincbarcikai SC|Hungria|Kazincbarcikai SC|3.0
+keciorengucu_tur|12388|Ankara Keciörengücü|Turquia|Keçiörengücü|2.5
+kelantanfa_may|77911|Kelantan United|Malásia|Kelantan The Real Warriors |3.0
+kenitra_mar|22938|KAC Kénitra|Marrocos|KAC Kénitra|4.0
+kerkyra_gre|5219|AOK Kerkyra|Grécia|AOK Kerkyra|4.0#renomeado_no_site:Kerkyraikos
+keshla_azb|0|?|?|Keshla|0.0
+kflaci_alb|22140|KF Laçi|Albânia|KF Laçi|2.3
+kfteuta_alb|3739|KF Teuta|Albânia|KF Teuta|2.3
+kftirana_alb|2049|KF Tirana|Albânia|Tirana|3.3
+kfum_nor|23184|KFUM-Kameratene Oslo|Noruega|KFUM Oslo|3.8
+khaleejsirte_lib|53052|Khaleej Sirte SC|Líbia|Khaleej Sirte|4.0
+khenchela_alg|42093|USM Khenchela|Argélia|USM Khenchela|2.3
+kheybarkhorraba_ira|49838|Kheybar Khorramabad FC|Irão|Kheybar|2.8
+khimiknovomoskovsk_rus|0|Arsenal Tula|Rússia|Khimik-Arsenal Tula|4.0#id_duplicado
+khimki_rus|3719|FK Khimki|Rússia|Khimki|3.0
+khonkaen_tai|25448|Khon Kaen FC|Tailândia|Khon Kaen|4.0
+kifisia_gre|30120|AE Kifisias|Grécia|Kifisia|2.8
+kingfisher_ind|14099|SC East Bengal|Índia|East Bengal|4.3
+kiryat-shmona_isr|6028|Ironi Kiryat Shmona|Israel|Hapoel Irony Kiryat-Shmona|3.8
+kitchee_hkg|15979|Kitchee|Hong Kong|Kitchee|3.3
+kitzbuhel_aut|20437|FC Kitzbühel|Áustria|Kitzbühel|3.0
+klaksvik_fro|6170|KÍ Klaksvík|Ilhas Faroe|Klaksvík|2.8
+knoxville433_eua|102031|One Knoxville SC|Estados Unidos|Knoxville|2.5
+kokand1912_uzb|53299|FK Kokand 1912|Uzbequistão|Qo‘qon 1912|2.8
+kolos_ucr|48332|Kolos Kovalivka|Ucrânia|Kolos Kovalivka|4.3
+kolubara_srb|12514|FK Kolubara Lazarevac|Sérvia|Kolubara Lazarevac|4.0
+koniz_sui|32358|FC Köniz|Suiça|FC Köniz|3.0
+konyaspor_tur|2293|Konyaspor|Turquia|Konyaspor|3.3
+korona_pl|6110|Korona Kielce|Polônia|Korona Kielce|4.3
+kortrijk_bel|601|KV Kortrijk|Bélgica|Kortrijk|2.8
+krakow_pl|422|Wisla Krakow SSA|Polônia|Wisła Kraków|0.0
+krasnodar_rus|16704|FK Krasnodar|Rússia|Krasnodar|2.8
+kremin_ucr|13017|Kremin Kremenchuk|Ucrânia|Kremin|2.5
+kriens_sui|2074|SC Kriens|Suiça|SC Kriens|3.0
+kristiansund_nor|53404|Kristiansund FK|Noruega|Kristiansund|3.0
+krreykjavic_isl|3237|KR Reykjavík|Islândia|KR Reykjavík|2.3
+krylyasovetov_rus|2696|Krylya Sovetov Samara|Rússia|Krylya Sovetov|3.8
+krystal_ucr|26726|Krystal Kherson|Ucrânia|Krystal|2.5
+kryvbas_ucr|0|?|?|Kryvbas|0.0
+ksburreli_alb|21169|KS Burreli|Albânia|KS Burreli|4.0
+kualalampur_may|36848|Kuala Lumpur City FC|Malásia|Kuala Lumpur City FC|3.3
+kubanholding_rus|65683|Kuban Holding Pavlovskaya|Rússia|Kuban Pavlovskaya|3.5
+kufstein_aut|2235|FC Kufstein|Áustria|Kufstein|3.0
+kulykiv_ucr|112110|FK Kulykiv|Ucrânia|Kulykiv-Bilka|3.5
+kunkhalifat_nga|132454|Kun Khalifat Football Club|Nigéria|Kun Khalifat|4.3
+kups_fin|6251|Kuopion Palloseura|Finlândia|Kuopion Palloseura|4.3
+kustosija_cro|12817|NK Kustosija Zagreb|Croácia|Kustosija Zagreb|4.0
+kvmechelen_bel|354|KV Mechelen|Bélgica|Mechelen|2.8
+kvv_bel|49143|KVV Thes Sport|Bélgica|KVV Thes Sport|4.0
+kwara_nga|17004|Kwara United FC|Nigéria|Kwara United|4.3
+kyotosanga_jap|593|Kyoto Sanga|Japão|Kyoto Sanga|4.3
+kyzylzhar_caz|0|?|?|Kizilzhar|0.0
+lacalamine_bel|0|?|?|La Calamine|0.0
+ladadimitrovgrad_rus|6413|Lada Dimitrovgrad|Rússia|Lada Dimitrovgrad|4.0
+laecity_pap|51547|Lae City FC|Papua Nova Guiné|Lae City|2.0
+laequidad_col|0|?|?|La Equidad|0.0
+lafc433_eua|51828|Los Angeles FC|Estados Unidos|Los Angeles FC|3.3
+lafiorita_smr|24349|La Fiorita 1967|San Marino|La Fiorita 1967|2.3
+lafnitz_aut|19536|SV Lafnitz|Áustria|Lafnitz|2.5
+lagalaxy433_eua|1061|Los Angeles Galaxy|Estados Unidos|Los Angeles Galaxy|4.3
+lagarto_se|56341|Lagarto Futebol Clube (SE)|Brasil|Lagarto|3.0
+lagunarn|108000|Clube Laguna|Brasil|Laguna|3.0
+lahabana_cub|39203|FC La Habana|Cuba|La Habana|3.0
+lajeadense_rs|31843|Clube Esportivo Lajeadense (RS)|Brasil|Lajeadense|3.5
+lalouviere_bel|10107|UR La Louvière Centre|Bélgica|La Louvière Centre|3.5
+lamia_gre|3999|PAS Lamia 1964|Grécia|PAS Lamia|3.5
+lamongan_idn|34723|Persela Lamongan|Indonésia|Persela|2.5
+lanus_arg|333|Club Atlético Lanús|Argentina|Lanús|3.3
+lapazfc_bol|17390|La Paz FC|Bolívia|La Paz|2.9
+lapintana_chi|110930|Municpal La Pintana|Chile|La Pintana|2.5
+laranjamecanicapr_br|98861|Esporte Clube Laranja Mecânica|Brasil|Laranja Mecânica|2.0
+larissa_gre|4603|AE Larisa|Grécia|Larisa|2.5
+laserena_chi|5747|Deportes La Serena|Chile|La Serena|2.8
+lask_aut|33408|LASK Linz JKU|Áustria|LASK Linz|3.5
+laspalmas_esp|472|UD Las Palmas|Espanha|Las Palmas|4.0
+lasvegas433_eua|62204|Las Vegas Lights FC|Estados Unidos|Las Vegas|3.5
+lausanne_sui|527|FC Lausanne-Sport|Suiça|FC Lausanne-Sport|3.3
+lautaro_chi|66005|Lautaro de Buin|Chile|Lautaro de Buin|4.0
+lavalleja_uru|99720|CA Lavalleja|Uruguai|Lavalleja|3.0
+lazio_it|398|Lazio Rom|Itália|Lazio|3.3
+ldu_equ|9855|LDU Quito|Equador|LDU|2.8
+lduloja_equ|19422|LDU de Loja|Equador|LDU Loja|4.0
+lecce_ita|1005|US Lecce|Itália|Lecce|3.3
+lechiagdansk_pol|4000|Lechia Gdansk|Polônia|Lechia Gdańsk|4.0
+lechpoznan_pol|238|Lech Posen|Polônia|Lech Poznań|3.8
+leczna_pol|3291|Gornik Leczna|Polônia|Górnik Łęczna|2.5
+leedsunited_ing|399|Leeds United|Inglaterra|Leeds United|4.3
+leganes_esp|1244|CD Leganés|Espanha|Leganés|3.0
+legiawarsaw|255|Legia Warschau|Polônia|Legia Warsaw|1.8
+legion433_eua|64480|Birmingham Legion FC|Estados Unidos|Legion FC|2.5
+legiondinamo_rus|0|?|?|Legion Dynamo|-2.5
+lehavre_fr|738|AC Le Havre|França|Le Havre|3.3
+leicestercity_ing|1003|Leicester City|Inglaterra|Leicester City|4.0
+leioa_esp|29733|SD Leioa|Espanha|Leioa|3.0
+leipzig_ale|23826|RasenBallsport Leipzig|Alemanha|Leipzig|2.8
+leixoes_por|3345|Leixões SC|Portugal|Leixões|3.0
+lemans_fra|1164|Le Mans FC|França|Le Mans|3.3
+lemense_cg_br|0|?|?|Lemense|1.0
+leningradets_rus|67107|FK Leningradets |Rússia|Leningradets|2.5
+lens_fr|826|RC Lens|França|Lens|2.8
+leobendorf_aut|10149|SV Leobendorf|Áustria|Leobendorf|2.5
+leon_mex|4941|Club León FC|México|León|3.3
+leon_per|25774|CD León de Huánuco|Perú|León de Huánuco|4.0
+leoncioba_br|0|?|?|Leônico|1.0
+leones_col|10136|Leones FC|Colômbia|Leones|3.0
+leones_ecu|70466|Club Leones del Norte|Equador|Leones|3.3
+leones_equ|0|Club Leones del Norte|Equador|Leones FC|3.3#id_duplicado
+leones_mex|23505|CD Leones Negros de la UdeG|México|Leones Negros|3.5
+leonesa_esp|4542|Cultural Leonesa|Espanha|Cultural Leonesa|4.0
+leotar_bih|3451|FK Leotar Trebinje|Bósnia-Herzegovina|Leotar|2.5
+lesherbiers_fra|13523|Les Herbiers VF|França|Les Herbiers|2.5
+levadia_est|5771|FCI Levadia|Estónia|FCI Levadia|2.3
+levadiakos_gre|2672|APO Levadiakos|Grécia|Levadiakos|3.3
+levante_esp|3368|UD Levante|Espanha|Levante|3.3
+levskisofia_bul|156|Levski Sofia|Bulgária|Levski Sofia|4.3
+lexington433_eua|103004|Lexington SC|Estados Unidos|Lexington SC|3.0
+leyton_ing|1150|Leyton Orient|Inglaterra|Leyton Orient|4.0
+liaoning_chn|50973|Liaoning Shenyang Urban|China|Liaoning Tieren|4.3
+liapi_kos|33206|FC Llapi|Kosovo|Llapi|3.3
+libertad_ecu|87068|Libertad FC|Equador|Libertad EQU|3.3
+libertad_equ|0|Libertad FC|Equador|Libertad FC|3.3#id_duplicado
+libertad_par|9875|Club Libertad Asunción|Paraguai|Libertad|2.8
+liefering_aut|37024|FC Liefering|Áustria|Liefering|3.0
+liege_bel|0|Royal Antwerpen FC|Bélgica|Royal Liège|2.8#id_duplicado
+liepaja_let|0|?|?|Liepāja|1.3
+lierse_bel|0|?|?|Lierse Kempenzonen|0.0
+lille_fra|1082|LOSC Lille|França|Lille|2.8
+limache_chi|26697|Club de Deportes Limache|Chile|Limache|2.8
+linares_chi|25689|Club Deportivo Linares Unido|Chile|Linares|2.5
+linares_esp|12351|Linares Deportivo|Espanha|Linares|2.5
+lincoln_gib|38204|Lincoln Red Imps FC|Gibraltar|Lincoln Red Imps|3.3
+lincoln_ing|1198|Lincoln City|Inglaterra|Lincoln City|4.0
+linense_esp|12605|Real Balompédica Linense |Espanha|Real Linense|3.5
+linense_sp|20132|Clube Atlético Linense (SP)|Brasil|Linense|3.0
+linhares_es|25993|Linhares Futebol Clube (ES)|Brasil|Linhares|3.5
+lisen_cze|24325|SK Lisen|República Checa|Líšeň|3.3
+liverpool_ing|31|FC Liverpool|Inglaterra|Liverpool|3.3
+liverpool_uru|10663|Liverpool FC Montevideo|Uruguai|Liverpool-URU|2.8
+livingston_esc|1241|Livingston FC|Escócia|Livingston|3.0
+livorno_it|1210|AS Livorno|Itália|Livorno |3.0
+livyibereg_ukr|86209|FK Livyi Bereg|Ucrânia|Livyi Bereg|1.8
+ljungskile_sue|8882|Ljungskile SK|Suécia|Ljungskile SK|3.0
+llaneros_col|38628|Llaneros FC|Colômbia|Llaneros|3.3
+lnzcherkashy_ucr|63007|LNZ Lebedyn|Ucrânia|LNZ Cherkasy|4.3
+logrones_esp|24420|UD Logroñés|Espanha|Logroñés|3.0
+lokeren_bel|7773|KSC Lokeren-Temse|Bélgica|Lokeren-Temse|3.5
+lokokiev_ucr|27227|Lokomotyv Kiew|Ucrânia|Lokomotyv Kyiv|4.0
+lokomotiv_bul|730|Lokomotiv Sofia|Bulgária|Lokomotiv Sofia|4.3
+lokomotiv_rus|932|Lokomotiv Moskau|Rússia|Lokomotiv Moscow|2.8
+lokomotiv_uzb|15309|Lokomotiv Tashkent|Uzbequistão|Lokomotiv|2.7
+lokoplovdiv_bul|2259|Lokomotive Plovdiv|Bulgária|Lokomotiv Plovdiv|4.3
+lommelbel|5026|Lommel SK|Bélgica|Lommel|2.3
+lommelunited_bel|0|?|?|Lommel United|0.0
+londerzeel_bel|10473|SK Londerzeel|Bélgica|Londerzeel|3.0
+londrina_pr|1693|Londrina Esporte Clube (PR)|Brasil|Londrina|3.5
+lonestar_usa|25467|Philadelphia Union|Estados Unidos|Philadelphia Union|2.3
+lorient_fr|1158|FC Lorient|França|Lorient|3.3
+losandes_arg|5208|CA Los Andes|Argentina|Los Andes|3.0
+loscaimanes_per|37578|CCD Los Caimanes|Perú|Los Caimanes|2.5
+loschankas_per|0|Cultural Santa Rosa|Perú|Los Chankas|3.3#id_duplicado
+lotaschwager_chi|19009|CD Lota Schwager|Chile|Lota Schwager|4.0
+loudoun433_eua|68031|Loudoun United FC|Estados Unidos|Loudoun United|4.0
+louisville433_eua|46316|Louisville City FC|Estados Unidos|Louisville City|4.0
+louletano_por|3352|Louletano DC|Portugal|Louletano|2.5
+loznica_srb|3069|FK Loznica|Sérvia|Loznica|3.0
+luchvladivostok_rus|4057|Luch Vladivostok|Rússia|Luch Vladivostok|4.0
+lucko_cro|12109|NK Lucko|Croácia|NK Lucko |3.0
+ludogorets_bul|31614|PFK Ludogorets Razgrad|Bulgária|Ludogorets|2.8
+lugano_sui|2790|FC Lugano|Suiça|FC Lugano|3.3
+lugo_esp|11000|CD Lugo|Espanha|Lugo|3.0
+luminensema_br|0|?|?|Luminense|0.9
+lusitania_por|8189|Lusitânia FC Lourosa|Portugal|Lusitânia Lourosa|4.0
+lusitaniaacores_por|6896|SC Lusitânia|Portugal|Lusitânia dos Açores |4.0
+lusitano_por|40582|Lusitano FCV|Portugal|Lusitano FCV|4.0
+luton_ing|1031|Luton Town|Inglaterra|Luton Town|4.0
+luverdensemt_bra|21599|Luverdense Esporte Clube (MT)|Brasil|Luverdense|3.5
+luzern_sui|434|FC Luzern|Suiça|Luzern|3.3
+luziania_df_bra|25582|Associação Atlética Luziânia (DF)|Brasil|Luziania|3.0
+lyngby_din|369|Lyngby BK|Dinamarca|Lyngby BK|2.8
+lyon|1041|Olympique Lyon|França|Olympique Lyonnais|1.8
+lyonduchere_fra|17768|Sporting Club de Lyon|França|Lyon-Duchère|4.0
+macaerj_bra|4906|Macaé Esporte Futebol Clube (RJ)|Brasil|Macaé|3.5
+macapa_ap|26494|Esporte Clube Macapá (AP)|Brasil|Macapá|3.5
+macara_equ|17426|CD Macará|Equador|Macará|3.3
+maccabi_rsa|65371|Maccabi FC Johannesburg|África do Sul|Maccabi Johannesburg|4.0
+maccabihaifa_isr|1064|Maccabi Haifa|Israel|Maccabi Haifa|4.3
+maccabinetanya_isr|5223|Maccabi Netanya|Israel|Maccabi Netanya|4.3
+machester_ing|985|Manchester United|Inglaterra|Manchester United|4.3
+machestercity_ing|281|Manchester City|Inglaterra|Manchester City|4.3
+machidazelvia_jap|23568|Machida Zelvia|Japão|Machida Zelvia|4.3
+macvasabac_srb|4657|FK Macva Sabac|Sérvia|Mačva Šabac|4.3
+madura_idn|41654|Madura United FC|Indonésia|Madura United|4.3
+madureira_bra|4907|Madureira Esporte Clube (RJ)|Brasil|Madureira|3.0
+mafra_por|7056|CD Mafra|Portugal|Mafra|3.0
+magallanes_chi|13394|Magallanes CF|Chile|Magallanes|3.0
+magdeburg_ale|187|1.FC Magdeburg|Alemanha|Magdeburg|3.0
+magesi_rsa|54146|Magesi FC|África do Sul|Magesi|3.0
+maghrebfes_mar|0|MAS Fes|Marrocos|MAS Fès |4.3#id_duplicado
+maguary_pe|103697|Associação Atlética Maguary|Brasil|Maguary-PE|3.0
+mahgrebfes_mar|3282|MAS Fes|Marrocos|Maghreb Fès|2.8
+mahshahr_iri|68807|Mes Shahr Babak FC|Irão|Mes Shahr Babak|3.3
+makassar_idn|14104|PSM Makassar|Indonésia|PSM Makassar|4.3
+malaga_esp|1084|FC Málaga|Espanha|Málaga|3.3
+malatyaspor_tur|19789|Yeni Malatyaspor|Turquia|Yeni Malatyaspor|4.0
+malavan_iri|0|?|?|Malavan|0.5
+malleco_chi|48004|Malleco Unido|Chile|Malleco Unido Joven|4.0
+mallorca_esp|237|RCD Mallorca|Espanha|Mallorca|2.5
+malmo_sue|496|Malmö FF|Suécia|Malmo|9.9#corrigido_1711
+malutunited_idn|97916|Putra Jombang FC|Indonésia|Malut United|2.8
+mamelodisundows_afs|6356|Mamelodi Sundowns FC|África do Sul|Mamelodi Sundowns|4.3
+mamore_mg|25216|Esporte Clube Mamoré (MG)|Brasil|Mamoré|3.0
+managua_nic|0|?|?|Managua FC|1.3
+manauara_br|0|?|?|Manauara|1.0
+manaus_bra|46022|Manaus Futebol Clube|Brasil|Manaus|3.0
+maniladigger_fil|106490|Manila Digger FC|Filipinas|Manila Digger|4.3
+manisa_tur|0|Manisa FK|Turquia|Manisa FK|3.0#id_duplicado
+mannsdorf_aut|19578|FC Marchfeld Donauauen|Áustria|Marchfeld Donauauen|4.0
+mansfield_ing|3820|Mansfield Town|Inglaterra|Mansfield Town|4.0
+mansoura_egi|43316|Kahraba Ismailia|Egito|Kahraba Ismailia|4.0
+manta_equ|18099|Manta FC|Equador|Manta|3.3
+mantova_ita|2581|Mantova 1911|Itália|Mantova |2.5
+maracana_ce|22352|Maracanã Esporte Clube (CE)|Brasil|Maracanã|3.0
+maranguape_ce|66164|Maranguape FC (CE)|Brasil|Maranguape|3.0
+maranhaoma_bra|34293|Maranhão Atlético Clube (MA)|Brasil|Maranhão|3.0
+marciliodiassc_bra|4759|Clube Náutico Marcílio Dias (SC)|Brasil|Marcílio Dias|3.5
+mardin_tur|68377|Mardin Fosfat Spor|Turquia|Mardin 1969|3.5
+maribor_esl|0|?|?|Maribor|1.3
+marica_rj|63296|Maricá Futebol Clube|Brasil|Maricá|3.0
+marilia_sp|3334|Marília Atlético Clube (SP)|Brasil|Marília|3.0
+maringapr|33003|Maringá Futebol Clube (PR)|Brasil|Maringá|3.5
+maritimo_por|1301|CS Marítimo|Portugal|Marítimo|3.3
+maritzburg_rsa|14187|Maritzburg United FC|África do Sul|Maritzburg United|4.3
+mariupol_ucr|6993|FK Mariupol|Ucrânia|Mariupol|3.0
+martinledesma_par|17487|Club General Martín Ledesma|Paraguai|Martín Ledesma|3.5
+marumo_rsa|61852|Tshakhuma Tsha Madzivhandila FC|África do Sul|Marumo Gallants|4.3
+mash'al_uzb|13649|Mashal Mubarek|Uzbequistão|Mash'al|3.8
+mashukkmv_rus|11123|Mashuk-KMV Pyatigorsk|Rússia|Mashuk-KMV|3.5
+mattersburg_aut|856|SV Mattersburg|Áustria|Mattersburg|2.5
+mauerwerk_aut|24547|FC Mauerwerk|Áustria|Mauerwerk|3.0
+mazatlán_mex|82696|Mazatlán FC|México|Mazatlán FC|3.0
+mazembe_con|0|?|?|TP Mazembe|-1.0
+mcalger_arl|8850|MC Algier|Argélia|MC Algiers|2.8
+mcoran_arl|8851|MC Oran|Argélia|MC Oran|4.3
+medjimurje_cro|6087|NK Medjimurje Cakovec|Croácia|Medjimurje|2.5
+meizhouhakka_chn|38929|Meizhou Hakka|China|Meizhou Hakka|4.0
+meizhoutechand_chn|38865|Guangdong Southern Tigers|China|Guangdong Southern|3.5
+mejillones_chi|27149|Club Deportivo Municipal Mejillones|Chile|Municipal Mejillones|4.0
+mekelle_eti|62586|Mekelle Kenema FC|Etiópia|Mekelle 70|2.5
+meknes_mar|30625|COD Meknès|Marrocos|COD Meknès |4.3
+melaka_may|0|?|?|Melaka FC|1.3
+melbournecityfc_aus|25580|Melbourne City FC|Austrália|Melbourne City|4.3
+melbournevictory_aus|7006|Melbourne Victory|Austrália|Melbourne Victory|4.3
+melgar_per|2734|FBC Melgar|Perú|Melgar|3.3
+melipilla_chi|12949|Deportes Melipilla|Chile|Deportes Melipilla|4.0
+memphis433_eua|69166|Memphis 901 FC|Estados Unidos|Memphis 901|4.0
+merelinense_por|24994|Merelinense FC|Portugal|Merelinense|3.0
+meskerman_ira|19628|Mes Kerman|Irão|Mes Kerman|4.0
+mesrafsanjan_ira|28344|Mes Rafsanjan|Irão|Mes Rafsanjan|4.0
+metalac_srb|37724|FK Metalac Futog|Sérvia|Metalac|2.4
+metalacgm_srb|12135|FK Metalac Gornji Milanovac|Sérvia|Metalac Gornji Milanovac|5.0
+metalist_ucr|83678|Metal Kharkiv|Ucrânia|Kharkiv Metalist|4.0
+metalistkharkiv_ucr|83678|Metal Kharkiv|Ucrânia|Metalist Kharkiv|4.0
+metallurglipetsk_rus|3723|Metallurg Lipetsk|Rússia|Metallurg Lipetsk|4.0
+metalourg_uzb|20117|Metallurg Bekabad|Uzbequistão|Metallurg|2.5
+metalurg_ucr|0|MFK Metalurg Zaporizhya|Ucrânia|Metalurh Zaporizhya|2.5#id_duplicado
+metalurgzaporizhya_ucr|61761|MFK Metalurg Zaporizhya|Ucrânia|Metalurg|2.5
+metlaoui_tun|0|?|?|ES Metlaoui|0.0
+metropolitanos_ven|42918|Metropolitanos FC|Venezuela|Metropolitanos|3.3
+metropolitanosc_bra|4250|Clube Atlético Metropolitano (SC)|Brasil|Metropolitano|3.0
+metz_fr|347|FC Metz|França|Metz|3.0
+meux_bel|11939|RFC Meux|Bélgica|Meux|2.5
+mfk_ucr|48728|FK Mykolaiv|Ucrânia|Mykolaiv|3.0
+miamifc433_eua|42814|Miami FC|Estados Unidos|Miami FC|3.0
+middlesbrough_ing|641|FC Middlesbrough|Inglaterra|Middlesbrough|3.0
+midtjylland_din|865|FC Midtjylland|Dinamarca|Midtjylland|3.3
+miedz_pOl|8936|Miedz Legnica|Polônia|Miedź Legnica|4.0
+mielec_pol|22431|Stal Mielec|Polônia|Stal Mielec|4.0
+miguelense_br|0|?|?|Miguelense|1.0
+miirassol_sp|3876|Mirassol Futebol Clube (SP)|Brasil|Mirassol|3.8
+milaj_ucr|0|?|?|Minai|0.0
+milan_it|5|AC Mailand|Itália|Milan|3.3
+millionarios_col|2350|Millonarios FC|Colômbia|Millonarios|3.3
+millwall_ing|1028|FC Millwall|Inglaterra|Millwall|3.0
+milsami_mol|30686|FC Milsami Orhei|Moldávia|Milsami Orhei|4.3
+mineirosgo_bra|20888|Mineiros Esporte Clube (GO)|Brasil|Mineiros GO|3.5
+mineros_ven|17194|Mineros de Guayana|Venezuela|Mineros de Guayana|4.0
+mineroszacatecas_mex|44772|Mineros de Zacatecas|México|Zacatecas|2.5
+minnesota433_eua|56089|Minnesota United FC|Estados Unidos|Minnesota United|4.3
+minsk_bie|23664|FK Minsk|Bielorrússia|FK Minsk|3.3
+miramarmisiones_uru|7477|Miramar Misiones|Uruguai|Miramar Misiones|4.0
+miramarpb_bra|103710|Miramar Esporte Clube|Brasil|Miramar|3.0
+mirandela_por|10005|SC Mirandela|Portugal|Mirandela|3.0
+mirandes_esp|13222|CD Mirandés|Espanha|Mirandés|3.0
+mislelmakkasa_egi|0|?|?|Al Makkasa|0.0
+mitohollyhock_jap|21975|Mito HollyHock|Japão|Mito HollyHock|4.3
+mixto_mt|11900|Mixto Esporte Clube (MT)|Brasil|Mixto|3.5
+mjallby_sue|2719|Mjällby AIF|Suécia|Mjällby AIF|4.3
+mkdons_ing|0|?|?|MK Dons|0.0
+mlada_cze|5546|FK Mladá Boleslav|República Checa|Mladá Boleslav|4.3
+mladostlucani_srb|6622|FK Mladost Lucani|Sérvia|Mladost Lučani|4.3
+mlvitebsk_blr|36596|Dnepr Rogachev|Bielorrússia|ML Vitebsk|2.3
+modena_ita|1385|Modena FC 2018|Itália|Modena|3.0
+modern_egi|68770|Coca-Cola FC|Egito|Modern SC|3.3
+mogimirim_bra|1784|Mogi Mirim Esporte Clube (SP)|Brasil|Mogi Mirim|4.0
+mohammedia_mar|2073|SC Chabab Mohammedia|Marrocos|Chabab Mohammedia|4.0
+mojzel_sau|0|?|?|Al-Mujazzal|0.5
+molde_nor|687|Molde FK|Noruega|Molde FK|3.3
+molvidi_hun|11107|MOL Fehérvár FC|Hungria|Fehérvár|2.5
+monaco_fr|162|AS Monaco|França|Monaco |3.3
+monaguas_ven|14596|Monagas SC|Venezuela|Monagas|3.3
+monastir_tun|0|?|?|US Monastirienne|0.0
+monchengladbach_ale|4120|1.FC Mönchengladbach|Alemanha|B. Mönchengladbach|2.9
+monopoli_ita|33734|SS Monopoli 1966|Itália|Monopoli|2.5
+monscalpe_gib|42546|Mons Calpe SC|Gibraltar|Mons Calpe|4.3
+monsoon_rs_bra|103992|Monsoon Futebol Clube|Brasil|Monsoon FC|3.0
+monteazul_sp|25671|Atlético Monte Azul (SP)|Brasil|Monte Azul|4.0
+monterey433_eua|87631|Monterey Bay FC|Estados Unidos|Monterey Bay|4.0
+monteroraima_rr|119625|Monte Roraima FC|Brasil|Monte Roraima |4.0
+monterrey_mex|2407|CF Monterrey|México|Monterrey|3.3
+montevideotorque_uru|37535|Montevideo City Torque|Uruguai|Montevideo Torque|3.8
+montpellier_fra|969|Montpellier HSC|França|Montpellier|2.5
+montreal433_eua|4078|Club de Foot Montréal|Estados Unidos|CF Montréal|3.3
+montrose_esc|3030|Montrose FC|Escócia|Montrose|3.0
+monza_ita|2919|AC Monza|Itália|Monza|3.3
+moquegua_per|114625|UCV Moquegua|Perú|Moquegua|2.8
+mordoviasaransk_rus|11126|Mordovia Saransk|Rússia|Mordoviya Saransk|2.5
+moreirense_por|979|Moreirense FC|Portugal|Moreirense|3.3
+morrinhosgo_bra|27240|Morrinhos Futebol Clube (GO)|Brasil|Morrinhos|3.5
+morton_esc|3026|Greenock Morton FC|Escócia|Greenock Morton|4.0
+morvantcaledonia_trt|8784|Morvant Caledonia United|Trinidad e Tobago|Morvant Caledonia United|3.0
+mossoro_rn|104783|Mossoró Esporte Clube (RN)|Brasil|Mossoró|3.5
+mostaganem_alg|32178|ES Mostaganem|Argélia|ES Mostaganem|4.0
+motagua_hon|9708|CD Motagua Tegucigalpa|Honduras|Motagua|2.8
+motema_rdg|0|DC Motema Pembe|RD do Congo|Motema Pembe|1.5#conf<2
+motherwell_esc|987|Motherwell FC|Escócia|Motherwell|3.3
+motoclubma_bra|12009|Moto Club de São Luís (MA)|Brasil|Moto Club|3.0
+moura_por|25811|Moura AC|Portugal|Moura|3.0
+mthatha_rsa|51616|Mthatha Bucks FC|África do Sul|Mthatha Bucks|4.0
+mtk_hun|634|MTK Budapest|Hungria|MTK Budapest|4.3
+muangthong_tai|21283|SCG Muangthong United|Tailândia|Muangthong United|4.0
+mumbai_ind|45274|Mumbai City FC|Índia|Mumbai City|4.3
+munchen1860_ale|72|TSV 1860 München|Alemanha|1860 München|3.5
+municipal_per|66429|Club Deportivo Municipal|Perú|Deportivo Municipal|4.0
+municipalsantiago_chi|66513|Municipal Santiago|Chile|Municipal Santiago|4.0
+murcia_esp|34148|UCAM Murcia|Espanha|UCAM Murcia|4.0
+muricial|12914|Murici Futebol Clube (AL)|Brasil|Murici|3.5
+murom_rus|54924|FK Murom|Rússia|Murom|3.0
+mushucruna_equ|25576|Mushuc Runa SC|Equador|Mushuc Runa|4.3
+musingen_sui|4369|FC Münsingen|Suiça|FC Münsingen|3.0
+mvv_hol|384|MVV Maastricht|Holanda|MVV Maastricht|4.0
+nacional_am|0|?|?|Nacional - AM|0.0
+nacional_col|8172|Atlético Nacional|Colômbia|Atlético Nacional|4.3
+nacional_par|7098|Club Nacional Asunción|Paraguai|Nacional-PAR|2.7
+nacional_pb|0|?|?|Nacional-PB|-1.7
+nacional_por|982|CD Nacional|Portugal|Nacional|3.3
+nacional_pr|0|?|?|Nacional - PR|0.0
+nacional_sp|0|?|?|Nacional - SP|0.0
+nacional_uru|866|Club Nacional|Uruguai|Nacional|3.2
+nacionalpotosi_bol|23171|CA Nacional Potosí|Bolívia|Nacional Potosí|4.3
+naftan_bie|8563|Naftan Novopolotsk|Bielorrússia|Naftan|2.8
+naftmasjedsoleyman_ira|0|?|?|Naft MIS|-2.2
+nagaworld_cmj|0|?|?|Montana|1.0
+nagoyagrampus_jap|1066|Nagoya Grampus|Japão|Nagoya Grampus|4.3
+najran_ara|26586|Najran SC|Arábia Saudita|Najran|3.0
+nakhonratchasima_tai|27070|Nakhonratchasima Mazda FC|Tailândia|Nakhonratchasima Mazda FC|4.0
+namur_bel|3728|Union Namur Fosses-la-Ville|Bélgica|Namur|2.5
+nancy_fr|143207|Nancy FC|França|Nancy|2.9
+nandasmo_nic|0|?|?|Nandasmo|1.0
+nantes_fr|995|FC Nantes|França|Nantes|3.0
+nantong_chn|46487|Nantong Zhiyun|China|Nantong Zhiyun|4.0
+napoli_it|6195|SSC Neapel|Itália|Napoli|3.3
+napredak_srb|788|FK Napredak Krusevac|Sérvia|Napredak Krusevac|4.0
+nasaf_uzb|20591|Nasaf Qarshi|Uzbequistão|Nasaf|2.8
+nasarawa_nga|15723|Nasarawa United|Nigéria|Nasarawa United|4.3
+nashville433_eua|63966|Nashville SC|Estados Unidos|Nashville SC|3.3
+nasr_mar|103954|Union Yacoub El-Mansour|Marrocos|Union Yacoub El-Mansour |5.0
+nassajimazandaran_ira|26013|FC Nassaji Mazandaran|Irão|FC Nassaji|2.8
+nationalbank_egi|62448|Bank El Ahly|Egito|Bank El Ahly|4.3
+nauas_ac|78897|Náuas Esporte Clube|Brasil|Náuas|3.0
+nautico|2646|Clube Náutico Capibaribe|Brasil|Náutico|3.0
+nauticorr_bra|0|Clube Náutico Capibaribe|Brasil|Náutico-RR |3.0#id_duplicado
+naval_chi|19649|Naval de Talcahuano|Chile|Deportes Naval|2.5
+navbahor_uzb|15310|Navbahor Namangan|Uzbequistão|Navbahor|2.8
+naviraiense_br|0|?|?|Naviraiense|1.0
+navy_tai|55227|Lamphun Warrior FC|Tailândia|Lamphun Warriors|4.3
+nec_hol|467|NEC Nijmegen|Holanda|NEC Nijmegen|4.3
+necaxa_mex|1146|Club Necaxa|México|Necaxa|3.3
+neftchi-kochkor_kgz|34660|Neftchi Kochkor-Ata|Quirguistão|Neftchi Kochkor-Ata|3.3
+neftchi_uzb|13306|Neftchi Fergana|Uzbequistão|Neftchi|2.8
+neftci_aze|0|?|?|Neftçi Baku|0.8
+neftekhimik_rus|3733|Neftekhimik Nizhnekamsk|Rússia|Neftekhimik|2.5
+negerisembilan_may|12363|Negeri Sembilan FA|Malásia|Negeri Sembilan FC|2.3
+neimongol_chn|36640|Inner Mongolia Zhongyou|China|Inner Mongolia Zhongyou|5.0
+neman_bie|14178|Neman Grodno|Bielorrússia|Neman Grodno|4.3
+neom_ara|34911|Al-Suqoor|Arábia Saudita|NEOM|3.3
+nestos_gre|0|?|?|Nestos Chrysoupolis|0.0
+neuchatel_sui|625|Neuchâtel Xamax|Suiça|Neuchâtel Xamax|4.0
+neusiedl_aut|9114|SC Neusiedl/See|Áustria|Neusiedl/See|4.0
+newcastle_aus|5551|Newcastle United Jets|Austrália|Newcastle Jets|3.8
+newcastle_ing|762|Newcastle United|Inglaterra|Newcastle |2.8
+newengland433_eua|626|New England Revolution|Estados Unidos|New England Revolution|5.3
+newmexico433_eua|70056|New Mexico United|Estados Unidos|New Mexico United|5.0
+newoldboys_ar|1286|Club Atlético Newell's Old Boys|Argentina|Newell's Old Boys|6.3
+newyorkcity_eua|40058|New York City FC|Estados Unidos|New York City|5.3
+nice_fra|417|OGC Nizza|França|Nice|2.8
+nigertornadoes_nga|17025|Niger Tornadoes|Nigéria|Niger Tornadoes|4.3
+nikivolou_gre|5572|Niki Volou|Grécia|Niki Volos|4.0
+nimes_fr|1160|Nîmes Olympique|França|Nimes Olympique|4.0
+niortais_fr|1161|Chamois Niortais FC|França|Chamois Niort|2.5
+nizhnynovgorod_rus|49702|FK Nizhny Novgorod|Rússia|Nizhny Novgorod|4.0
+nkana_zam|26385|Nkana FC|Zâmbia|Nkana|3.0
+nkzagreb_cro|11194|NK Lokomotiva Zagreb|Croácia|Lokomotiva Zagreb |4.3
+nogoomfc_egi|41759|Nogoom FC|Egito|Nogoom|3.0
+nordsjaelland_din|0|?|?|FC Nordsjælland|0.0
+noroeste_bra|15047|Esporte Clube Noroeste (SP)|Brasil|Noroeste|3.0
+norrby_sue|110717|Norrby SK|Suécia|Norrby IF|3.0
+norrkoping_sue|2844|IFK Norrköping|Suécia|IFK Norrköping|4.0
+northampton_ing|1302|Northampton Town|Inglaterra|Northampton Town|4.0
+northcarolina433_eua|11228|North Carolina FC|Estados Unidos|North Carolina|3.9
+northmg_br|0|?|?|North|0.0
+norwichcity_ing|1123|Norwich City|Inglaterra|Norwich City|4.0
+nosta_rus|11135|Nosta Novotroitsk|Rússia|NoSta Novotroitsk|4.0
+nottinghamforest_ing|703|Nottingham Forest|Inglaterra|Nottingham Forest|4.3
+notts_ing|0|?|?|Notts Country|-2.5
+novaiguacu_rj|16108|Nova Iguaçu Futebol Clube (RJ)|Brasil|Nova Iguaçu|4.5
+novamutum_ba_mt|86822|Nova Mutum Esporte Clube (MT)|Brasil|Nova Mutum|4.5
+novara_it|6692|Novara Calcio|Itália|Novara|3.0
+novirazar_srb|4633|FK Novi Pazar|Sérvia|Novi Pazar|4.3
+novohamburgo_bra|8794|Esporte Clube Novo Hamburgo (RS)|Brasil|Novo Hamburgo|4.0
+novorinzontino_sp|37474|Grêmio Novorizontino (SP)|Brasil|Novorizontino|3.0
+novosibirsk_ru|0|?|?|Novosibirsk|1.0
+nsirunavik_fro|11540|NSÍ Runavík|Ilhas Faroe|NSÍ Runavík|4.3
+nsmura_elv|0|?|?|Mura|-2.2
+nublense_chi|14723|CD Ñublense|Chile|Ñublense |3.3
+nuevachicago_arg|10534|Nueva Chicago|Argentina|Nueva Chicago|4.0
+nueveoctubreba_equ|19101|AD Nueve de Octubre|Equador|Nueve de Octubre|4.0
+numancia_esp|2296|CD Numancia |Espanha|Numancia|3.0
+nurnberg_ale|4|1.FC Nürnberg|Alemanha|Nürnberg|3.0
+nwredbull433_eua|0|?|?|New York Red Bulls|0.0
+nyiregyhaza_hun|6058|Nyíregyháza Spartacus|Hungria|Nyíregyháza Spartacus|4.3
+nyonnais_sui|5507|FC Stade Nyonnais|Suiça|FC Stade Nyonnais|4.0
+nyva_ucr|2712|Nyva Ternopil|Ucrânia|Nyva Ternopil|4.0
+oakland433_eua|69044|Oakland Roots SC|Estados Unidos|Oakland Roots|4.0
+obolon_ucr|39097|FK Obolon Kiew|Ucrânia|Obolon Kiev|2.8
+oceancity_eua|16925|Ocean City Nor'easters|Estados Unidos|Ocean City Nor'easters|6.0
+oddgrenland_nor|1058|Odds BK|Noruega|Odds|2.5
+odense_din|173|Odense Boldklub|Dinamarca|Odense BK|2.8
+odra_pol|5699|Odra Opole|Polônia|Odra Opole|4.0
+oeirense_pi|96019|Associação Atlética Oeirense|Brasil|Oeirense|3.0
+oestesp_bra|0|Oeste FC (SP)|Brasil|Osasco Sporting|3.0#nome_sem_token_comum
+ofi_gre|653|OFI Kreta|Grécia|OFI Crete|2.8
+ofkbeograd_srb|53|OFK Belgrad|Sérvia|OFK Beograd|2.8
+ohiggins_chi|11470|CD O'Higgins|Chile|O´Higgins|4.3
+ohleuven_bel|2727|Oud-Heverlee Leuven|Bélgica|Leuven|5.0#conferido_wikidata_2411
+ohod_ara|26587|Ohod Al-Medina|Arábia Saudita|Ohod Club|3.0
+okzhetpes_caz|19662|Okzhetpes Kokshetau|Cazaquistão|Okzhetpes|2.8
+olaria_rj|1516|Olaria Atlético Clube (RJ)|Brasil|Olaria|3.0
+olbia_ita|9826|Olbia Calcio 1905|Itália|Olbia|2.5
+oldham_ing|1078|Oldham Athletic|Inglaterra|Oldham Athletic|4.0
+olhanense_por|4750|SC Olhanense|Portugal|Olhanense|3.0
+olimpia_ba_par|53790|Olimpia de Itá|Paraguai|Olimpia de Itá|4.0
+olimpia_esl|4772|NK Olimpija Ljubljana|Eslovénia|Olimpija Ljubljana|2.3
+olimpia_hon|2720|CD Olimpia|Honduras|Olimpia Tegucigalpa|3.3
+olimpia_par|629|Olimpia Asunción|Paraguai|Olimpia|3.3
+olimpiagrudziadz_pol|26564|Olimpia Grudziadz|Polônia|Olimpia Grudziądz|4.0
+olimpico_se|0|?|?|Olímpico|-2.5
+olimpik_ucr|23611|Olimpik Donetsk|Ucrânia|Olimpik Donetsk |4.0
+olimpo_arg|7468|Club Olimpo|Argentina|Olimpo|3.0
+oliveirense_por|8827|UD Oliveirense|Portugal|Oliveirense|3.0
+olmedo_equ|9854|CD Olmedo|Equador|Olmedo|3.0
+olot_ba_esp|38456|UE Olot|Espanha|Olot|2.5
+olsabrakel_bel|2340|Olsa Brakel|Bélgica|Olsa Brakel|4.0
+olympiakos_gre|683|Olympiakos Piräus|Grécia|Olympiakos|2.8
+olympique_tun|8117|Olympique Beja|Tunísia|Olympique Béja|4.3
+olympiqueakbou_arl|40319|ORB Akbou|Argélia|Olympique Akbou|4.3
+olympiquedcheira_mar|59771|Olympique Dcheira|Marrocos|Olympique Dcheïra|4.0
+olympiquemarseile_fra|244|Olympique Marseille|França|Olympique Marseille|4.3
+omaha433_eua|77059|Union Omaha|Estados Unidos|Union Omaha|4.0
+omdurman_sud|101315|Hilal Al-Sahil SC|Sudão|Al-Hilal|3.5
+omonianicosia_chp|829|Omonia Nikosia|Chipre|Omonia Nicosia|4.3
+oncecaldas_col|6984|Once Caldas|Colômbia|Once Caldas |4.3
+oostende_bel|2861|KV Oostende|Bélgica|Oostende|2.5
+oosterwijk_bel|0|?|?|Oosterwijk|0.0
+opava_cze|479|Slezsky FC Opava|República Checa|Opava|2.5
+operario_pr|27214|Operário Ferroviário EC (PR)|Brasil|Operário PR|3.0
+operarioam_br|0|Operário Alfa EC (AM)|Brasil|Operário Alfa EC |1.5#conf<2
+operarioms_bra|32386|Operário Futebol Clube (MS)|Brasil|Operário-MS|3.5
+operariovg_mt|0|?|?|Operário - MT|0.0
+orange433_eua|31068|Orange County SC|Estados Unidos|Orange County|4.0
+oratorio_ap|53471|Oratório Recreativo Clube (AP)|Brasil|Oratório|3.0
+ordabasy_caz|16779|Ordabasy Shymkent|Cazaquistão|Ordabasy|2.8
+orebro_sue|1056|Örebro SK|Suécia|Örebro SK|3.0
+orenburg_rus|14589|FK Orenburg|Rússia|Orenburg|3.3
+orense_equ|36020|Orense SC|Equador|Orense|3.3
+orgryte_sue|1118|Örgryte IS|Suécia|Örgryte IS|2.8
+oriental_uru|45741|Club Oriental|Uruguai|Oriental|3.0
+orientepetrolero_bol|6985|CD Oriente Petrolero|Bolívia|Oriente Petrolero|4.3
+orijent_cro|9554|HNK Orijent Rijeka|Croácia|Orijent Rijeka|3.5
+orlandocity433_eua|45604|Orlando City SC|Estados Unidos|Orlando City|4.3
+orlandopirates_afs|2557|Orlando Pirates|África do Sul|Orlando Pirates|4.3
+orleans_fra|10868|US Orléans|França|Orleans|3.0
+orsomarso_col|52845|Orsomarso SC|Colômbia|Orsomarso|3.0
+osasuna_esp|331|CA Osasuna|Espanha|Osasuna|3.3
+osijek_cro|327|NK Osijek|Croácia|Osijek|3.3
+osmanlispor_tur|2944|Ankaraspor|Turquia|Ankaraspor|3.0
+osnabruck_ale|81|VfL Osnabrück|Alemanha|Osnabrück|2.5
+osorno_chi|14753|CD Provincial Osorno|Chile|Osorno|2.5
+oss_hol|1228|TOP Oss|Holanda|Top Oss|4.0
+osters_sue|1236|Östers IF|Suécia|Östers IF|2.5
+ostersunds_sue|9614|Östersunds FK|Suécia|Östersunds FK|3.0
+otelulgalat_rom|4959|SC Otelul Galati|Roménia|Otelul Galati|4.3
+oudenaarde_bel|6304|KSV Oudenaarde|Bélgica|Oudenaarde|2.5
+oujda_mar|0|?|?|MC Oudja|0.0
+ovalle_chi|66291|Provincial Ovalle|Chile|Provincial Ovalle|4.0
+ovetense_par|76729|Ovetense FC|Paraguai|Ovetense|3.0
+oxford_ing|988|Oxford United|Inglaterra|Oxford United|4.0
+pacajusce_bra|72480|Pacajus Esporte Clube|Brasil|Pacajus|3.0
+pachuca_mex|4035|CF Pachuca|México|Pachuca|3.3
+pacosferreira_por|2995|FC Paços de Ferreira|Portugal|Paços de Ferreira|4.0
+paderborn_ale|127|SC Paderborn 07|Alemanha|SC Paderborn|2.8
+padova_ita|3037|Calcio Padova|Itália|Padova|3.0
+paechania_gre|37276|PAE Chania|Grécia|PAE Chania|4.0
+paganese_ita|19164|Paganese Calcio 1926|Itália|Paganese|2.5
+pahang_may|0|?|?|Penang FC|1.3
+paide_est|23371|Paide Linnameeskond|Estónia|Paide Linnameeskond|4.3
+pakhtakor_ubz|0|?|?|Pakhtakor|0.8
+paks_hun|0|Paksi FC|Hungria|Paks FC|3.3#nome_sem_token_comum
+palermo_it|458|Palermo FC|Itália|Palermo|3.0
+palestino_chi|6536|CD Palestino|Chile|Palestino|3.3
+palmas_to|48003|Palmas Futebol e Regatas|Brasil|Palmas|2.5
+palmeiras|1023|SE Palmeiras São Paulo|Brasil|Palmeiras|3.3
+palmeirrn_bra|0|?|?|Palmeira|-2.6
+panachaiki_gre|1837|Panachaiki GE|Grécia|Panachaiki|3.0
+panamaoeste_pan|18820|Alianza FC Panama|Panamá|SD Panamá Oeste|2.8
+panarkadikos_gre|37782|Panarkadikos AO|Grécia|Panarkadikos|2.5
+panatinaikos_gre|265|Panathinaikos Athen|Grécia|Panathinaikos|3.3
+panetolikos_gre|6418|Panetolikos GFS|Grécia|Panetolikos|3.3
+panevezys_lit|49149|FK Panevezys|Lituânia|Panevėžys|3.3
+panionios_gre|169|Panionios Athen|Grécia|Panionios|3.0
+panserraikos_gre|3385|Panserraikos|Grécia|Panserraikos|3.0
+pantanal_ms|0|Associação Atlética Portuguesa (MS)|Brasil|Pantanal|3.5#nome_sem_token_comum
+panthrakikos_gre|7185|Panthrakikos Komotini|Grécia|Panthrakikos|3.0
+paok_gre|1091|PAOK Thessaloniki|Grécia|PAOK Thessaloniki|4.3
+paracatu_df_bra|87733|Unaí EC|Brasil|Unaí|2.9
+paradouac_arl|30929|Paradou AC|Argélia|Paradou AC|3.0
+paragominas_pa|87800|Paragominas Futebol Clube (PA)|Brasil|Paragominas|3.5
+parana|309|Paraná Clube|Brasil|Paraná|3.0
+paranavai_pr|17299|Atlético Clube Paranavaí (PR)|Brasil|Paranavaí|3.0
+paranoa_bra|74824|Paranoá Esporte Clube|Brasil|Paranoá|3.0
+pardubice_cze|1496|FK Pardubice|República Checa|Pardubice|3.3
+parintins_bra|104329|Parintins Futebol Clube (AM)|Brasil|Parintins|3.0
+paris_fra|10004|Paris FC|França|Paris FC|3.3
+parissaintgermain_fr|583|FC Paris Saint-Germain|França|Paris Saint Germain|5.3
+parma_ita|130|Parma Calcio 1913|Itália|Parma|2.8
+parnahyba_br|0|?|?|Parnahyba|1.0
+partizan_ser|669|FK Partizan Belgrad|Sérvia|Partizan|2.8
+pas_gre|2671|PAS Giannina|Grécia|PAS Giannina|4.0
+passofundo_rs|22690|Esporte Clube Passo Fundo (RS)|Brasil|Passo Fundo|4.5
+pathumunited_tai|25444|BG Pathum United|Tailândia|Pathum United|3.8
+patriotas_col|18231|Boyacá Patriotas|Colômbia|Patriotas|3.0
+patriotaspr_br|0|?|?|Patriotas - PR|0.0
+patrocinense_mg|60817|CA Patrocinense (MG)|Brasil|Patrocinense|3.0
+patroeisden_bel|3225|Patro Eisden Maasmechelen|Bélgica|Patro Eisden|3.5
+patronato_arg|19806|Club Atlético Patronato|Argentina|Patronato|3.0
+pattaya_tai|25446|Samut Prakan City|Tailândia|Samut Prakan City|5.0
+pau_fra|3166|Pau FC|França|Pau FC|3.0
+paulista_sp|10857|Paulista Futebol Clube (SP)|Brasil|Paulista|4.0
+paulistanomt_bra|142101|Paulistano FC|Brasil|Paulistano|3.0
+paykan_ira|6078|Paykan FC|Irão|Paykan |3.3
+paysandu|6347|Paysandu Sport Club (PA)|Brasil|Paysandu|3.0
+pdrm_may|0|?|?|PDRM FC|1.0
+peczwolle_hol|1269|PEC Zwolle|Holanda|PEC Zwolle|4.3
+pedrasrubras|5868|FC Pedras Rubras|Portugal|Pedras Rubras|3.0
+pelotasrs_bra|27288|EC Pelotas (RS)|Brasil|Pelotas|3.5
+penafiel_por|3327|FC Penafiel|Portugal|Penafiel|3.0
+penapolense_sp|27475|Clube Atlético Penapolense (SP)|Brasil|Penapolense|3.0
+penarol_am|0|?|?|Penarol - AM|0.0
+penarol_uru|861|CA Peñarol|Uruguai|Peñarol|3.3
+penedense_al|85388|Sport Club Penedense (AL)|Brasil|Penedense|3.5
+perak_may|62736|Kuching City|Malásia|Kuching City |2.3
+perlis_may|0|?|?|Perlis FA|0.5
+perolasnegras_rj|82181|Viva Rio Pérolas Negras|Brasil|Pérolas Negras|4.0
+peronnas_fr|2972|Bourg-en-Bresse Péronnas 01|França|Bourg-Péronnas|2.5
+persepolis_irn|0|?|?|Persepolis|-1.7
+persib_idn|14105|Persib Bandung|Indonésia|Persib|2.8
+persijapjepara_idn|14108|Persijap Jepara|Indonésia|Persijap Jepara|4.3
+persik_idn|14106|Persik Kediri|Indonésia|Persik|2.8
+persiraja_idn|0|?|?|Persiraja|0.0
+persita_idn|14112|Persita Tangerang|Indonésia|Persita|2.8
+perugia_ita|839|AC Perugia Calcio|Itália|Perugia|3.0
+pescara_it|2921|Delfino Pescara 1936|Itália|Pescara|5.0#conferido_wikidata_2411
+petalingjaya_may|58043|Petaling Jaya City FC|Malásia|Petaling Jaya City FC|3.0
+peterborough_ing|1072|Peterborough United|Inglaterra|Peterborough United|4.0
+peterhead_esc|3032|Peterhead FC|Escócia|Peterhead|3.0
+petrocub_mol|46643|FC Petrocub|Moldávia|Petrocub|3.3
+petrojet_egi|10957|Petrojet|Egito|Petrojet|3.3
+petrolasyut_egi|16216|Asyut Petrol|Egito|Petrol Asyut|4.3
+petrolero_bol|0|Petrolero de Yacuiba|Bolívia|Petrolero Yacuiba|4.0#id_duplicado
+petroluanda_ang|7084|CA Petróleos Luanda|Angola|Petro Luanda|2.5
+petrolul_rom|9465|Petrolul Ploiesti|Roménia|Petrolul Ploiesti |4.3
+pfc_ucr|18303|FK Oleksandriya|Ucrânia|Oleksandriya|3.0
+pharcoba_egi|47058|Pharco FC|Egito|Pharco|3.0
+phoenixrising433_eua|33414|Phoenix Rising FC|Estados Unidos|Phoenix Rising|4.0
+piacenza_ita|1408|Piacenza Calcio 1919|Itália|Piacenza|2.5
+piast_pol|6112|Piast Gliwice|Polônia|Piast Gliwice|4.3
+piaui_pi|64925|Piauí Esporte Clube (PI)|Brasil|Piauí|3.5
+picos_pi|16440|Sociedade Esportiva Picos (PI)|Brasil|Picos|3.0
+pinheirense_pa|104268|Pinheirense Esporte Clube (PA)|Brasil|Pinheirense|3.5
+pinheiroma_bra|71204|Pinheiro Atlético Clube (MA)|Brasil|Pinheiro|3.0
+pinzgau_aut|10172|FC Pinzgau Saalfelden|Áustria|Pinzgau Saalfelden|4.0
+pirambuse_bra|123770|Olímpico Pirambu Futebol Clube|Brasil|Pirambu|2.5
+pirata_per|0|?|?|Molinos El Pirata|-2.0
+piratas_mex|143245|Piratas FC|México|Piratas|3.0
+pisa_ita|4172|AC Pisa 1909|Itália|Pisa|3.0
+pistoiese_ita|1307|US Pistoiese 1921|Itália|Pistoiese|3.0
+pittsburgh433_eua|4290|Pittsburgh Riverhounds SC|Estados Unidos|Pittsburgh|2.5
+platania_gre|0|?|?|AO Platanias|0.0
+plateau_nga|5069|Plateau United FC|Nigéria|Plateau United|4.3
+platense_arg|928|Club Atlético Platense|Argentina|Platense|2.8
+platense_uru|0|Liverpool FC Montevideo|Uruguai|Platense Montevideo|2.8#id_duplicado
+plazacolonia_uru|6044|Club Plaza Colonia|Uruguai|Plaza Colonia|4.0
+plazamador_pan|0|?|?|Plaza Amador|0.0
+plymouth_ing|2262|Plymouth Argyle|Inglaterra|Plymouth Argyle|4.0
+podbeskidzie_pol|0|?|?|Podbeskidzie|0.0
+podillya_ucr|30697|Podillya Khmelnytskyi|Ucrânia|Podillya|2.5
+pogon_pl|324|Pogon Stettin|Polônia|Pogoń Szczecin|4.3
+pogonsiedlce_pol|4896|Pogon Siedlce|Polônia|Pogoń Siedlce|4.0
+pohangsteelers_cor|311|Pohang Steelers|Coreia do Sul|Pohang Steelers|4.3
+police_trt|0|?|?|Police FC|1.3
+policetero_tai|94138|Kanchanaburi|Tailândia|Kanchanaburi Power FC |4.0
+polissya_ucr|53646|FK Polissya Zhytomyr|Ucrânia|Polissya Zhytomyr|4.3
+polokwanecity_rsa|21202|Polokwane City FC|África do Sul|Polokwane City FC|4.3
+poloniabytom_pol|7976|Polonia Bytom|Polônia|Polonia Bytom|4.0
+poltava_ucr|81401|SK Poltava|Ucrânia|Poltava|3.0
+pombal_pb|103709|Pombal Esporte Clube|Brasil|Pombal |3.0
+ponferradina_esp|4032|SD Ponferradina |Espanha|Ponferradina|3.0
+pontedera_it|14888|US Città di Pontedera|Itália|Pontedera|2.5
+pontepreta_bra|1134|AA Ponte Preta|Brasil|Ponte Preta|4.0
+pontevedra_esp|5650|Pontevedra CF|Espanha|Pontevedra|3.0
+pordenone_ita|21331|Pordenone Calcio|Itália|Pordenone|3.0
+port_tai|0|?|?|Port FC|-2.3
+port_trt|0|North East Stars|Trinidad e Tobago|AC Port of Spain|2.0#nome_sem_token_comum
+portimonense_por|7378|Portimonense SC|Portugal|Portimonense|3.0
+portlandphoenix_eua|35248|GPS Portland Phoenix|Estados Unidos|Portland Phoenix|3.5
+portlandtimbers_eua|4291|Portland Timbers|Estados Unidos|Portland Timbers|4.3
+porto|720|FC Porto|Portugal|Porto|2.3
+porto_ba|0|?|?|Porto-BA|-1.7
+porto_pe|0|?|?|Porto - PE|0.0
+portovelho|72477|Porto Velho Esporte Clube (RO)|Brasil|Porto Velho|4.0
+portovitoria_es|93843|Porto Vitória Futebol Clube (ES)|Brasil|Porto Vitória |4.5
+portsmouth_ing|1020|FC Portsmouth|Inglaterra|Portsmouth|3.0
+portuguesa-ap_br|0|?|?|Portuguesa - AP|0.0
+portuguesa_bra|0|AA Portuguesa (RJ)|Brasil|Portuguesa|3.0#id_duplicado
+portuguesa_ven|22918|Portuguesa FC|Venezuela|Portuguesa|3.3
+portuguesarj_bra|52517|AA Portuguesa (RJ)|Brasil|Portuguesa RJ|3.5
+portuguesasantista_bra|7057|Associação Atlética Portuguesa (SP)|Brasil|Portuguesa Santista|3.9
+portvale_ing|1211|FC Port Vale|Inglaterra|Port Vale|4.0
+posusje_bih|1014|HSK Posusje|Bósnia-Herzegovina|HŠK Posušje|4.0
+potiguar_bra|115256|Potiguar Esporte Clube|Brasil|Potiguar Mossoró|3.0
+potyguarrn_bra|96018|Potyguar de Currais Novos|Brasil|Potyguar|2.5
+pousoalegre_mg|73407|Pouso Alegre FC|Brasil|Pouso Alegre|4.0
+prachuap_tai|50659|PT Prachuap FC|Tailândia|PT Prachuap FC|4.3
+preston_eng|0|?|Inglaterra|Preston|0.0
+pribram_cze|2598|1.FK Pribram|República Checa|Příbram|3.0
+primavera_bra|0|?|?|Primavera-SP|-2.6
+primavera_mt|0|?|?|Primavera-MT|-2.6
+princesa_am|65676|Princesa do Solimões EC (AM)|Brasil|Princesa Solimões|4.5
+probiy_ucr|111182|NK Probiy Gorodenka|Ucrânia|Probiy Gorodenka|4.0
+progreso_uru|17595|CA Progreso|Uruguai|Atlético Progreso|3.3
+progresso_rr|87824|Progresso|Brasil|Progresso-RR |3.0
+proleternovisad_srb|19488|FK Proleter Novi Sad|Sérvia|Proleter Novi Sad|4.0
+prospera_sc|53103|Esporte Clube Próspera (SC)|Brasil|Próspera|3.0
+prostejov_cze|13718|1.SK Prostejov|República Checa|Prostějov|3.0
+provercelli_ita|26789|FC Pro Vercelli 1892|Itália|Pro Vercelli|3.5
+prykarpatiia_ucr|0|?|?|Prukarpattia|0.0
+psis_idn|20646|PSIS Semarang|Indonésia|PSIS Semarang|4.0
+pskov747_rus|6419|Pskov-747|Rússia|Pskov-747|4.0
+psv_hol|383|PSV Eindhoven|Holanda|PSV|2.8
+pttrayong_tai|48190|Rayong FC|Tailândia|Rayong FC|3.3
+puebla_mex|5662|Puebla FC|México|Puebla|3.3
+puertomontt_chi|11657|CD Puerto Montt|Chile|Puerto Montt|4.0
+pumasunam_mex|7633|UNAM Pumas|México|Pumas UNAM|4.3
+pusamania_idn|50276|Borneo FC Samarinda|Indonésia|Borneo Samarinda|4.3
+puszcza_pol|28893|Puszcza Niepolomice|Polônia|Puszcza Niepołomice|2.5
+pwdBamenda_cam|82347|PWD Bamenda|Camarões|PWD Bamenda|4.0
+pyramidsfc_egi|44664|Pyramids FC|Egito|Pyramids FC|3.3
+pyunik_arm|10301|FC Pyunik Erewan|Arménia|Pyunik|2.8
+qanah_egi|24297|Qanah FC|Egito|Qanah|3.3
+qarabag_aze|0|?|?|Qarabağ Ağdam|1.3
+qatarsc_cat|0|Qatar SC|Qatar|Qatar Sports|3.3#id_duplicado
+qingdao_chn|8536|Qingdao Jonoon|China|Qingdao Hainiu|4.3
+qizilqum_uzb|20115|Qizilqum Zarafshan|Uzbequistão|Qizilqum|3.3
+queen_esc|3001|Queen of the South FC|Escócia|Queen of the South|4.0
+queenspark_esc|3031|Queen's Park FC|Escócia|Queen's Park|5.0
+queenspark_ing|1039|Queens Park Rangers|Inglaterra|QPR|0.0
+queretaro_mex|4961|Querétaro FC|México|Querétaro|3.3
+quevilly_fra|7124|Quevilly Rouen Métropole|França|Quevilly-Rouen|3.5
+quilmes_arg|1826|Quilmes Atlético Club|Argentina|Quilmes|3.0
+quixada_ce|28623|Quixadá Futebol Clube (CE)|Brasil|Quixadá|3.0
+racing_arg|1444|Racing Club|Argentina|Racing|3.3
+racing_ba_per|73746|Racing Club de Huamachuco|Perú|Racing Huamachuco|4.0
+racing_esp|630|Racing Santander|Espanha|Racing|2.8
+racing_uru|14758|Racing Club de Montevideo|Uruguai|Racing Montevideo|4.3
+radbeograd_srb|0|FK Rad Belgrad|Sérvia|Rad Beograd|2.5#nome_sem_token_comum
+radkragujevac_srb|0|FK Radnicki 1923 Kragujevac|Sérvia|Radnicki Kragujevac|3.8#id_duplicado
+radnickinis_srb|7567|FK Radnicki Nis|Sérvia|Radnički Niš|4.3
+radnickipirot_srb|11045|FK Radnicki Pirot|Sérvia|Radnički Pirot|4.0
+radnik_bih|11040|FK Radnik Bijeljina|Bósnia-Herzegovina|Radnik Bijeljina|4.3
+radnik_cro|0|?|?|Radnik Sesvete|0.0
+radniki1923_srb|4645|FK Radnicki 1923 Kragujevac|Sérvia|Radnički 1923|3.8
+radomiak_pol|7154|Radomiak Radom|Polônia|Radomiak Radom|4.3
+radsurdulica_srb|33328|FK Radnik Surdulica|Sérvia|Radnik Surdulica|4.3
+raithrovers_esc|2795|Raith Rovers FC|Escócia|Raith Rovers|4.0
+raja_egi|0|Coca-Cola FC|Egito|Modern Sport Club|3.3#id_duplicado
+rajacasablanca_mar|2068|Raja Casablanca|Marrocos|Raja Casablanca|4.3
+rakow_pol|9644|Rakow Czestochowa|Polônia|Raków Częstochowa|4.3
+ramirocastillo_bol|104191|Club Ramiro Castillo|Bolívia|Ramiro Castillo|4.0
+ramplajuniors_uru|14598|Rampla Juniors FC|Uruguai|Rampla Juniors|4.0
+rancaguasur_chi|76310|Rancagua Sur|Chile|Rancagua Sur|4.0
+ranchersbeed_nga|18352|FC Ranchers Bee|Nigéria|Rancher's Bees|5.3
+randers_den|5724|Randers FC|Dinamarca|Randers|3.3
+rangers_chi|18720|Rangers de Talca|Chile|Rangers de Talca|4.0
+rangers_esc|124|Glasgow Rangers|Escócia|Rangers|3.3
+rapid_rom|0|?|?|Rapid Bucareste|0.0
+rapidviena_aut|170|SK Rapid Wien|Áustria|Rapid Viena|4.3
+rapperswiljona_sui|8463|FC Rapperswil-Jona|Suiça|FC Rapperswil-Jona|4.0
+ratchaburi_tai|35387|Ratchaburi Mitr Phol FC|Tailândia|Ratchaburi FC|3.3
+rayo_ven|93338|Dvo. Rayo Zuliano|Venezuela|Rayo Zuliano|3.8
+rayomajadahonda_esp|13702|CF Rayo Majadahonda|Espanha|Rayo Majadahonda|4.0
+rayovallecano_esp|367|Rayo Vallecano|Espanha|Rayo Vallecano|4.3
+rcabidjan_cma|0|?|?|RC Abidjan|0.5
+re_bel|1433|Excelsior Mouscron|Bélgica|Mouscron|2.5
+reading_ing|1032|FC Reading|Inglaterra|Reading|3.0
+readingunited_eua|28706|Reading United AC|Estados Unidos|Reading United|4.0
+real_rs|0|?|?|Real - RS|0.0
+realamerica_bol|23830|Real América|Bolívia|Real América|4.0
+realbrasilia_bra|87734|Real Brasília Futebol Clube (DF)|Brasil|Real Brasília|4.0
+realcartagena_col|13046|CD Real Cartagena|Colômbia|Real Cartagena|4.0
+realesteli_nic|15758|Real Estelí FC|Nicarágua|Real Estelí|2.3
+realhope_hai|0|?|?|Real Hope|0.0
+realkings_rsa|0|?|?|Real Kings|-2.0
+realmadrid_esp|418|Real Madrid|Espanha|Real Madrid|4.3
+realmamore_bol|143663|Real Mamoré|Bolívia|Real Mamoré|4.0
+realminas_hon|0|?|?|CD Real Minas|-2.5
+realmurcia_esp|171|Real Murcia|Espanha|Real Murcia|4.0
+realnoroeste_bra|36478|Real Noroeste Capixaba Futebol Clube (ES)|Brasil|Real Noroeste|3.5
+realoruro_bol|100047|Real Oruro|Bolívia|Real Oruro|4.3
+realoviedo_esp|2497|Real Oviedo|Espanha|Real Oviedo|4.0
+realsanandres_col|0|?|?|Real San Andrés|-1.5
+realsanjoaquin_chi|77217|Real San Joaquín|Chile|Real San Joaquín|5.0
+realsantacruz_bol|35165|Club Real Santa Cruz|Bolívia|Real Santa Cruz|5.0
+realsc_por|0|?|?|Real Queluz|0.0
+realsociedad_esp|681|Real Sociedad San Sebastián|Espanha|Real Sociedad|4.3
+realtomayapo_bol|75558|CD Real Tomayapo|Bolívia|Real Tomayapo|4.3
+realzaragoza_esp|0|Real Saragossa |Espanha|Real Zaragoza|4.0#nome_sem_token_comum
+recoleta_chi|61808|Deportes Recoleta|Chile|Recoleta|2.5
+recoleta_par|14545|Club Deportivo Recoleta|Paraguai|Recoleta|3.3
+recreativohuelva_esp|2867|Recreativo Huelva|Espanha|Huelva|2.5
+redencao_ba|142100|Redenção FC|Brasil|Redenção-BA|3.0
+redstar_fr|1154|Red Star FC|França|Red Star|4.0
+redwolves433_eua|69398|Chattanooga Red Wolves SC|Estados Unidos|Red Wolves|3.5
+reggiana_ita|5621|AC Reggiana 1919|Itália|Reggiana|2.5
+reichenau_aut|4466|SVG Reichenau|Áustria|Reichenau|2.5
+reims_fr|1421|Stade Reims|França|Stade Reims|4.0
+rekordbielsko_pol|31568|Rekord Bielsko-Biala|Polônia|Rekord Bielsko-Biala|5.0
+remo|10997|Clube do Remo (PA)|Brasil|Remo|3.3
+renate_ita|24898|AC Renate|Itália|Renate|3.0
+rengo_chi|31295|Club Deportes Rengo|Chile|Rengo|2.5
+rennes_fr|273|FC Stade Rennes|França|Stade Rennais|4.3
+renova_mkd|10791|Renova Dzepciste|Macedónia do Norte|Renova Dzepciste|2.0
+rentistas_uru|10632|CA Rentistas|Uruguai|CA Rentistas|3.0
+resenderj_bra|16220|Resende Futebol Clube (RJ)|Brasil|Resende|3.5
+resistencia_par|29175|Resistencia SC|Paraguai|Resistencia|3.0
+retrope_bra|76156|Retrô Futebol Clube Brasil|Brasil|Retrô|2.5
+reusdeportiu_esp|13225|FC Reus Deportiu (aufgel.)|Espanha|Reus Deportiu|3.5
+rfs_let|0|?|?|FK RFS|1.3
+rheindorfaltach_aut|3551|SCR Altach|Áustria|Rheindorf Altach|2.8
+rhode433_eua|103722|Rhode Island FC|Estados Unidos|Rhode Island FC|4.0
+ri3corrales_par|0|?|?|R.I. 3 Corrales|0.0
+richards_rsa|12668|Richards Bay FC |África do Sul|Richards Bay FC|4.3
+richmond433_eua|16931|Richmond Kickers|Estados Unidos|Richmond|2.5
+ried_aut|266|SV Ried|Áustria|SV Ried|4.3
+riga_let|0|?|?|Riga|1.3
+rijeka_cro|144|HNK Rijeka|Croácia|Rijeka|2.8
+rioave_por|2425|Rio Ave FC|Portugal|Rio Ave|4.3
+riobranco_es|0|Rio Branco Futebol Clube (ES)|Brasil|Rio Branco-ES |4.5#id_duplicado
+riobranco_pr|22785|Rio Branco Sport Club (PR)|Brasil|Rio Branco PR|4.5
+riobranco_sp|22878|Rio Branco Esporte Clube (SP)|Brasil|Rio Branco - SP|4.4
+riobrancoac_bra|30489|Rio Branco Atlético Clube (ES)|Brasil|Rio Branco-AC|4.0
+riobrancovn_es|0|Rio Branco Futebol Clube (ES)|Brasil|Rio Branco de Venda Nova |6.0#id_duplicado
+rioclaro_sp|1442|Rio Claro Futebol Clube (SP)|Brasil|Rio Claro|4.5
+rionegro_bra|0|Rio Negro (RR)|Brasil|Rio Negro|3.5#id_duplicado
+rionegro_col|20590|Rionegro Águilas|Colômbia|Rionegro Águilas|4.3
+rionegro_rr|0|Rio Negro (RR)|Brasil|Rio Negro-RR |4.5#id_duplicado
+riopreto_sp|12631|Rio Preto Esporte Clube (SP)|Brasil|Rio Preto|4.5
+rioverde_go|32990|Esporte Clube Rio Verde (GO)|Brasil|Rio Verde|4.5
+rita_equ|0|?|?|Santa Rita Vinces|0.0
+riteriai_lit|32832|FK Riteriai|Lituânia|Riteriai|3.3
+river_rr|0|?|?|Ríver - RR|0.0
+riverpi_bra|35388|River Atlético Clube|Brasil|River PI|5.0
+riverplate_arg|209|Club Atlético River Plate|Argentina|River Plate|4.3
+riverplate_par|2124|River Plate Asunción|Paraguai|River Plate|3.5
+riverplate_uru|2419|Atletico River Plate Montevideo|Uruguai|River Plate - URU|3.4
+rivers_nga|53321|Rivers United FC|Nigéria|Rivers United|4.3
+rnksplit_cro|420|RNK Split|Croácia|Split|2.5
+roda_hol|0|?|?|Roda|0.0
+rodez_fra|11273|Rodez AF|França|Rodez|2.5
+rodinamoscow_rus|59024|Rodina Moskau|Rússia|Rodina Moscow|4.3
+rolimmoura_ro|91733|Rolim de Moura Esporte Clube (RO)|Brasil|Rolim de Moura|4.5
+roma_it|12|AS Rom|Itália|Roma|3.3
+romapr_bra|61648|Apucarana Sports (PR)|Brasil|Roma Apucarana|3.0
+rondoniense_bra|96876|Rondoniense Social Clube|Brasil|Rondoniense|3.0
+rosariocentral_arg|1418|Club Atlético Rosario Central|Argentina|Rosario Central|4.3
+rosenborg_nor|195|Rosenborg BK|Noruega|Rosenborg|2.8
+rosscounty_esc|2759|Ross County FC|Escócia|Ross County|4.0
+rostov_rus|1083|FK Rostov|Rússia|Rostov|3.3
+rotherham_eng|1194|Rotherham United|Inglaterra|Rotherham United|4.0
+rotor_rus|3609|Rotor Volgograd|Rússia|Rotor|2.5
+rouissat_alg|39035|MB Rouissat|Argélia|MB Rouissat|4.3
+royalantwerp_bel|1096|Royal Antwerpen FC|Bélgica|Royal Antwerp|2.8
+royaleagles_rsa|0|?|?|Royal AM|-2.2
+royalfrancis_bel|115785|Francs Borains Jeugd|Bélgica|Royal Francs Borains|3.5
+royalpari_bol|64676|Royal Pari Fútbol Club|Bolívia|Royal Pari|3.5
+rubinkazan_rus|2698|Rubin Kazan|Rússia|Rubin Kazan|4.3
+rubionu_par|23170|Club Rubio Ñú (Asunción)|Paraguai|Rubio Ñu|3.8
+ruch_pol|318|Ruch Chorzow|Polônia|Ruch Chorzów|4.0
+rudarprijedor_bih|24197|FK Rudar Prijedor|Bósnia-Herzegovina|Rudar Prijedor|4.0
+rudes_cro|11083|NK Rudes|Croácia|Rudes Zagreb|3.3
+rukh_ucr|18105|PFK Lviv|Ucrânia|PFK Lviv|4.0
+ruzomberok_slk|7087|MFK Ruzomberok|Eslováquia|Ruzomberok|2.8
+rwdmolenbeek_bel|2973|RWD Molenbeek (bis 2002)|Bélgica|RWD Molenbeek|3.5
+ryazan_rus|12052|FK Ryazan|Rússia|Ryazan|3.0
+sabadell_esp|11422|CE Sabadell|Espanha|Sabadell|3.0
+sabah_azb|63993|Sabah FK|Azerbaijão|Sabah|3.3
+sabah_may|0|?|?|Sabah FC|1.3
+sabugypb_bra|0|?|?|Monteiro FC|0.0
+sacramento433_eua|40835|Sacramento Republic FC|Estados Unidos|Sacramento FC|2.5
+sacrecoeur_sen|31624|AS Dakar Sacré Coeur|Senegal|Dakar Sacré-Coeur|5.3
+sahel_lbn|22845|Shabab Sahel|Líbano|Shabab Al-Sahel|3.3
+saintjohnstone_esc|0|St. Johnstone FC|Escócia|Saint Johnstone|2.8#id_duplicado
+saipa_ira|6080|Saipa FC|Irão|Saipa|3.0
+sakieeddaier_tun|63909|Progrès Sportif Sakiet Eddaier|Tunísia|Sakiet Eddaier|3.3
+salernitana_ita|380|US Salernitana 1919|Itália|Salernitana|2.5
+salford_ing|34888|Salford City|Inglaterra|Salford City|4.0
+salgueirope_bra|22952|Salgueiro Atlético Clube (PE)|Brasil|Salgueiro|3.0
+saltlake433_eua|6643|Real Salt Lake City|Estados Unidos|Real Salt Lake|4.8
+salzburg_aut|0|?|?|RB Salzburg|0.0
+salzburger_aut|7991|Salzburger AK 1914|Áustria|Salzburger AK 1914|5.0
+samambaia_bra|83810|Samambaia Futebol Clube|Brasil|Samambaia|3.0
+samapaiocorrea_ma|3319|Sampaio Corrêa FC (MA)|Brasil|Sampaio Corrêa|4.5
+sambenedettese_ita|4330|US Sambenedettese|Itália|Sambenedettese|3.0
+sampaiocorreaqtt_bra|40120|Sampaio Corrêa Futebol e Esporte (RJ)|Brasil|Sampaio Corrêa-RJ|4.5
+sampdoria_ita|1038|Sampdoria Genua|Itália|Sampdoria|2.5
+samsunspor_tur|152|Samsunspor|Turquia|Samsunspor|3.3
+sanantonio433_eua|52910|San Antonio FC|Estados Unidos|San Antonio FC|4.0
+sanantonio_chi|39607|San Antonio Unido|Chile|San Antonio Unido|5.0
+sanantoniobulobulo|0|San Antonio Bulo|Bolívia|San Antonio Bulo Bulo|5.8#id_duplicado
+sanatnaft_ira|20962|Sanat Naft FC|Irão|Sanat Naft |4.3
+sancaktepe_tur|31788|Sancaktepe FK|Turquia|Sancaktepe FK|3.0
+sandecja_pl|8984|Sandecja Nowy Sacz|Polônia|Sandecja Nowy Sącz|5.0
+sandefjord_nor|6399|Sandefjord Fotball|Noruega|Sandefjord|2.8
+sandhausen_ale|254|SV Sandhausen|Alemanha|Sandhausen|2.5
+sandiegofc_eua|114977|San Diego FC|Estados Unidos|San Diego FC|4.3
+sando_trt|0|?|?|Club Sando|1.0
+sanfrancisco_pan|11698|San Francisco FC|Panamá|San Francisco|4.3
+sanfreccehiroshima_jap|2697|Sanfrecce Hiroshima|Japão|Sanfrecce Hiroshima|4.3
+sanghai_chn|3183|Shanghai Shenhua|China|Shanghai Shenhua|4.3
+sanjoanense_por|6023|AD Sanjoanense|Portugal|Sanjoanense|3.0
+sanjose433_eua|218|San Jose Earthquakes|Estados Unidos|San Jose Earthquakes|5.3
+sanjose_bol|132121|Gualberto Villarroel San José|Bolívia|San José|3.3
+sanjuan_trt|5581|San Juan Jabloteh|Trinidad e Tobago|San Juan Jabloteh|3.0
+sanlorenzo_ar|1775|Club Atlético San Lorenzo de Almagro|Argentina|San Lorenzo|3.8
+sanlorenzo_par|19124|Club Sportivo San Lorenzo|Paraguai|San Lorenzo|4.3
+sanluis_chi|19280|CD San Luis de Quillota|Chile|San Luis|3.5
+sanluis_mex|0|Atlético de San Luis|México|Atlético de San Luis|5.3#id_duplicado
+sanmarcos_chi|23162|CD San Marcos de Arica|Chile|San Marcos Arica|5.0
+sanmartin_per|11622|Universidad San Martín de Porres|Perú|Universidad San Martín|4.5
+sanmartinsj_ar|0|?|Argentina|San Martín|0.0
+sanmartint_arg|12709|CA San Martín (Tucumán)|Argentina|San Martin Tucumán|5.0
+santa|1785|Santa Cruz Futebol Clube (PE)|Brasil|Santa Cruz|3.9
+santacatarina_cg_br|36963|Santa Catarina Clube (SC)|Brasil|Santa Catarina|2.0
+santaclara_por|2423|CD Santa Clara|Portugal|Santa Clara|4.3
+santacruz-ac|0|?|Bolívia|Santa Cruz - AC|0.0#zerado_2411
+santacruz_chi|20683|Deportes Santa Cruz|Chile|Deportes Santa Cruz|5.0
+santacruz_rs|0|?|?|Santa Cruz - RS|-1.2
+santacruzrn|0|?|Brasil|Santa Cruz RN|0.0
+santafe_col|11648|Independiente Santa Fe|Colômbia|Santa Fe|3.8
+santamaria_df_bra|25476|Sociedade Esportiva Santa Maria (DF)|Brasil|Santa Maria|4.0
+santarita_al|20831|Associação Atlética Santa Rita (AL)|Brasil|Santa Rita|4.0
+santarosa_pa|0|Santa Rosa Esporte Clube|Brasil|Santa Rosa|4.0#id_duplicado
+santatecla_els|37712|Santa Tecla FC|El Salvador|Santa Tecla|4.0
+santiagomorning_chi|13337|CD Santiago Morning |Chile|Santiago Morning|4.0
+santiagowanders_chi|2723|Santiago Wanderers|Chile|Santiago Wanderers|4.0
+santoandre_sp|7478|Esporte Clube Santo André (SP)|Brasil|Santo André|4.5
+santos|221|FC Santos|Brasil|Santos|3.3
+santos_ap|0|?|?|Santos - AP|0.0
+santos_per|73342|Santos FC Nazca|Perú|Santos de Nasca|2.5
+santoslaguna_mex|1403|Santos Laguna|México|Santos Laguna|4.3
+saobento_bra|8433|Esporte Clube São Bento (SP)|Brasil|São Bento|4.0
+saobernardo_sp|16439|São Bernardo Futebol Clube (SP)|Brasil|São Bernardo|5.0
+saocaetano_bra|291|AD São Caetano (SP)|Brasil|São Caetano|4.0
+saocarlensesp_br|0|Gremio Desportivo Sao-Carlense|Brasil|São Carlense|1.5#conf<2
+saocristovaorj_br|15281|São Cristóvão de Futebol e Regatas (RJ)|Brasil|São Cristóvão - RJ|2.0
+saodomingos_al|36480|São Domingos Futebol Clube (SE)|Brasil|São Domingos |4.0
+saofrancisco_ac|87723|São Francisco FC|Brasil|São Francisco - AC|3.9
+saofrancisco_pa|54907|Sao Francisco Futebol Clube (PA)|Brasil|São Francisco - PA |4.4
+saogoncalo_rj|35946|São Gonçalo Esporte Clube (RJ)|Brasil|São Gonçalo |4.5
+saojoao_por|15268|SC São João Ver|Portugal|São João Ver|5.0
+saojose_ap|0|São José Esporte Clube (SP)|Brasil|São José-AP|4.0#id_duplicado
+saojose_ma|26731|São José Esporte Clube (SP)|Brasil|São José-MA|4.0
+saojosers_bra|7535|Esporte Clube São José (RS)|Brasil|São José|4.5
+saojosesp_bra|0|São José Esporte Clube (SP)|Brasil|São José-SP|5.0#id_duplicado
+saoluiz_rs|27355|Esporte Clube São Luiz (RS)|Brasil|São Luiz|4.5
+saomateus_es|36472|A.A. São Mateus (ES)|Brasil|São Mateus|3.5
+saopaulo_bra|585|FC São Paulo|Brasil|São Paulo|4.3
+saoraimundo_pa|32192|São Raimundo Esporte Clube (PA)|Brasil|São Raimundo-PA|4.5
+saoraimundoam_bra|8143|São Raimundo Esporte Clube (AM)|Brasil|São Raimundo-AM|4.5
+saoraimundorr_bra|73574|São Raimundo Esporte Clube (RR)|Brasil|São Raimundo-RR|4.5
+saraievo_bos|0|?|?|Sarajevo|1.3
+sarmiento_arg|12454|Club Atlético Sarmiento (Junin)|Argentina|Sarmiento|2.8
+sarpsborg_nor|10217|Sarpsborg 08 FF|Noruega|Sarpsborg 08|3.8
+sassuolo_ita|6574|US Sassuolo|Itália|Sassuolo|3.3
+saturn_rus|2737|Saturn Ramenskoe|Rússia|Saturn|2.5
+saxan_mda|41494|FC Saxan Ceadir-Lunga|Moldávia|Saxan Ceadir Lunga|3.0
+schaffhausen_sui|1277|FC Schaffhausen|Suiça|FC Schaffhausen|3.0
+schalke04_ale|33|FC Schalke 04|Alemanha|Schalke 04|4.3
+schwaz_aut|17663|SC Schwaz|Áustria|SC Schwaz|3.0
+sdloyal_ba_eua|77720|San Diego Loyal SC|Estados Unidos|San Diego Loyal|5.0
+seattlesounders433_eua|9636|Seattle Sounders FC|Estados Unidos|Seattle Sounders|4.3
+sebail_azb|0|?|?|Səbail|0.0
+sedan_fra|1081|CS Sedan-Ardennes|França|Sedan|2.5
+seekirchen_aut|4463|SV Seekirchen|Áustria|Seekirchen|2.5
+sekhukhune_rsa|85501|Sekhukhune United FC|África do Sul|Sekhukhune United|4.3
+selangorfa_may|0|?|?|FA Selangor|1.3
+semcontrato_172|0|?|?| Sem Contrato - 18|0.0
+semcontrato_cg|0|?|?| Sem Contrato - 19|0.0
+sepahan_ira|4947|Sepahan FC|Irão|Sepahan|3.3
+sepsi_rom|54585|Sepsi OSK Sf. Gheorghe|Roménia|Sepsi OSK |3.3
+septemvri_bul|40416|Septemvri Sofia|Bulgária|Septemvri Sofia|4.3
+seraing_bel|2715|RFC Seraing|Bélgica|Seraing|2.5
+sergipe_se|7816|Club Sportivo Sergipe (SE)|Brasil|Sergipe|3.0
+serra_es|29718|S. E. Serra Futebol Clube (ES)|Brasil|Serra|3.0
+serrabranca_pb|0|Paraíba Esporte Clube (PB)|Brasil|Serra Branca-PB|4.0#nome_sem_token_comum
+serrano_rj|0|Serrano - RJ|Brasil|Serrano - RJ|3.5#id_duplicado
+serranopb|0|Serrano - RJ|Brasil|Serrano - PB|3.0#id_duplicado
+serranope_bra|1707|Serrano Futebol Clube (PE)|Brasil|Serrano PE|3.5
+serrato_per|0|?|?|Serrato|0.0
+sertaozinho_sp|3296|Sertãozinho Futebol Clube (SP)|Brasil|Sertãozinho|3.5
+servette_sui|61|Servette FC|Suiça|Servette|3.3
+setedesetembro_pe|23921|Sete de Setembro Esporte Clube (PE)|Brasil|Sete de Setembro|4.5
+sevilla_esp|368|FC Sevilla|Espanha|Sevilla|3.3
+sfaxien_tun|581|Club Sportif Sfaxien|Tunísia|CS Sfaxien|3.3
+sfintul_mol|0|?|?|Sfântul Gheorghe|0.0
+sfksered_elq|0|?|?|Sered|0.5
+shaanxi_chn|56195|Shaanxi Chang'an Athletic|China|Shaanxi Chang'an|4.5
+shakhtar_ucr|660|Shakhtar Donetsk|Ucrânia|Shakhtar Donetsk|4.3
+shakhterkaraganda_caz|10480|Shakhter Karaganda|Cazaquistão|Shakhter|2.5
+shamrock_irl|3258|Shamrock Rovers|Irlanda|Shamrock Rovers|4.3
+shandong_chn|3182|Shandong Taishan|China|Shandong Taishan|4.3
+shangaisipg_chn|27190|Shanghai Port|China|Shanghai Port|4.3
+shanghaishenxin_chn|17238|Shanghai Shenxin (-2019)|China|Shanghai Shenxin|3.5
+shanunited_mia|26645|Shan United FC|Myanmar|Shan United|2.3
+sharjah_uae|13613|Sharjah Cultural Sports Club|Emirados Árabes Unidos|Al Sharjah|3.3
+sheffield_ing|1035|Sheffield Wednesday|Inglaterra|Sheffield Wednesday|4.0
+sheffieldunited_ing|350|Sheffield United|Inglaterra|Sheffield United|4.0
+shenzhen_chn|0|Sichuan Jiuniu|China|Shenzhen Peng City|5.3#nome_sem_token_comum
+sherifftiraspol_mol|2481|FC Sheriff Tiraspol|Moldávia|Sheriff Tiraspol|4.3
+shijiazhuang_chn|0|?|?|Shijiazhuang Ever Bright|0.0
+shimizuspulse_jap|1062|Shimizu S-Pulse|Japão|Shimizu S-Pulse|5.3
+shinnikyaroslavl_rus|2374|Shinnik Yaroslavl|Rússia|Shinnik Yaroslavl|4.0
+shkendija_mkd|1167|Shkendija Tetovo|Macedónia do Norte|Shkendija Tetovo|2.3
+shkupi_mkd|0|?|?|Shkupi|1.0
+shooting_nga|5739|Shooting Stars SC|Nigéria|Shooting Stars|4.3
+sichuan_chn|42968|Sichuan Longfor (-2019)|China|Sichuan Longfor|3.5
+siena_ita|1387|ACN Siena 1904|Itália|Siena|3.0
+sigma_cze|2311|SK Sigma Olmütz|República Checa|Sigma Olomouc|4.3
+sileks_mkd|535|Sileks Kratovo|Macedónia do Norte|Sileks Kratovo|2.3
+silkeborg_din|122850|FC Silkeborg|Dinamarca|Silkeborg|2.9
+simba_tan|14191|Simba SC|Tanzânia|Simba SC|3.0
+sindjelic_srb|12931|FK Sindjelic Belgrad|Sérvia|Sindjelic Belgrad|4.0
+sinop_mt|58004|Sinop FC (MT)|Brasil|Sinop|3.5
+sint_bel|0|?|?|Sint-Truiden|0.0
+sintniklaas_bel|116512|FC Sint-Niklaas|Bélgica|Sint-Niklaas|4.0
+sion_sui|321|FC Sion|Suiça|FC Sion|3.3
+sirens_mta|39803|Sirens FC|Malta|Sirens|3.0
+sirius_sue|7945|IK Sirius|Suécia|IK Sirius|4.3
+siroki_bih|1242|NK Siroki Brijeg|Bósnia-Herzegovina|Široki Brijeg|4.3
+sivasspor_tur|2381|Sivasspor|Turquia|Sivasspor|3.0
+skakhabarovsk_rus|3690|SKA Khabarovsk|Rússia|SKA Khabarovsk|4.0
+skive_din|5781|Skive IK|Dinamarca|Skive|2.5
+skuamstetten_aut|0|SKU Amstetten|Áustria|Amstetten|2.5#id_duplicado
+slask_pl|759|Slask Wroclaw|Polônia|Śląsk Wrocław|2.8
+slavenbelupo_cro|2362|Slaven Belupo Koprivnica|Croácia|Slaven Belupo|3.8
+slavia_cze|62|SK Slavia Prag|República Checa|Slavia Praha|2.8
+slaviamozyr_bie|6423|Slavia Mozyr|Bielorrússia|Slavia Mozyr|4.3
+slaviasofia_bul|675|Slavia Sofia|Bulgária|Slavia Sofia|4.3
+sleman_idn|38560|PS Sleman|Indonésia|PS Sleman|4.3
+sloboda_bih|5405|FK Sloboda Tuzla|Bósnia-Herzegovina|Sloboda Tuzla|4.0
+slovacko_cze|5544|1.FC Slovácko|República Checa|FC Slovácko|3.3
+slovan_slk|540|Slovan Bratislava|Eslováquia|Slovan Bratislava|4.3
+slovanliberec_cze|697|FC Slovan Liberec|República Checa|Slovan Liberec|4.3
+slutsk_bie|27238|FK Slutsk|Bielorrússia|Slutsk|3.0
+smederevo_srb|3544|FK Smederevo|Sérvia|Smederevo|3.0
+smorgon_bie|17224|FK Smorgon|Bielorrússia|Smorgon|3.0
+smouha_egi|23387|Smouha SC|Egito|Smouha|3.3
+sobradinho_df_bra|4790|Sobradinho Esporte Clube (DF)|Brasil|Sobradinho|3.5
+sochaux_fr|73862|US Sochaux|França|Sochaux|3.0
+sogdiana_uzb|0|?|?|So‘g‘diyona|0.0
+sokol_rus|3834|Sokol Saratov|Rússia|Sokol Saratov|4.0
+solamerica_par|14491|Club Sol de América|Paraguai|Sol de América|4.0
+solieres_bel|51571|Solières Sport|Bélgica|Solières Sport|3.0
+soligorsk_bie|134974|DYuSSh Shakhter Soligorsk|Bielorrússia|Shakhter Soligorsk|3.5
+solin_cro|8101|NK Solin|Croácia|NK Solin|3.0
+solomonwar_sol|32476|Solomon Warriors FC|Ilhas Salomão|Solomon Warriors|2.0
+sonderjyske_din|5817|SönderjyskE|Dinamarca|SönderjyskE|3.3
+sousapb_bra|18236|Sousa Esporte Clube (PB)|Brasil|Sousa|3.5
+southampton_eng|180|FC Southampton|Inglaterra|Southampton|3.0
+spal_ita|0|?|?|SPAL|0.0
+sparta_bel|10397|KFC Sparta Petegem|Bélgica|Sparta Petegem|3.5
+sparta_hol|468|Sparta Rotterdam|Holanda|Sparta Rotterdam|4.3
+sparta_tch|197|AC Sparta Prag|República Checa|Sparta Praha|2.8
+spartak_rus|232|Spartak Moskau|Rússia|Spartak Moscow|2.8
+spartakkostroma_rus|14590|Spartak Kostroma|Rússia|Spartak Kostroma|4.0
+spartaksubotica_srb|15276|FK Spartak Subotica|Sérvia|Spartak Subotica|4.0
+spartaktrnava_slk|365|Spartak Trnava|Eslováquia|Spartak Trnava|4.3
+spartakvarna_bul|9599|Spartak Varna|Bulgária|Spartak Varna|4.3
+spartaxpb_|65921|Spartax João Pessoa FC (PB)|Brasil|Spartax|2.5
+spezia_ita|3522|Spezia Calcio|Itália|Spezia Calcio|3.0
+spokane433_eua|114568|Spokane Velocity FC|Estados Unidos|Spokane|2.5
+sport|8718|Sport Club do Recife|Brasil|Sport|5.0
+sport_es|0|?|?|Sport Colatinense|0.0
+sportancash_per|17125|Club Sport Ancash|Perú|Sport Áncash|3.0
+sportboys_per|2730|Sport Boys Association|Perú|Sport Boys|2.8
+sporthuncayo_per|21655|Sport Huancayo|Perú|Sport Huancayo|3.3
+sporting_por|336|Sporting CP|Portugal|Sporting|9.9#corrigido_1711
+sportingbraga_por|1075|SC Braga|Portugal|Sporting Braga|3.3
+sportingcristal_per|1450|Club Sporting Cristal|Perú|Sporting Cristal|3.3
+sportinggijon_esp|2448|Sporting Gijón|Espanha|Sporting Gijón|3.0
+sportinglagos_nga|105908|Sporting Lagos FC|Nigéria|Sporting Lagos|3.3
+sportivoameliano_par|95571|Sportivo Ameliano|Paraguai|Sportivo Ameliano|3.3
+sportivoiteno_par|14760|Sportivo Iteno|Paraguai|Sportivo Iteño|3.0
+sportivoluqueno_par|7656|Sportivo Luqueño|Paraguai|Sportivo Luqueño|3.3
+sportivotrinidense_par|17427|Club Sportivo Trinidense|Paraguai|Sportivo Trinidense|3.3
+sportloreto_per|46663|Sport Loreto|Perú|Sport Loreto|3.0
+sportrosario_per|57405|Sport Rosario|Perú|Sport Rosario|3.0
+sportvictoria_per|47855|Sport Victoria|Perú|Sport Victoria|3.0
+spouwen_bel|21366|Spouwen Mopertingen|Bélgica|Spouwen-Mopertingen|4.0#renomeado_no_site:Belisia Bilzen
+sprimont_bel|3945|RFCB Sprimont |Bélgica|Sprimont-Comblain|2.5
+ssafcba_br|0|?|?|SSA FC|0.0
+st.johnstone_esc|0|St. Johnstone FC|Escócia|St. Johnstone|4.3#id_duplicado
+st_ettiene_fr|618|AS Saint-Étienne|França|Saint-Étienne|4.0
+stadelausane_sui|5499|FC Stade-Lausanne-Ouchy|Suiça|FC Stade-Lausanne-Ouchy|5.0
+stadelavallois_fra|1080|Stade Laval|França|Stade Lavallois|4.0
+stademalien_mli|12277|Stade Malien|Mali|Stade Malien|2.0
+stadetunisien_tun|4812|Stade Tunisien|Tunísia|Stade Tunisien|4.3
+stalrzeszow_pol|9510|Stal Rzeszow|Polônia|Stal Rzeszów|4.0
+stalstalowawola_pol|8641|Stal Stalowa Wola|Polônia|Stal Stalowa Wola|5.0
+standardliege_bel|3057|Standard Lüttich|Bélgica|Standard Liège|4.3
+standrews_mta|0|?|?|Saint Andrews|0.0
+stellenbosch_rsa|23287|Stellenbosch FC|África do Sul|Stellenbosch|3.3
+stenhousemuir_esc|3012|Stenhousemuir FC|Escócia|Stenhousemuir|3.0
+steua_bucaresti_rom|139720|Steaua București (1947-1998)|Roménia|Steaua Bucuresti|3.0
+stevenage_ing|3684|FC Stevenage|Inglaterra|Stevenage|3.0
+stgallen_sui|257|FC St. Gallen 1879|Suiça|St. Gallen|3.8
+stirling_esc|3033|Stirling Albion FC|Escócia|Stirling|2.5
+stjosephs_gib|38208|St. Joseph's FC|Gibraltar|St Joseph's|5.3
+stlouis433_eua|82686|St. Louis City SC|Estados Unidos|St. Louis City|5.3
+stmirren_esc|465|St. Mirren FC|Escócia|St. Mirren|4.3
+stockport_ing|1098|Stockport County|Inglaterra|Stockport County|4.0
+stokecity_ing|512|Stoke City|Inglaterra|Stoke City|4.0
+stomil_pol|9055|Stomil Olsztyn|Polônia|Stomil Olsztyn|4.0
+stormersba_bol|0|?|?|Stormers Chuquisaca|0.0
+stpatricks_irl|0|?|?|St. Patricks Athletic|0.0
+stpauli_ale|35|FC St. Pauli|Alemanha|St. Pauli|4.0
+stpolten_aut|24243|SC St. Pölten|Áustria|St. Pölten|4.0
+stranraer_esc|3034|Stranraer FC|Escócia|Stranraer|3.0
+strasbourg_fra|667|RC Strasbourg Alsace|França|Strasbourg|5.0#conferido_wikidata_2411
+stromsgodset_nor|2817|Strømsgodset IF|Noruega|Strømsgodset|2.5
+sttutgart_ale|79|VfB Stuttgart|Alemanha|Stuttgart|2.8
+sturmgraz_aut|122|SK Sturm Graz|Áustria|Sturm Graz|4.3
+sudamerica_uru|1806|IA Sud America Montevideo|Uruguai|Sud América|3.5
+sudtirol_ita|4554|FC Südtirol|Itália|Südtirol|3.0
+suduva_lit|8047|Suduva Marijampole|Lituânia|Suduva|2.8
+sukhothai_tai|50658|Sukhothai FC|Tailândia|Sukhothai|3.3
+sumqayit_azb|9685|Genclerbirliyi Sumgayit|Azerbaijão|Sumgayit|2.5
+sunderland|289|AFC Sunderland|Inglaterra|Sunderland|2.3
+supersport_rsa|2891|SuperSport United|África do Sul|SuperSport United|4.0
+suphanburi_tai|34853|Suphanburi FC|Tailândia|Suphanburi|3.0
+surabaya_idn|31444|Persebaya Surabaya|Indonésia|Persebaya|2.8
+surkhon_uzb|0|?|?|Surxon|0.0
+sutjeska_mon|3070|FK Sutjeska Niksic|Montenegro|Sutjeska|2.8
+suva_fij|0|?|?|Suva|0.8
+suwon_kor|3301|Suwon Samsung Bluewings|Coreia do Sul|Suwon Bluewings|3.5
+swallows_rsa|2695|Swallows FC|África do Sul|Swallows|2.9
+swansea_ing|2288|Swansea City|Inglaterra|Swansea|2.5
+swindon_ing|352|Swindon Town|Inglaterra|Swindon Town|4.0
+switchbacks433_eua|0|?|?|Switchbacks FC|0.0
+sydneyfc_aus|8054|Sydney FC|Austrália|Sydney FC|3.3
+taborsko_cze|28596|FC MAS Taborsko|República Checa|Táborsko|2.5
+tacuarembo_uru|17494|Tacuarembó Futbol Club|Uruguai|Tacuarembó|3.0
+taguatinga_df_bra|90186|Taguatinga Esporte Clube (DF)|Brasil|Taguatinga|3.5
+talleres_arg|3938|Club Atlético Talleres|Argentina|Talleres|3.3
+tambov_rus|71624|Academia Football Tambov Region|Rússia|Tambov|2.5
+tampabay433_eua|23565|Tampa Bay Rowdies|Estados Unidos|Tampa Bay Rowdies|5.0
+tampico_mex|12728|Tampico Madero|México|Tampico Madero|4.0
+tampinesrovers_sin|6731|Tampines Rovers|Singapura|Tampines Rovers|4.3
+tanabisp_bra|6086|Tanabi Esporte Clube (SP)|Brasil|Tanabi|3.5
+tanta_egi|23223|Tanta SC|Egito|Tanta|3.0
+tapajospa_bra|52749|Tapajós FC (PA)|Brasil|Tapajós|3.5
+tapatio_mex|13362|CD Tapatío|México|Tapatio|3.0
+taquaritingasp_bra|27804|Clube Atlético Taquaritinga (SP)|Brasil|Taquaritinga|3.0
+tarasivka_ucr|110586|FK UCSA Tarasivka|Ucrânia|UCSA Tarasivka|4.0
+taraz_caz|22994|FK Taraz|Cazaquistão|Taraz|3.0
+tarma_per|0|?|?|Tarma|0.0
+tataouine_tun|51774|US Tataouine|Tunísia|US Tataouine|3.0
+taubate_sp|27219|Esporte Clube Taubaté (SP)|Brasil|Taubaté|3.5
+tauro_pan|12371|Tauro FC|Panamá|Tauro|3.3
+tecnico_equ|19104|Técnico Universitario|Equador|Técnico Universitario|4.3
+tegevajaromiyazaki_jap|50673|Tegevajaro Miyazaki|Japão|Tegevajaro Miyazaki|4.0
+tekstilshchik_rus|11125|Tekstilshchik Ivanovo|Rússia|Tekstilshchik|2.5
+telstar_hol|1434|SC Telstar|Holanda|Telstar|3.3
+temara_mar|59814|Widad Témara|Marrocos|Widad Temara|4.3
+temouchent_arl|32155|CR Temouchent|Argélia|CR Temouchent|3.3
+temperley_arg|14542|Club Atlético Temperley|Argentina|Temperley|3.0
+tempo_bel|5377|Tempo Overijse|Bélgica|Tempo Overijse|4.0
+temse_bel|0|?|?|Temse|0.0
+temuco_chi|13554|Deportes Temuco|Chile|Deportes Temuco|4.0
+tenerife_esp|648|CD Teneriffa|Espanha|Tenerife|3.0
+tepatitlan_mex|64345|Tepatitlán FC|México|Tepatitlán|3.0
+teplice_cze|814|FK Teplice|República Checa|Teplice |3.3
+terekgroznyi_rus|0|?|?|Ахмат|0.0
+terengganu2_may|0|?|?|Immigration FC|1.3
+terengganu_may|0|?|?|Terengganu FC|1.3
+teresinapi_br|0|?|?|Teresina EC|1.0
+termalica_pl|0|?|?|Nieciecza|0.0
+ternana_ita|1103|Ternana Calcio|Itália|Ternana|3.0
+tertons_but|0|PFK Dobrudzha Dobrich|Bulgária|Dobrudzha Dobrich|1.5#conf<2
+tetouan_mar|9100|Moghreb Tétouan|Marrocos|Moghreb Tétouan|4.3
+teungueth_sen|68479|Teungueth Rufisque|Senegal|Teungueth|3.3
+texasunited_eua|75428|Texas United FC|Estados Unidos|Texas United|4.0
+thenewsaints_wal|10734|The New Saints FC|País de Gales|The New Saints|4.3
+thestrongest_bol|5570|The Strongest La Paz|Bolívia|The Strongest|3.3
+thun_sui|938|FC Thun|Suiça|FC Thun|3.3
+tianjinquanjian_chn|3187|Tianjin Teda|China|Tianjin Jinmen Tiger|5.3
+tianjinteda_chn|0|?|?|Tianjin Teda|0.0
+tienen_bel|3315|KVK Tienen|Bélgica|Tienen|2.5
+tigers_zam|14573|Lusaka Dynamos FC|Zâmbia|Lusaka Tigers|2.5
+tigre_arg|11831|Club Atlético Tigre|Argentina|Tigre|2.8
+tigres_col|17915|Tigres FC|Colômbia|Tigres|3.0
+tigres_mex|7055|Tigres UANL|México|Tigres UANL|4.3
+tijuana_mex|13353|Club Tijuana|México|Tijuana|3.3
+timon_ma|0|?|?|Timon - MA|0.0
+tirol_ce|0|Grêmio Pague Menos|Brasil|CEFAT Tirol|4.0#nome_sem_token_comum
+tishreen_sir|13685|Tishreen Sports Club|Síria|Tishreen SC|3.0
+tobylkostanai_caz|10481|Tobol Kostanay|Cazaquistão|Tobol Kostanay|4.3
+tocantinopolis|27242|Tocantinópolis Esporte Clube (TO)|Brasil|Tocantinópolis|3.0
+tocantinsfc_bra|55154|Tocantins Esporte Clube|Brasil|Tocantins|3.0
+tokyoverdy_jap|3734|Tokyo Verdy|Japão|Tokyo Verdy|4.3
+toledopr_bra|16424|Toledo EC (PA)|Brasil|Toledo|3.0
+toluca_mex|1804|Deportivo Toluca|México|Toluca|2.8
+tomasgreig_chi|66512|Tomás Greig|Chile|Tomás Greig|4.0
+tombense_mg|3234|Tombense Futebol Clube (MG)|Brasil|Tombense|3.0
+tomtomsk_rus|3691|Tom Tomsk|Rússia|Tom Tomsk|4.0
+tondela_por|7179|CD Tondela|Portugal|Tondela|3.0
+torhout_bel|131346|SK Torhout|Bélgica|Torhout 92|3.0
+torino_it|416|FC Turin|Itália|Torino|3.3
+tormenta433_eua|0|?|?|Tormenta FC|0.0
+toronto433_eua|11141|Toronto FC|Estados Unidos|Toronto FC|3.3
+torpedo_bie|7964|Torpedo-BelAZ Zhodino|Bielorrússia|Torpedo Zhodino|3.8
+torpedomoscou_rus|109882|Akademia Torpedo Moscow|Rússia|Torpedo Moscow|3.5
+torpedovladimir_rus|12065|Torpedo Vladimir|Rússia|Torpedo Vladimir|4.0
+torreense_por|2432|SC União Torreense|Portugal|União Torreense|4.0
+toti_pap|0|?|?|Toti City|0.0
+tottenhamhotspur_ing|148|Tottenham Hotspur|Inglaterra|Tottenham|2.8
+toulouse_fr|415|FC Toulouse|França|Toulouse|3.3
+tours_fr|3161|FC Tours|França|Tours|2.9
+township_bot|0|?|?|Independiente|1.3
+trabzonspor_tur|449|Trabzonspor|Turquia|Trabzonspor|3.3
+tractor_irn|0|?|?|Tractor Sazi|-1.7
+trapani_ita|4331|Trapani Calcio|Itália|Trapani|3.0
+trasandino_chi|20748|CD Trasandino de Los Andes|Chile|Trasandino|2.5
+trat_tai|55265|Uthai Thani FC|Tailândia|Uthai Thani FC|4.3
+trayal_srb|57460|FK Trayal Kruševac|Sérvia|Trayal Kruševac|4.0
+trefiori_smr|10617|SP Tre Fiori|San Marino|Tre Fiori|4.3
+trelleborgs_sue|701|Trelleborgs FF|Suécia|Trelleborgs FF|2.5
+trencin_esk|0|?|?|Trenčín|1.3
+trepenne_smr|10747|SP Tre Penne|San Marino|Tre Penne|3.8
+trezepb_bra|11086|Treze Futebol Clube (PB)|Brasil|Treze|3.5
+trietina_ita|4271|US Triestina|Itália|Triestina|3.0
+trikala_gre|3993|AO Trikala|Grécia|Trikala|3.0
+trindade_go|27244|Trindade Atlético Clube (GO)|Brasil|Trindade|3.0
+trinec_cze|804|FK Fotbal Trinec|República Checa|Fotbal Třinec|4.0
+trofense_por|3348|CD Trofense|Portugal|Trofense|3.0
+tromso_nor|1293|Tromsø IL|Noruega|Tromsö|5.0#conferido_wikidata_2411
+troyes_fr|1095|ES Troyes AC|França|Troyes|2.8
+trujillanos_ven|17392|Trujillanos FC|Venezuela|Trujillanos|3.3
+tsvhartberg_aut|4467|TSV Hartberg|Áustria|Hartberg|2.8
+tubize_bel|3772|AFC Tubize|Bélgica|Tubize|3.0
+tudelano_esp|29271|CD Tudelano|Espanha|Tudelano|3.0
+tulsa433_eua|24260|FC Tulsa|Estados Unidos|Tulsa|3.0
+tunaluso_pa|20803|Tuna Luso Brasileira (PA)|Brasil|Tuna Luso|4.0
+tuntumma_bra|92884|Tuntum Esporte Clube|Brasil|Tuntum|3.0
+tupyjussaraba_go|0|?|?|Tupy de Jussara|0.0
+turan_azb|9526|Turan Tovuz|Azerbaijão|Turan Tovuz|4.3
+tuzla_bih|43532|FK Tuzla City|Bósnia-Herzegovina|Tuzla City|4.0
+tuzlaspor_tur|39805|Tuzlaspor|Turquia|Tuzlaspor|3.0#renomeado_no_site:Beykoz Anadolu Spor
+twente_hol|317|FC Twente Enschede|Holanda|FC Twente|3.3
+tychy_pol|1750|GKS Tychy|Polônia|GKS Tychy|4.0
+uberaba_mg|15925|Uberaba Sport Club (MG)|Brasil|Uberaba|3.0
+uberlandia_ec|0|?|?|Uberlândia|1.0
+ubon_tai|25445|True Bangkok United|Tailândia|True Bangkok United|5.3
+ubuntu_rsa|14569|Ubuntu Cape Town FC|África do Sul|Ubuntu Cape Town|5.0
+ucd_irl|6069|University College Dublin|Irlanda|University College Dublin|5.0
+ucv_ven|0|Universidad Central de Venezuela|Venezuela|Universidad Venezuela|3.8#id_duplicado
+udinese_it|410|Udinese Calcio|Itália|Udinese|3.3
+udsongo_moc|43314|UD Songo|Moçambique|UD Songo|3.0
+ufa_rus|28095|FK Ufa|Rússia|Ufa|3.0
+uitm_may|0|?|?|UiTM FC|1.0
+ujpest_hun|708|Újpest FC|Hungria|Újpest FC|3.3
+ukm_may|0|?|?|UKM|1.0
+ulbraro_bra|81418|Sport Club Ulbra Ji-Paraná (RO)|Brasil|Ulbra|2.5
+ulsan_jap|0|?|?|Ulsan Hyundai|-0.7
+ulytau_kaz|107095|FK Ulytau|Cazaquistão|Ulytau Zhezkazgan|2.3
+umea_sue|8885|Umeå FC|Suécia|Umeå FC|3.0
+ummsalal_cat|10920|Umm Salal SC|Qatar|Umm-Salal|4.0
+umraniyespor_tur|24245|Ümraniyespor|Turquia|Ümraniyespor|3.0
+uniaoaraguainense_br|119671|União Carmolandense AC|Brasil|União Carmolandense|2.0
+uniaobandeirante_bra|11960|União Bandeirante Futebol Clube (PR)|Brasil|União Bandeirante|3.5
+uniaobarbarense_bra|1278|União Agrícola Barbarense FC (SP)|Brasil|União Barbarense|4.0
+uniaoleiria_por|0|?|?|União de Leiria|0.0
+uniaomadeira_por|976|CF União Madeira|Portugal|União da Madeira|4.0
+uniaopr_bra|0|?|Brasil|União|0.0
+uniaorondonopolis_mt|28199|União Esporte Clube (MT)|Brasil|União Rondonópolis|4.0
+uniaors_bra|0|?|Brasil|União-RS|0.0
+uniaosuzano_cg_br|104296|União Suzano Atlético Clube|Brasil|União Suzano|2.0
+uniaskierniewice_pol|30753|Unia Skierniewice|Polônia|Unia Skierniewice|4.0
+union_arg|7097|Club Atlético Unión|Argentina|Unión|2.8
+union_bel|3948|Royale Union Saint Gilloise|Bélgica|Union Saint-Gilloise|5.3
+union_per|31337|CD Unión Comercio|Perú|Unión Comercio|4.0
+unionberlin_ale|89|1.FC Union Berlin|Alemanha|Union Berlin|4.3
+unionespanola_chi|4321|Unión Española|Chile|Unión Española|4.0
+unionhuaral_per|17475|Unión Huaral|Perú|Unión Huaral|4.0
+unionlacalera_chi|20514|Unión La Calera|Chile|La Calera|2.8
+unionmagdalena_col|14680|AD Union Magdalena|Colômbia|Unión Magdalena|4.0
+unionsaintgilloise_bel|3948|Union Saint-Gilloise|Bélgica|Union SG|-2.2
+unionsanfelipe_chi|15952|Unión San Felipe|Chile|Unión San Felipe|5.0
+uniontarapoto_per|50191|Unión Tarapoto|Perú|Unión Tarapoto|4.0
+uniontouarga_mar|79389|Union de Touarga|Marrocos|Union de Touarga |4.3
+unirb_ba|87732|UNIRB FC|Brasil|UNIRB|3.0
+unitedcity_fil|43556|United City FC|Filipinas|United City|4.0
+univcatolicaquito_equ|17584|CD Universidad Católica|Equador|Univ. Católica-EQU|2.8
+univconcepcion_chi|5622|Universidad Concepción|Chile|U. Concepción|2.8
+universidadcatolica_chi|3277|CD Universidad Católica|Chile|U. Católica|2.8
+universidadcentral_ven|43146|Universidad Central de Venezuela|Venezuela|Universidad Central |3.8
+universidadchile_chi|1037|Club Universidad de Chile|Chile|U. de Chile|2.8
+universitario_col|35310|Universitario Popayán|Colômbia|Universitario Popayan|4.0
+universitario_per|6593|Universitario de Deportes|Perú|Universitario|2.8
+universitariobeni_bol|0|Universitario de Vinto|Bolívia|Universitario Beni|2.8#id_duplicado
+universitariodesucre_bol|13810|Club Universitario de Sucre|Bolívia|Universitario Sucre|3.9
+universitariopando_bol|0|Universitario de Vinto|Bolívia|Universitario Pando|2.8#id_duplicado
+universitariovinto_per|0|?|Perú|Universitario|0.0
+universitateacluj_rom|6429|FC Universitatea Cluj|Roménia|Universitatea Cluj |4.3
+uniãosãojoãosp_br|734|União São João Esporte Clube (SP)|Brasil|União São João|3.0
+ural_rus|11127|Ural Ekaterinburg|Rússia|Ural|2.5
+urawareds_jap|0|?|?|Urawa Reds|0.0
+urena_ven|30500|Ureña SC|Venezuela|Ureña SC|3.0
+urt_bra|0|?|?|URT|0.0
+usmalger_arl|6772|USM Algier|Argélia|USM Alger|4.3
+usmdeloum_cam|53106|UMS de Loum|Camarões|UMS de Loum|4.0
+ustinadlabem_cze|6377|FK Ustí nad Labem|República Checa|Ústí nad Labem|5.0
+uta_rom|952|UTA Arad|Roménia|UTA Arad |4.3
+utc_per|0|?|Perú|UT Cajamarca|0.0
+utrecht_hol|200|FC Utrecht|Holanda|FC Utrecht|3.3
+vaduz_lie|44221|FC Vaduz III|Liechtenstein|Vaduz|2.5
+vaduz_sui|163|FC Vaduz|Suiça|Vaduz|3.3
+valencia_esp|1049|FC Valencia|Espanha|Valencia|3.3
+valenciennes_fr|1423|FC Valenciennes|França|Valenciennes|3.0
+valerenga_nor|76|Vålerenga Fotball|Noruega|Vålerenga|2.8
+valeridocemg_br|0|?|?|Valeriodoce|1.0
+valladolid_esp|366|Real Valladolid|Espanha|Real Valladolid|4.0
+valledupar_col|145744|FC Internacional Valledupar|Colômbia|Alianza Valledupar|2.5
+vallenar_chi|49338|Deportes Vallenar|Chile|Deportes Vallenar|4.0
+valletta_mta|6335|Valletta FC|Malta|Valletta|3.3
+valmiera_let|0|?|?|Valmiera Glass|1.0
+valur_isl|1033|Valur Reykjavík|Islândia|Valur Reykjavík|4.3
+van_tur|3173|Van Spor FK|Turquia|Van Spor|4.0
+vancouver433_eua|6321|Vancouver Whitecaps FC|Estados Unidos|Vancouver Whitecaps|4.3
+varazdin_cro|599|NK Varazdin|Croácia|NK Varazdin|3.3
+varberg_sue|10507|Varbergs BoIS|Suécia|Varbergs BoIS|4.0
+vardar_mkd|77|Vardar Skopje|Macedónia do Norte|Vardar Skopje|2.3
+varnamo_sue|3622|IFK Värnamo|Suécia|Värnamo|2.5
+varnsdorf_cze|8541|FK Varnsdorf|República Checa|FK Varnsdorf |3.0
+varzeagrandemt_br|0|Operário Futebol Clube Ltda. (MT)|Brasil|Várzea Grande - MT|2.0#id_duplicado
+varzim_por|4297|Varzim SC|Portugal|Varzim|3.0
+vasas_hun|5378|Vasas FC|Hungria|Vasas SC|3.3
+vasco|978|Vasco da Gama Rio de Janeiro|Brasil|Vasco|2.8
+vascoac_bra|0|Vasco da Gama Rio de Janeiro|Brasil|Vasco-AC|2.8#id_duplicado
+vasteras_sue|5202|Västerås SK|Suécia|Västerås SK|3.3
+vb_den|107574|Vejle FC|Dinamarca|Vejle|3.0
+vcfusion_eua|16948|Ventura County Fusion|Estados Unidos|Ventura County Fusion|5.0
+vegaltasendai_jap|6395|Vegalta Sendai|Japão|Vegalta Sendai|4.0
+veles_rus|58065|Veles Moskau|Rússia|Veles|2.5
+velezmostar_bih|628|FK Velez Mostar|Bósnia-Herzegovina|Velež Mostar|4.3
+velezsarsfield_arg|1029|Club Atlético Vélez Sarsfield|Argentina|Vélez Sársfield|4.3
+veloclube_bra|0|?|?|Velo Clube|0.0
+venados_mex|18662|Venados FC Yucatán|México|Venados|2.5
+venezia_ita|607|Venezia FC|Itália|Venezia|3.3
+venlo_hol|1426|VVV-Venlo|Holanda|VVV-Venlo|4.0
+ventforetkofu_jap|10999|Ventforet Kofu|Japão|Ventforet Kofu|4.0
+venus_tai|0|?|?|AS Vénus|-2.5
+veracruz_pe|24767|Vera Cruz Futebol Clube (PE)|Brasil|Vera Cruz|4.5
+veranopolisrs_bra|9231|Veranópolis Esporte Clube (RS)|Brasil|Veranópolis|3.5
+verdes_blz|0|?|?|Verdes|1.3
+veres_ucr|26459|NK Veres Rivne|Ucrânia|Veres|2.8
+verona_ita|276|Hellas Verona|Itália|Hellas Verona|4.0
+viborg_den|1063|Viborg FF|Dinamarca|Viborg|2.8
+vicenza_ita|2655|LR Vicenza Virtus|Itália|Vicenza|2.5
+viettel_vie|57443|VIETTEL FC|Vietname|Viettel|3.3
+viking_nor|239|Viking Stavanger|Noruega|Viking Stavanger|4.3
+vikingur_isl|12118|UMF Víkingur Ólafsvík|Islândia|Víkingur Ólafsvík|3.5
+viktoria_rep|941|FC Viktoria Pilsen|República Checa|Viktoria Plzeň|2.3
+viktoriazizkov_cze|892|FK Viktoria Zizkov|República Checa|Viktoria Žižkov|4.0
+viktoriya_ucr|67939|Viktoriya Mykolaivka|Ucrânia|Viktoriya Sumy|4.0
+vilago|5677|Vila Nova Futebol Clube (GO)|Brasil|Vila Nova|4.5
+vilavelhense_es|12530|Vilavelhense Futebol Clube (ES)|Brasil|Vilavelhense|3.5
+vilaverdense_por|8424|Vilaverdense FC|Portugal|Vilaverdense|3.0
+villadalmine_arg|8356|Club Villa Dálmine|Argentina|Villa Dálmine|4.0
+villaespanhola_uru|3858|Deportivo Villa Española|Uruguai|Villa Española|3.5
+villanovamg|5215|Villa Nova AC|Inglaterra|Villa Nova - MG|0.0
+villareal_esp|0|?|?|Villareal|0.0
+villateresa_uru|28665|Club Atlético Villa Teresa|Uruguai|Villa Teresa|4.0
+vinogradar_cro|0|?|?|NK Vinogradar |0.0
+vipers_uga|29757|Vipers SC|Uganda|Vipers SC|3.3
+virtus_ita|20519|Virtus Entella|Itália|Virtus Entella|4.0
+virtusfrancavilla_it|49939|Virtus Francavilla Calcio|Itália|Virtus Francavilla|4.0
+visaoceleste_rn|71626|Visão Celeste Esporte Clube (RN)|Brasil|Visão Celeste|4.5
+visselkobe_jap|3958|Vissel Kobe|Japão|Vissel Kobe|4.3
+vitaclub_rdc|0|?|?|VC Kinshasa|0.5
+vital_bur|0|FK Dunav Ruse|Bulgária|Dunav Ruse|2.3#id_duplicado
+vitebsk_bie|17959|FK Vitebsk|Bielorrússia|Vitebsk|3.3
+viterbese_it|22294|US Viterbese 1908|Itália|Viterbese|2.5#renomeado_no_site:Certosa Vigor Campagnano
+vitesse_hol|499|Vitesse Arnheim|Holanda|Vitesse|2.5
+vitoria|2125|Esporte Clube Vitória|Brasil|Vitória|3.3
+vitoriaconquista_bra|0|?|?|Vitória da Conquista|0.0
+vitoriaguimaraes_por|2420|Vitória Guimarães SC|Portugal|Vitória Guimarães|4.3
+vitoriape_bra|0|Esporte Clube Vitória|Brasil|Vitória-PE|3.3#id_duplicado
+vitoriasetubal_por|1085|Vitória Setúbal FC|Portugal|Vitória Setúbal|4.0
+vitóriaes_bra|32934|Vitória Futebol Clube (ES)|Brasil|Vitória-ES|3.4
+vizela_por|6912|FC Vizela|Portugal|Vizela|3.0
+vlasim_cze|0|?|?|Sellier|0.0
+vojvodina_srb|448|FK Vojvodina Novi Sad|Sérvia|Vojvodina|2.8
+volendam_hol|724|FC Volendam|Holanda|Volendam|3.0
+volgar_rus|6432|Volgar Astrakhan|Rússia|Volgar|2.5
+volgaulyanovsk_rus|12439|Volga Uljanovsk|Rússia|Volga Uljanovsk|4.0
+volos_gre|60949|Volos NPS|Grécia|Volos NFC|3.3
+voltaredondarj_bra|4176|Volta Redonda Futebol Clube (RJ)|Brasil|Volta Redonda|4.5
+voluntari_rom|40843|FC Voluntari|Roménia|Voluntari |3.3
+volyn_ucr|4482|Volyn Lutsk|Ucrânia|Volyn Lutsk|4.0
+vorsklapoltava_ucr|2740|Vorskla Poltava|Ucrânia|Vorskla|2.5
+vorwartssteyr_aut|1521|SK Vorwärts Steyr|Áustria|Vorwärts Steyr|4.0
+votuporanguense_sp|45257|Clube Atlético Votuporanguense (SP)|Brasil|Votuporanguense|3.0
+vozdovak_srb|4634|FK Vozdovac|Sérvia|Voždovac|3.0
+vpkagro_ucr|74869|VPK-Agro Magdalynivka|Ucrânia|VPK-Agro|4.0
+vvarennagasaki_jap|23581|V-Varen Nagasaki|Japão|V-Varen Nagasaki|5.3
+várda_hun|30613|Kisvárda FC|Hungria|Kisvárda|3.3
+waalwijk_hol|235|RKC Waalwijk|Holanda|Waalwijk|2.5
+waasland_bel|28643|Waasland-Beveren|Bélgica|SK Beveren|3.3
+wac_mar|6603|Wydad Casablanca|Marrocos|Wydad Casablanca|4.3
+wadidegla_egi|18234|Wadi Degla FC|Egito|Wadi Degla|4.3
+wafa_gha|0|?|?|West African FA|0.0
+wahda_uae|24724|Ajman Club|Emirados Árabes Unidos|Ajman|3.3
+walhain_bel|3726|RFC Wallonia Walhain|Bélgica|Wallonia Walhain|3.5
+wanderers_uru|2403|Montevideo Wanderers|Uruguai|Wanderers|2.8
+waremme_bel|0|?|?|Waremme|0.0
+warri_nga|0|?|?|Warri Wolves|0.0
+wasl_uae|0|?|?|Al Wasl|-2.5
+waterhouse_jam|13567|Waterhouse FC|Jamaica|Waterhouse|3.3
+watford_ing|1010|FC Watford|Inglaterra|Watford|3.0
+wconnection_ttb|5582|W Connection|Trinidad e Tobago|W Connection|2.0
+wehenwiesbaden_ale|108|SV Wehen Wiesbaden|Alemanha|Wehen Wiesbaden|3.5
+werderbremen_ale|86|SV Werder Bremen|Alemanha|Werder Bremen|4.3
+westbromwich_ing|984|West Bromwich Albion|Inglaterra|WBA|5.0
+westerlo_bel|968|KVC Westerlo|Bélgica|Westerlo |2.8
+westernmass_eua|29746|Western Mass Pioneers|Estados Unidos|Western Mass Pioneers|5.0
+westham_eng|379|West Ham United|Inglaterra|West Ham|3.5
+westhoek_bel|0|?|?|Westhoek|0.0
+whitestar_bel|6342|White Star Brüssel|Bélgica|Royal White Star|3.5
+wieczysta_pol|30974|Wieczysta Krakow|Polônia|Wieczysta|2.8
+wigan_ing|1071|Wigan Athletic|Inglaterra|Wigan Athletic|4.0
+wigry_pol|10453|Wigry Suwalki|Polônia|Wigry Suwałki|2.5
+wijaya_brn|0|?|?|Wijaya|1.3
+wijgmaal_bel|21363|Olympia SC Wijgmaal|Bélgica|Olympia Wijgmaal|4.0
+wil_sui|850|FC Wil 1900|Suiça|FC Wil 1900|4.0
+willemii_hol|0|?|?|Willem II|0.0
+wimbledon_ing|3884|AFC Wimbledon|Inglaterra|Wimbledon|3.0
+winkel_bel|10512|KVC Winkel Sport|Bélgica|Sint-Eloois-Winkel|2.5
+winterthur_sui|242|FC Winterthur|Suiça|FC Winterthur|3.0
+wisla_pl|0|?|?|Wisła Płock|0.0
+wolfsbergerac_aut|4441|Wolfsberger AC|Áustria|Wolfsberger|3.3
+wolfsburg_ale|82|VfL Wolfsburg|Alemanha|VfL Wolfsburg|4.0
+woluwe_bel|19588|KV Woluwe Zaventem|Bélgica|Woluwe-Zaventem|3.5
+wolverhampton_ing|543|Wolverhampton Wanderers|Inglaterra|Wolverhampton|2.5
+wongtai_hkg|43738|Wong Tai Sin|Hong Kong|Wong Tai Sin|5.0
+wrexham_ing|1112|AFC Wrexham|Inglaterra|Wrexham|3.0
+wsc_aut|676|Wiener Sport-Club|Áustria|Wiener Sport-Club|3.0
+wsgtirol_aut|2446|WSG Tirol|Áustria|WSG Tirol|4.3
+wuhanzall_chn|70657|Wuhan Three Towns|China|Wuhan Three Towns|5.3
+wycombe_ing|2805|Wycombe Wanderers|Inglaterra|Wycombe Wanderers|4.0
+xanthi_gre|128|AO Xanthi|Grécia|Xanthi|3.0
+xorazm_uzb|38976|Xorazm FK Urganch|Uzbequistão|Xorazm|2.8
+xvdejausp_bra|26384|Esporte Clube XV de Novembro de Jaú|Brasil|XV de Jaú|3.5
+xvdepiracicaba_sp|55335|XV de Piracicaba|Brasil|XV de Piracicaba|4.0
+yanbianfunde_chn|8539|Yanbian Funde|China|Yanbian Funde|4.0
+yaracuyanos_ven|24982|Yaracuyanos Fútbol Club|Venezuela|Yaracuyanos|2.5
+yelimaysemey_kaz|31007|Spartak Semey|Cazaquistão|Yelimay Semey|2.3
+yenisey_rus|3714|Enisey Krasnoyarsk|Rússia|Enisey|2.5
+yogyakarta_idn|70596|PSIM Yogyakarta|Indonésia|PSIM Yogyakarta|4.3
+yokohamamarinos_jap|3828|Yokohama F. Marinos|Japão|Yokohama Marinos|3.8
+youngboys_sui|452|BSC Young Boys|Suiça|Young Boys|3.8
+ypiranga_ap|83882|Ypiranga Clube (AP)|Brasil|Ypiranga-AP|3.5
+ypiranga_ba|0|?|?|Ypiranga - BA|0.0
+ypiranga_rs|16869|Ypiranga Futebol Clube (RS)|Brasil|Ypiranga|3.5
+yverdon_sui|0|?|?|Yverdon-Sport FC|0.0
+zabrze_pl|428|Górnik Zabrze|Polônia|Górnik Zabrze|4.3
+zadar_cro|2566|NK Zadar|Croácia|NK Zadar |3.0
+zaglebie_pol|6560|Zaglebie Sosnowiec|Polônia|Zagłębie Sosnowiec|2.5
+zakynthios_gre|9415|APS Zakynthos|Grécia|Zakynthos|3.0
+zalgiris_lit|602|Zalgiris Vilnius|Lituânia|Zalgiris Vilnius|4.3
+zamalek_egi|664|Zamalek SC|Egito|Zamalek|3.3
+zamora_ven|18018|Zamora FC|Venezuela|Zamora|3.3
+zanako_zam|14578|Zanaco FC|Zâmbia|Zanaco|3.0
+zarkovo_srb|33576|OFK Zarkovo|Sérvia|Zarkovo|2.5
+zarsis_tun|0|?|Tunísia|Esperance Zarzis|0.0
+zedfc_egi|47010|Zed FC|Egito|Zed FC|3.3
+zeleznicar_srb|59358|Zeleznicar Pancevo|Sérvia|Železničar|2.8
+zeljeznicar_bih|2573|FK Zeljeznicar Sarajevo|Bósnia-Herzegovina|Zeljeznicar|2.8
+zemamra_mar|0|?|Marrocos|Renaissance|0.0
+zemplínmichalovce_elq|13744|Zemplin Michalovce|Eslováquia|Zemplin Michalovce|2.3
+zemun_srb|3521|FK Zemun|Sérvia|Zemun|3.3
+zenit_rus|964|Zenit São Petersburgo|Rússia|Zenit|5.0#conferido_wikidata_2411
+zescounited_zam|14579|ZESCO United FC|Zâmbia|ZESCO United|4.0
+zeta_mon|1004|FK Zeta Golubovac|Montenegro|Zeta Golubovac|4.0
+zhenisastana_kaz|12019|FK Astana 1964|Cazaquistão|Zhenis Astana|2.3
+zhetysutaldyk_caz|15299|Zhetysu Taldykorgan|Cazaquistão|Zhetysu|2.8
+zibocuju_ba_chn|36654|Zibo Cuju|China|Zibo Cuju|4.0
+zilina_slk|1443|MSK Zilina|Eslováquia|Zilina|2.8
+zimbru_mol|2714|FK Zimbru Chisinau|Moldávia|Zimbru Chisinau|4.3
+zira_azb|46710|Zira FK|Azerbaijão|Zira|3.3
+zirkakropyvnytsky_ucr|8838|Zirka Kropyvnytskyi|Ucrânia|Zirka Kiev|2.5
+zlatibor_srb|32099|FK Zlatibor Cajetina|Sérvia|Zlatibor Cajetina|4.0
+zlin_cze|5545|FC Zlín|República Checa|Fastav Zlín|5.0#conferido_wikidata_2411
+znicz_pol|9109|Znicz Pruszkow|Polônia|Znicz Pruszków|4.0
+zobahan_ira|6081|Zob Ahan Isfahan|Irão|Zob Ahan|3.8
+zorya_ucr|10690|Zorya Lugansk|Ucrânia|Zorya Lugansk|4.3
+zrinjski_bos|0|?|?|Zrinjski|0.0
+zte_hun|0|Zalaegerszegi TE FC|Hungria|ZTE Zalaegerszeg|2.8#nome_sem_token_comum
+zulte_bel|3508|SV Zulte Waregem|Bélgica|Zulte Waregem|4.3
+zumbi_br|0|?|?|Zumbi|1.0
+zurique_sui|260|FC Zürich|Suiça|FC Zürich|3.3
+zvijezda09_bih|43452|FK Zvijezda 09|Bósnia-Herzegovina|Zvijezda 09|4.0
+zwarte_bel|10298|KFC Zwarte Leeuw|Bélgica|Zwarte Leeuw|3.5
+
+puskás_hun|37169|Puskas Akademia FC|Hungria|Puskas Akademia FC|0.0
+GazişehirGazianter_tur|2832|Gaziantep FK|Turquia|Gaziantep FK|0.0
+ProgrèsNiederkorn_lux|12346|FC Progres Niederkorn|Luxemburgo|FC Progres Niederkorn|0.0
+clubrealpotosí_bol|966|Real Potosi|Bolívia|Real Potosi|0.0
+clubdeportivoguabirá_bol|17422|Club Deportivo Guabira|Bolívia|Club Deportivo Guabira|0.0
+gençlerbirligi_tur|820|Genclerbirligi Ankara|Turquia|Genclerbirligi Ankara|0.0

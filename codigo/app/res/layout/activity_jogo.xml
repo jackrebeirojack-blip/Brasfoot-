@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/laytop" android:background="@color/material_dark_bg" android:paddingLeft="@dimen/main_padding" android:paddingTop="@dimen/margem4dp" android:paddingRight="@dimen/main_padding" android:paddingBottom="@dimen/main_padding" android:layout_width="fill_parent" android:layout_height="fill_parent" android:keepScreenOn="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/sh_card_main" android:padding="@dimen/margem4dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/margem4dp">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:baselineAligned="false" android:weightSum="10.0">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="7.0">
+                <TextView android:textSize="@dimen/tam_texto12" android:textStyle="bold" android:textColor="@color/material_dark_secondary" android:id="@id/info1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem2dp" />
+                <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco80" android:id="@id/info2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem5dp" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="3.0">
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                    <ProgressBar android:id="@id/mProgressbar" android:layout_width="fill_parent" android:layout_height="@dimen/tamanho_relogio" android:max="45" android:progress="100" android:secondaryProgress="100" android:indeterminate="false" android:layout_centerInParent="true" style="?android:progressBarStyleHorizontal" />
+                    <TextView android:textSize="@dimen/tam_texto14" android:textStyle="bold" android:textColor="@color/branco" android:gravity="center" android:id="@id/minutos" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+                    <TextView android:textSize="@dimen/tam_texto12" android:textStyle="bold" android:textColor="@color/material_dark_secondary" android:gravity="center" android:id="@id/temp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="14.0dip" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:layout_marginEnd="14.0dip" android:layout_alignParentEnd="true" />
+                </RelativeLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <View android:background="@color/material_dark_elevation" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="@dimen/margem4dp" android:layout_marginBottom="@dimen/margem4dp" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/escudoCasa" android:layout_width="0.0dip" android:layout_height="56.0dip" android:scaleType="fitCenter" android:adjustViewBounds="true" android:layout_weight="1.0" />
+            <View android:layout_width="0.0dip" android:layout_height="1.0dip" android:layout_weight="1.0" />
+            <ImageView android:id="@id/escudoFora" android:layout_width="0.0dip" android:layout_height="56.0dip" android:scaleType="fitCenter" android:adjustViewBounds="true" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem2dp" android:weightSum="10.0">
+            <TextView android:textSize="@dimen/tam_texto14" android:textStyle="bold" android:textColor="@color/branco" android:ellipsize="end" android:gravity="end" android:id="@id/nomeTimeCasa" android:paddingLeft="@dimen/margem4dp" android:paddingRight="@dimen/margem4dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="4.0" />
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="2.0">
+                <TextView android:textSize="32.0dip" android:textStyle="bold" android:textColor="@color/material_dark_secondary" android:gravity="center" android:id="@id/pCasa" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/cinzaclaro" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem2dp" android:layout_marginRight="@dimen/margem2dp" android:text="x" />
+                <TextView android:textSize="32.0dip" android:textStyle="bold" android:textColor="@color/material_dark_secondary" android:gravity="center" android:id="@id/pFora" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/tam_texto14" android:textStyle="bold" android:textColor="@color/branco" android:ellipsize="end" android:gravity="start" android:id="@id/nomeTimeFora" android:paddingLeft="@dimen/margem4dp" android:paddingRight="@dimen/margem4dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="4.0" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/tam_texto12" android:textStyle="bold" android:textColor="@color/branco80" android:gravity="center" android:id="@id/posseBola" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem2dp" />
+        <View android:background="@color/material_dark_elevation" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="@dimen/margem4dp" android:layout_marginBottom="@dimen/margem4dp" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:baselineAligned="false" android:weightSum="10.0">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layLeft" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="4.0">
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/layevento1" android:paddingLeft="@dimen/margem4dp" android:paddingRight="@dimen/margem4dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <ImageView android:id="@id/imgEvento1" android:layout_width="@dimen/card_info" android:layout_height="22.0dip" />
+                    <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:gravity="center_vertical" android:id="@id/evento1" android:paddingLeft="@dimen/margem4dp" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layMeio" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="2.0">
+                <TextView android:textSize="@dimen/tam_texto12" android:textStyle="bold" android:textColor="@color/material_dark_secondary" android:gravity="center" android:id="@id/subinfo" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <ImageView android:id="@id/btsub" android:background="@android:color/transparent" android:padding="@dimen/margem2dp" android:layout_width="wrap_content" android:layout_height="@dimen/tamanho_bt_sub" android:layout_marginLeft="@dimen/margem2dp" android:layout_marginTop="@dimen/margem2dp" android:layout_marginRight="@dimen/margem2dp" android:src="@drawable/ic_change" android:onClick="onClickFieldInfo" android:contentDescription="Informações do campo" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layRight" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="4.0">
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/layevento2" android:paddingLeft="@dimen/margem4dp" android:paddingRight="@dimen/margem4dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <ImageView android:id="@id/imgEvento2" android:layout_width="@dimen/card_info" android:layout_height="22.0dip" />
+                    <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:gravity="center_vertical" android:id="@id/evento2" android:paddingLeft="@dimen/margem4dp" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/layplacares" android:background="@drawable/sh_card_main" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <LinearLayout android:orientation="horizontal" android:background="@color/material_dark_surface" android:padding="@dimen/margem4dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/tam_texto14" android:textStyle="bold" android:textColor="@color/material_dark_secondary" android:gravity="center" android:id="@id/txtjogos" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/matches_results" android:layout_weight="1.0" />
+            <ImageView android:layout_gravity="center" android:id="@id/imgSettings" android:layout_width="@dimen/tamanho_bt_sub" android:layout_height="@dimen/tamanho_bt_sub" android:src="@drawable/ic_settings_verde" android:onClick="onClickSettings" android:contentDescription="Configurações" />
+        </LinearLayout>
+        <ListView android:orientation="horizontal" android:id="@id/listplacares" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="@layout/lista_e" android:scrollingCache="false" android:cacheColorHint="#00000000" android:divider="@null" android:dividerHeight="0.0dip" />
+    </LinearLayout>
+</LinearLayout>

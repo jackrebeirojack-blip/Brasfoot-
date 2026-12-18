@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/fundo" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/amarelo_texto" android:gravity="center" android:id="@id/dftztinfo" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="horizontal" android:background="@drawable/sh_fundo" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="0.0dip">
+        <Button android:textSize="@dimen/tam_texto14" android:id="@id/bttime1" android:paddingTop="5.0dip" android:paddingBottom="@dimen/margem4dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" style="@style/padrao_btnavigator" />
+        <Button android:textSize="@dimen/tam_texto14" android:id="@id/btinfopartida" android:paddingTop="5.0dip" android:paddingBottom="@dimen/margem4dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/match_info" android:layout_weight="1.0" style="@style/padrao_btnavigatorCinza" />
+        <Button android:textSize="@dimen/tam_texto14" android:id="@id/bttime2" android:paddingTop="5.0dip" android:paddingBottom="@dimen/margem4dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" style="@style/padrao_btnavigatorCinza" />
+    </LinearLayout>
+    <ViewFlipper android:id="@id/flipTimes" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="4.0">
+        <LinearLayout android:orientation="horizontal" android:id="@id/lay2" android:layout_width="fill_parent" android:layout_height="fill_parent" android:baselineAligned="false">
+            <LinearLayout android:orientation="vertical" android:id="@id/laycampo" android:background="@drawable/sh_fundo" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="5.0">
+                <TextView android:textSize="@dimen/tam_texto11" android:textStyle="bold" android:textColor="@color/amarelo_texto" android:id="@id/txtcampo" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem2dp" android:text="@string/squad_field" android:layout_marginStart="@dimen/margem2dp" />
+                <Spinner android:id="@id/spinTat" android:layout_width="fill_parent" android:layout_height="wrap_content" android:spinnerMode="dropdown" />
+                <ListView android:id="@id/campo" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginBottom="@dimen/margem4dp" android:listSelector="@layout/shape_lista" android:layout_weight="12.0" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/layright" android:background="@drawable/sh_fundo" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="5.0">
+                <TextView android:textSize="@dimen/tam_texto11" android:textStyle="bold" android:textColor="@color/amarelo_texto" android:id="@id/txtquad" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem2dp" android:layout_marginTop="@dimen/margem2dp" android:text="@string/squad_reserve" android:layout_marginStart="@dimen/margem2dp" />
+                <ListView android:id="@id/elenco" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginBottom="@dimen/margem5dp" android:listSelector="@layout/shape_lista" android:layout_weight="30.0" />
+                <TextView android:textSize="@dimen/tam_texto11" android:textStyle="bold" android:textColor="@color/amarelo_texto" android:id="@id/txtnumeroSubs" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem2dp" android:layout_marginTop="@dimen/margem5dp" android:layout_marginBottom="4.0dip" android:text="@string/subsleft" android:layout_marginStart="@dimen/margem2dp" />
+                <LinearLayout android:orientation="horizontal" android:id="@id/laytatic" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="3.0">
+                    <ImageButton android:id="@id/btchange" android:padding="2.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:src="@drawable/ic_change" android:scaleType="fitCenter" android:layout_weight="1.0" android:onClick="onClickChange" />
+                    <ImageButton android:id="@id/bttatics" android:padding="4.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:src="@drawable/ic_tatica" android:scaleType="fitCenter" android:layout_weight="1.0" android:onClick="onClickTaticaField" />
+                    <ImageButton android:id="@id/btagenda" android:padding="4.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:src="@drawable/ic_calendario" android:scaleType="fitCenter" android:layout_weight="1.0" android:onClick="onClickAgenda" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/layinfo" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="10.0">
+                    <TextView android:textSize="@dimen/tam_texto12" android:textStyle="bold" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/tatic_play_style" />
+                    <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/cinzaclaro" android:id="@id/txttat1" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                    <TextView android:textSize="@dimen/tam_texto12" android:textStyle="bold" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/tatic_attack_side" />
+                    <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/cinzaclaro" android:id="@id/txttat3" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                    <TextView android:textSize="@dimen/tam_texto12" android:textStyle="bold" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/tatic_defense_level" />
+                    <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/cinzaclaro" android:id="@id/txttat2" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/laymeio" android:background="@drawable/sh_fundo" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="30.0dip" android:layout_marginRight="30.0dip">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/sh_fundo" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/amarelo_texto" android:gravity="center" android:id="@id/ilabPlacar" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="5.0" />
+                <TextView android:gravity="center_horizontal" android:id="@id/iplacarpenalties" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <TextView android:textSize="@dimen/tam_texto14" android:id="@id/dfinfoestadio" android:paddingLeft="@dimen/margem4dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem5dp" android:drawableLeft="@drawable/ic_estadio" android:drawableStart="@drawable/ic_estadio" android:paddingStart="@dimen/margem4dp" android:layout_marginStart="@dimen/margem5dp" />
+                <TextView android:textSize="@dimen/tam_texto14" android:id="@id/dfinfoPublico" android:paddingLeft="@dimen/margem4dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem5dp" android:text="" android:drawableLeft="@drawable/ic_publico" android:drawableStart="@drawable/ic_publico" android:paddingStart="@dimen/margem4dp" android:layout_marginStart="@dimen/margem5dp" />
+                <TextView android:textSize="@dimen/tam_texto14" android:id="@id/dfinfoMoney" android:paddingLeft="@dimen/margem4dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem5dp" android:text="" android:drawableLeft="@drawable/ic_money" android:drawableStart="@drawable/ic_money" android:paddingStart="@dimen/margem4dp" android:layout_marginStart="@dimen/margem5dp" />
+            </LinearLayout>
+            <TableLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:layout_marginRight="30.0dip" android:stretchColumns="1"
+              xmlns:android="http://schemas.android.com/apk/res/android">
+                <TableRow>
+                    <TextView android:textSize="@dimen/tam_texto14" android:id="@id/st1_1" android:padding="3.0dip" android:text="" />
+                    <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege" android:gravity="center" android:padding="3.0dip" android:text="@string/ball_possession" />
+                    <TextView android:textSize="@dimen/tam_texto14" android:gravity="end" android:id="@id/st1_2" android:padding="1.0dip" android:text="" />
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/tam_texto14" android:id="@id/st2_1" android:padding="1.0dip" android:text="" />
+                    <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege" android:gravity="center" android:padding="1.0dip" android:text="@string/stat_shoots_" />
+                    <TextView android:textSize="@dimen/tam_texto14" android:gravity="start" android:id="@id/st2_2" android:padding="1.0dip" android:text="" />
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/tam_texto14" android:id="@id/st3_1" android:padding="1.0dip" android:text="" />
+                    <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege" android:gravity="center" android:padding="1.0dip" android:text="@string/stat_wrong_passes" />
+                    <TextView android:textSize="@dimen/tam_texto14" android:gravity="start" android:id="@id/st3_2" android:padding="1.0dip" android:text="" />
+                </TableRow>
+                <TableRow>
+                    <TextView android:textSize="@dimen/tam_texto14" android:id="@id/st4_1" android:padding="1.0dip" android:text="" />
+                    <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege" android:gravity="center" android:padding="1.0dip" android:text="@string/stat_tackle" />
+                    <TextView android:textSize="@dimen/tam_texto14" android:gravity="start" android:id="@id/st4_2" android:padding="1.0dip" android:text="" />
+                </TableRow>
+            </TableLayout>
+            <ListView android:textSize="@dimen/tam_texto14" android:id="@id/dflistaEventos" android:paddingTop="2.0dip" android:layout_width="fill_parent" android:layout_height="0.0dip" android:listSelector="@drawable/select_fundo_mostrador" android:layout_weight="5.0" />
+        </LinearLayout>
+    </ViewFlipper>
+    <Button android:textColor="@color/branco" android:id="@id/btjogo" android:paddingTop="@dimen/margem4dp" android:paddingBottom="@dimen/margem5dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/back_to_play" android:onClick="onClickJogar" style="@style/padrao_btAzul" />
+</LinearLayout>

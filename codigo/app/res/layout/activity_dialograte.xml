@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@drawable/fundo" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/sh_fundo" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="@dimen/tam_texto16" android:textColor="@color/amarelo_texto" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/bt_rate" />
+        <TextView android:textSize="@dimen/tam_texto16" android:textColor="@color/branco" android:gravity="center" android:id="@id/textView24" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="@string/rate_info" />
+        <Button android:id="@id/bt_rateok" android:paddingTop="@dimen/margem5dp" android:paddingBottom="@dimen/margem5dp" android:layout_width="fill_parent" android:layout_height="@dimen/h_bt_convite" android:layout_marginTop="40.0dip" android:text="@string/bt_rate_ok" android:onClick="onClickRateIt" style="@style/padrao_bt" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+            <Button android:id="@id/bt_rateno" android:paddingTop="@dimen/margem5dp" android:paddingBottom="@dimen/margem5dp" android:layout_width="0.0dip" android:layout_height="@dimen/h_bt_convite" android:layout_marginRight="@dimen/margem5dp" android:text="@string/bt_rate_dont" android:layout_weight="1.0" android:onClick="onClickDont" style="@style/padrao_bt" />
+            <Button android:id="@id/btratelater" android:paddingTop="@dimen/margem5dp" android:paddingBottom="@dimen/margem5dp" android:layout_width="0.0dip" android:layout_height="@dimen/h_bt_convite" android:text="@string/bt_rate_later" android:layout_weight="1.0" android:onClick="onClickLater" style="@style/padrao_bt" />
+        </LinearLayout>
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/imageView3" android:layout_width="100.0dip" android:layout_height="wrap_content" android:src="@drawable/playstore_logo" android:layout_weight="1.0" android:onClick="onClickRateIt" android:contentDescription="Rate It" />
+    </LinearLayout>
+</LinearLayout>

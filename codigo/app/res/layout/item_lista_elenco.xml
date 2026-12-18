@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@drawable/sh_card_lista" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="2.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/corIndPosElenco" android:layout_width="3.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+    <LinearLayout android:gravity="right" android:layout_gravity="left" android:orientation="vertical" android:id="@id/layleft" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="6.0">
+        <TextView android:textSize="@dimen/tam_texto14" android:textStyle="bold" android:textColor="@color/amarelo_texto" android:gravity="center" android:layout_gravity="left" android:id="@id/posicao" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <ImageView android:layout_gravity="center|top" android:id="@id/paisImg" android:layout_width="@dimen/flag_s" android:layout_height="@dimen/flag_s" android:layout_weight="1.0" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="38.0">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/tam_texto15" android:textStyle="bold" android:textColor="@color/branco" android:gravity="center_vertical" android:layout_gravity="center|left" android:id="@id/nome" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            <ImageView android:layout_gravity="start|center" android:id="@id/imgestrela" android:layout_width="17.0dip" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/margem2dp" android:layout_marginRight="@dimen/margem3dp" />
+        </LinearLayout>
+        <LinearLayout android:gravity="left" android:layout_gravity="left" android:orientation="horizontal" android:id="@id/infoLay" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/cinzabranco" android:gravity="left" android:layout_gravity="left" android:id="@id/txtcaraclistelenco" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="8.0" />
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:gravity="left" android:layout_gravity="left" android:id="@id/txtgols" android:visibility="invisible" android:layout_width="0.0dip" android:layout_height="fill_parent" android:drawableLeft="@drawable/ic_egol" android:layout_weight="2.0" />
+            <ImageView android:layout_gravity="center|left" android:id="@id/imginfo1" android:layout_width="@dimen/card_info" android:layout_height="@dimen/card_info" android:layout_marginLeft="@dimen/margem5dp" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:paddingBottom="@dimen/margem3dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco80" android:gravity="left" android:layout_gravity="left" android:id="@id/le_idade" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginRight="@dimen/margem5dp" />
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco80" android:gravity="left" android:layout_gravity="left" android:id="@id/txtenergia" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/margem4dp" android:layout_marginRight="@dimen/margem4dp" />
+            <TextView android:textSize="@dimen/tam_texto12" android:textStyle="bold" android:textColor="@color/amarelo_texto" android:gravity="center_vertical" android:id="@id/valor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem5dp" />
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco80" android:gravity="center_vertical" android:id="@id/salario" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem5dp" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:textSize="@dimen/tam_texto18" android:textStyle="bold" android:textColor="@color/amarelo_texto" android:gravity="center" android:layout_gravity="center" android:id="@id/forca" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem5dp" android:text="12" />
+    <ImageView android:layout_gravity="center" android:id="@id/btInfoJ" android:visibility="gone" android:layout_width="@dimen/list_item_elenco_bt" android:layout_height="@dimen/list_item_elenco_bt" android:layout_marginLeft="@dimen/margem8dp" android:layout_marginRight="@dimen/margem5dp" android:src="@drawable/ic_player_info_b" />
+</LinearLayout>

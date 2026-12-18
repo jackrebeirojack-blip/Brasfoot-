@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/sh_back_rounde_azul" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/amarelo_texto" android:gravity="center" android:id="@id/txtjuninfo" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ListView android:id="@id/lvJuniores" android:background="@drawable/sh_fundo" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_margin="@dimen/margem5dp" android:listSelector="@layout/shape_lista" android:layout_weight="8.0" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/margem5dp">
+        <Button android:id="@id/btPromote" android:layout_width="0.0dip" android:layout_height="@dimen/botao_h" android:layout_marginLeft="@dimen/margem3dp" android:layout_marginRight="@dimen/margem3dp" android:text="@string/promote_youth" android:layout_weight="1.0" style="@style/padrao_btAzul" />
+        <Button android:id="@id/btDispensa" android:layout_width="0.0dip" android:layout_height="@dimen/botao_h" android:layout_marginLeft="@dimen/margem3dp" android:layout_marginRight="@dimen/margem3dp" android:layout_marginBottom="@dimen/margem5dp" android:text="@string/fire_youth" android:layout_weight="1.0" style="@style/padrao_btAzul" />
+        <Button android:id="@id/btPeneira" android:layout_width="0.0dip" android:layout_marginLeft="@dimen/margem3dp" android:layout_marginRight="@dimen/margem3dp" android:layout_marginBottom="@dimen/margem5dp" android:text="@string/contract_youth" android:layout_weight="1.0" style="@style/padrao_btAzul" />
+    </LinearLayout>
+</LinearLayout>

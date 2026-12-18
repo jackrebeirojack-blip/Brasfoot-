@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:paddingTop="@dimen/margem2dp" android:paddingBottom="@dimen/margem2dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem2dp" android:layout_marginBottom="@dimen/margem2dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:id="@id/btedtitular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem10dp" android:layout_marginStart="@dimen/margem10dp" />
+    <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/ed_nome" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem4dp" android:layout_weight="3.0" android:layout_marginStart="@dimen/margem4dp" />
+    <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/ed_posicao" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem4dp" android:layout_weight="0.5" android:layout_marginStart="@dimen/margem4dp" />
+    <ImageView android:layout_gravity="center" android:id="@id/ed_estrela" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem10dp" android:layout_weight="0.4" android:layout_marginStart="@dimen/margem10dp" />
+    <ImageView android:layout_gravity="center" android:id="@id/ed_pais" android:layout_width="@dimen/flag_s" android:layout_height="@dimen/flag_s" android:layout_marginLeft="@dimen/margem10dp" android:layout_weight="0.5" android:layout_marginStart="@dimen/margem10dp" />
+    <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/ed_idade" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem4dp" android:layout_weight="0.6" android:layout_marginStart="@dimen/margem4dp" />
+    <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/ed_car" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem4dp" android:layout_weight="1.2" android:layout_marginStart="@dimen/margem4dp" />
+</LinearLayout>

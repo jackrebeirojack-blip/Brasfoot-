@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/m2_rankingsTeams" android:title="@string/menu_ranking_teams" />
+    <item android:id="@id/m2_rankingsTec" android:title="@string/menu_ranking_coachs" />
+    <item android:id="@id/m2_campeoes" android:title="@string/menu_champions" />
+    <item android:id="@id/m2_artilheiros" android:title="@string/menu_top_scorer" />
+    <item android:id="@id/m2_timeRO" android:title="@string/menu_round_best_team" />
+    <item android:id="@id/m2_time_ano" android:title="@string/menu_team_year" />
+    <item android:id="@id/m2_bola_ouro" android:title="@string/menu_golden_ball" />
+</menu>

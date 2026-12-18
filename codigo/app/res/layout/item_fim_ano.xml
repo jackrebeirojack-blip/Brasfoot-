@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:paddingTop="3.0dip" android:paddingBottom="3.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem2dp">
+        <ImageView android:layout_gravity="center" android:id="@id/faflag" android:layout_width="@dimen/flag_s" android:layout_height="@dimen/flag_s" />
+        <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/gelo_texto" android:layout_gravity="center" android:id="@id/fainfo1" android:paddingLeft="1.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="2.0" android:paddingStart="1.0dip" />
+        <ImageView android:layout_gravity="center" android:id="@id/faflag2" android:visibility="gone" android:layout_width="@dimen/flag_s" android:layout_height="@dimen/flag_s" />
+        <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/gelo_texto" android:layout_gravity="center" android:id="@id/fainfo2" android:paddingLeft="1.0dip" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="2.0" android:paddingStart="1.0dip" />
+    </LinearLayout>
+</LinearLayout>

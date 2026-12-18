@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/sh_back_rounde_azul" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="@color/branco" android:gravity="center" android:id="@id/ejmodo" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem5dp" android:text="@string/choosethe" />
+    <ListView android:layout_gravity="center_horizontal" android:id="@id/listajogescolhe" android:background="@drawable/sh_back_rounde_azul" android:layout_width="@dimen/tam_lista_ej" android:layout_height="0.0dip" android:layout_margin="@dimen/margem10dp" android:layout_weight="3.0" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/margem10dp">
+        <Button android:textColor="@color/branco" android:id="@id/ejcancel" android:padding="@dimen/margem10dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margem10dp" android:text="@string/bt_cancel" android:layout_weight="1.0" style="@style/padrao_btAzul" />
+        <Button android:textColor="@color/branco" android:id="@id/ejset" android:padding="@dimen/margem10dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem10dp" android:text="@string/bt_choose" android:layout_weight="1.0" style="@style/padrao_btAzul" /> "
+/>\u0009" </LinearLayout>
+</LinearLayout>

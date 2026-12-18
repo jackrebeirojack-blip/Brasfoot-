@@ -1,0 +1,423 @@
+Novo Jogo	Yeni Oyun
+Carregar	Yükle
+Editor	Düzenleyici
+Preferências	Ayarlar
+Modo Online	Çevrimiçi Mod
+🌐 Modo Online — Desafios	🌐 Çevrimiçi Mod — Meydan Okumalar
+🌐 Modo Online — Ranking de técnicos	🌐 Çevrimiçi Mod — Teknik direktör sıralaması
+Acompanhe as novidades, clique aqui	Yenilikleri takip et, buraya dokun
+em breve	yakında
+Iniciar Jogo	Oyunu Başlat
+INICIAR JOGO	OYUNU BAŞLAT
+Selecione as ligas	Ligleri seç
+Todas as Ligas	Tüm Ligler
+Adicionar ligas	Lig ekle
+Escolha o time para treinar	Çalıştıracağın takımı seç
+Nome do Técnico	Teknik Direktör Adı
+Nacionalidade do técnico	Teknik direktörün uyruğu
+País do técnico	Teknik direktörün ülkesi
+Iniciar com um time aleatório	Rastgele bir takımla başla
+Aleatório	Rastgele
+Estaduais	Eyalet ligleri
+Seleções	Millî takımlar
+Internacionais	Uluslararası
+Regionais	Bölgesel
+Sistema de disputa:	Turnuva formatı:
+Formula por pais	Ülkeye göre formül
+Fórmula por país	Ülkeye göre formül
+Divisão de 10 times	10 takımlı lig
+Usar divisões com 20 times	20 takımlı ligleri kullan
+Usar formato real	Gerçek formatı kullan
+Jogando estadual	Eyalet ligi oynanıyor
+Dois técnicos no mesmo jogo	Aynı oyunda iki teknik direktör
+Começar	Başla
+Escolher	Seç
+Selecionar	Seç
+Salvar	Kaydet
+Cancelar	İptal
+Fechar	Kapat
+FECHAR	KAPAT
+✕  Fechar	✕  Kapat
+✖ FECHAR	✖ KAPAT
+Voltar	Geri
+Continuar	Devam et
+Aceitar	Kabul et
+Recusar	Reddet
+Comprar	Satın al
+Vender	Sat
+Sim	Evet
+Não	Hayır
+Confirmar	Onayla
+Confirmar?	Onaylıyor musun?
+Excluir	Sil
+Enviar	Gönder
+Oferecer	Teklif et
+Procurar	Ara
+Aplicar	Uygula
+Resetar filtros	Filtreleri sıfırla
+Atualizar	Güncelle
+Promover	Yükselt
+Dispensar	Serbest bırak
+Aposentar	Emekli et
+Assumir Time	Takımın başına geç
+Ver	Gör
+Ativar	Etkinleştir
+Aportar	Para aktar
+Classificação e jogos	Puan durumu ve maçlar
+Classificação e Jogos	Puan Durumu ve Maçlar
+Jogos do seu time	Takımının maçları
+Marcar Amistosos	Hazırlık maçı ayarla
+Times	Takımlar
+Estádio	Stadyum
+Juniores	Gençler
+Procura	Arama
+Finanças	Finans
+Ranking Times	Takım sıralaması
+Ranking Técnicos	Teknik direktör sıralaması
+Campeões	Şampiyonlar
+Artilheiros	Gol kralları
+Time da Rodada	Haftanın takımı
+Time do Ano	Yılın takımı
+Bola de Ouro	Altın Top
+Salvar jogo	Oyunu kaydet
+Pedir demissão	İstifa et
+Voltar ao Menu Principal	Ana menüye dön
+Sobre o Brasfoot	Brasfoot hakkında
+Jornal Brasfoot	Brasfoot Gazetesi
+Atualizar para Premium	Premium'a yükselt
+Calendário seleção	Millî takım takvimi
+Amistosos seleção	Millî takım hazırlık maçları
+Ver/convocar jogadores	Oyuncuları gör/çağır
+Ídolos da seleção	Millî takım efsaneleri
+Demitir-se da seleção	Millî takımdan istifa et
+Partidas	Maçlar
+Interface e acessibilidade	Arayüz ve erişilebilirlik
+Carreira	Kariyer
+Contratos e transferências	Sözleşmeler ve transferler
+Salvamento	Kaydetme
+Outros	Diğer
+Novidades	Yenilikler
+Personalizar	Özelleştir
+MOD MENU	MOD MENÜ
+Idioma	Dil
+🆕 Novidades da Versão	🆕 Bu sürümdeki yenilikler
+📁 Pasta BT Infinity (Documentos)	📁 BT Infinity Klasörü (Belgeler)
+Velocidade do jogo	Oyun hızı
+Lento	Yavaş
+Rápido	Hızlı
+Usar sons nas partidas	Maçlarda sesleri kullan
+Sons da partida	Maç sesleri
+Sons personalizados	Özel sesler
+Janela de substituiçoes no intervalo	Devre arasında oyuncu değişikliği penceresi
+Ver mudanças de técnicos	Teknik direktör değişikliklerini gör
+Salvar automaticamente	Otomatik kaydet
+Quando salvar o jogo:	Oyun ne zaman kaydedilsin:
+A cada jogo	Her maçtan sonra
+A cada 3 jogos	Her 3 maçta bir
+Início temporada	Sezon başı
+Renovar contratos automaticamente	Sözleşmeleri otomatik yenile
+Cor indicadora de posição	Mevki gösterge rengi
+Dono do Time (impede demissão)	Takım Sahibi (kovulmayı engeller)
+Modo Bilionário (dinheiro infinito)	Milyarder Modu (sonsuz para)
+Receber convites de clubes	Kulüplerden teklif al
+Receber convites de seleções	Millî takımlardan teklif al
+Recusar ofertas por jogadores sem perguntar	Oyuncular için teklifleri sormadan reddet
+Coletiva de imprensa (pós-jogo)	Basın toplantısı (maç sonrası)
+Coletiva sem mostrar o efeito das respostas	Cevapların etkisini göstermeden basın toplantısı
+Energia real (cansaco)	Gerçek enerji (yorgunluk)
+Escalação no campinho (abre direto o campo)	Sahada kadro (doğrudan sahayı açar)
+Pênalti interativo	Etkileşimli penaltı
+VAR na partida	Maçta VAR
+Ver resultados de todos os campeonatos	Tüm şampiyonaların sonuçlarını gör
+Transferban (gastar +200% da receita = ban no ano seguinte)	Transfer yasağı (gelirin %200'ünden fazla harcamak = ertesi yıl yasak)
+Não ver competições externas (só as que disputo)	Dış turnuvaları gösterme (sadece benimkiler)
+Finanças realistas (prêmios -40%, piso salarial +50%)	Gerçekçi finans (ödüller -%40, maaş tabanı +%50)
+Descrição de gols para deficientes visuais	Görme engelliler için gol anlatımı
+Energia minima para jogar	Oynamak için minimum enerji
+Bloquear transferências	Transferleri engelle
+Modo Lopes	Lopes Modu
+Sem lesão	Sakatlık yok
+Sem expulsão	Kırmızı kart yok
+Sem amarelo	Sarı kart yok
+Sem cansaço	Yorgunluk yok
+Reclamar com o árbitro	Hakeme itiraz et
+Conversa de vestiário	Soyunma odası konuşması
+Parada técnica (hidratação)	Teknik mola (su molası)
+Leilão na venda de jogador	Oyuncu satışında açık artırma
+Traço especial de jogador	Oyuncunun özel özelliği
+Recorde de público	Seyirci rekoru
+Prêmio do título e homenagens	Şampiyonluk ödülü ve onurlandırmalar
+Janela de transferências (fechada fora de época)	Transfer dönemi (dönem dışında kapalı)
+Dívida dos clubes	Kulüp borcu
+Aporte no caixa (dinheiro livre)	Kasaya para aktarımı (serbest para)
+➕ Adicionar técnico	➕ Teknik direktör ekle
+➖ Excluir técnico	➖ Teknik direktör sil
+Escalação	İlk 11
+Escalados	İlk 11
+Banco de reservas	Yedek kulübesi
+Jogadores disponíveis	Kullanılabilir oyuncular
+Jogadores indisponíveis	Kullanılamayan oyuncular
+Titular	İlk 11 oyuncusu
+Táticas	Taktikler
+Ir pro jogo	Maça git
+Capitão	Kaptan
+Batedor de escanteios	Korner kullanan
+Batedor de faltas e pênaltis	Serbest vuruş ve penaltı kullanan
+Ordem dos batedores	Kullananların sırası
+Concentrar ataques	Hücumları yoğunlaştır
+Pelo meio	Ortadan
+Pelas laterais	Kanatlardan
+Marcação	Markaj
+Leve	Hafif
+Pesada	Sert
+Muito Pesada	Çok sert
+Estilo de Jogo	Oyun Tarzı
+Equilibrado	Dengeli
+Ataque Total	Tam Hücum
+Contra-ataque	Kontra atak
+Falso 9	Sahte 9
+Salvar escalação atual	Mevcut kadroyu kaydet
+Escalações Salvas	Kaydedilmiş Kadrolar
+Substituições	Oyuncu değişiklikleri
+Posição	Mevki
+Lado	Taraf
+Esquerdo	Sol
+Direito	Sağ
+Força	Güç
+Idade	Yaş
+Energia	Enerji
+Salário	Maaş
+Valor atual	Güncel değer
+Características	Özellikler
+Estrela	Yıldız
+Top Mundial	Dünya Yıldızı
+Contrato até	Sözleşme bitişi
+Emprestado até	Kiralık bitişi
+Emprestável	Kiralanabilir
+À venda	Satılık
+Contusões	Sakatlıklar
+Lesionado	Sakat
+Suspenso	Cezalı
+Ordenar por:	Sırala:
+Goleiro	Kaleci
+Lateral	Bek
+Lateral Esquerdo	Sol bek
+Lateral Direito	Sağ bek
+Zagueiro	Stoper
+Volante	Ön libero
+Meia	Orta saha
+Meia Ofensivo	Ofansif orta saha
+Atacante	Forvet
+GOL	KL
+ZAG	STP
+LAT	BEK
+LE	SLB
+LD	SĞB
+VOL	ÖNL
+MEI	OS
+ATA	FV
+RES	YDK
+Cabeceio	Kafa vuruşu
+Cruzamento	Orta açma
+Drible	Dripling
+Velocidade	Hız
+Colocação	Pozisyon
+Passe	Pas
+Armação	Oyun kurma
+Finalização	Bitiricilik
+Desarme	Top kapma
+Resistência	Dayanıklılık
+posse de bola	topa sahip olma
+posse bola	topa sahip olma
+finalizações (no gol)	şutlar (isabetli)
+Finalizações	Şutlar
+Pressão	Baskı
+Postura	Oyun anlayışı
+Jogos da rodada	Haftanın maçları
+Resultados da rodada	Haftanın sonuçları
+Resultados	Sonuçlar
+Info da partida	Maç bilgisi
+Escalações	Kadrolar
+intervalo	devre arası
+Fim de jogo	Maç sonu
+1º jogo	1. maç
+2º jogo	2. maç
+Amistoso	Hazırlık maçı
+clássico	derbi
+gol	gol
+Gols	Goller
+pênalti	penaltı
+falta	serbest vuruş
+contra	kendi kalesine
+olímpico	kornerden doğrudan
+perdeu pênalti	penaltı kaçırdı
+Disputa de Pênaltis	Penaltı atışları
+Pênaltis:	Penaltılar:
+Iniciar Cobranças	Penaltılara başla
+Convertido!	Gol oldu!
+Perdeu!	Kaçırdı!
+Jogador expulso	Oyuncu oyundan atıldı
+Jogador contundido	Oyuncu sakatlandı
+Cartões	Kartlar
+Reclamar	İtiraz et
+Próximo Jogo	Sonraki Maç
+Próximo Jogo:	Sonraki Maç:
+Voltar ao jogo	Oyuna dön
+Carregando...	Yükleniyor...
+Processando...	İşleniyor...
+Salvando...	Kaydediliyor...
+Jogo salvo	Oyun kaydedildi
+Grupo	Grup
+Fase de Grupos	Grup Aşaması
+Pré-oitavas	Son 32 turu
+Oitavas-final	Son 16 turu
+Quartas-Final	Çeyrek final
+Semi-Final	Yarı final
+Final	Final
+Mata-Mata	Eleme turu
+Dinheiro em caixa	Kasada para
+Saldo	Bakiye
+Receitas	Gelirler
+Despesas	Giderler
+Total Receitas	Toplam gelir
+Total despesas	Toplam gider
+Total de receitas	Toplam gelir
+Total de despesas	Toplam gider
+Ingressos	Biletler
+Patrocínios	Sponsorluklar
+Prêmios	Ödüller
+Venda jogadores	Oyuncu satışları
+Compra jogadores	Oyuncu alımları
+Salários	Maaşlar
+Total de salário mês	Aylık toplam maaş
+Juros mensais	Aylık faiz
+Juros empréstimo	Kredi faizi
+Multa rescisão	Serbest kalma bedeli
+Diversos	Çeşitli
+💰 FINANÇAS	💰 FİNANS
+Caixa do clube	Kulüp kasası
+Caixa do técnico	Teknik direktör kutusu
+Dívida do clube	Kulüp borcu
+Sem dívida	Borç yok
+SALDO DEVEDOR	BORÇ BAKİYESİ
+PARCELA DO MÊS	BU AYIN TAKSİDİ
+PARCELAS	TAKSİTLER
+Quitar à vista	Peşin kapat
+Parcelar com juros	Faizli taksitlendir
+Capacidade Atual	Mevcut Kapasite
+Lugares	Koltuklar
+Expandir estádio	Stadyumu genişlet
+Iniciar construção	İnşaatı başlat
+Arquibancada	Tribün
+Cadeiras	Koltuklar
+Camarotes	Localar
+Salvar precos	Fiyatları kaydet
+Elenco de Juniores	Genç Kadro
+Loja de Juniores	Genç Mağazası
+Olheiros	Gözlemciler
+Peneira	Genç seçmesi
+Procura de Jogadores	Oyuncu Arama
+Filtros	Filtreler
+Lista	Liste
+Nome	Ad
+Qualquer	Herhangi biri
+Empréstimo	Kiralık
+Oferta pelo Jogador	Oyuncu için teklif
+Comprar o jogador	Oyuncuyu satın al
+Vender Jogador	Oyuncu Sat
+Vender em leilão	Açık artırmayla sat
+Enviar proposta	Teklif gönder
+Sua proposta (em milhares de $)	Teklifin (bin $ cinsinden)
+Preço inicial (em milhares de $)	Başlangıç fiyatı (bin $ cinsinden)
+Oferta recusada	Teklif reddedildi
+Novo Contrato	Yeni Sözleşme
+Novo Salário	Yeni Maaş
+Marcar amistoso	Hazırlık maçı ayarla
+Amistoso marcado	Hazırlık maçı ayarlandı
+Amistoso recusado	Hazırlık maçı reddedildi
+Favoritos	Favoriler
+Nacionalidade	Uyruk
+Criar novo time	Yeni takım oluştur
+Editar Info	Bilgileri düzenle
+Editar Jogadores	Oyuncuları düzenle
+Editar jogadores	Oyuncuları düzenle
+País	Ülke
+País do time	Takımın ülkesi
+País do jogador	Oyuncunun ülkesi
+Estado	Eyalet
+Nível	Seviye
+Nível inicial	Başlangıç seviyesi
+Reputação	İtibar
+Reputação inicial	Başlangıç itibarı
+Resetar elencos	Kadroları sıfırla
+Atualizar TODOS os elencos	TÜM kadroları güncelle
+Baixar só as fotos	Sadece fotoğrafları indir
+Instalar patch de times	Takım yaması kur
+Classificação	Puan Durumu
+Ranking	Sıralama
+Ranking Global	Küresel Sıralama
+Ranking de Títulos	Şampiyonluk Sıralaması
+Hall da Fama	Şöhretler Salonu
+Museu do Clube	Kulüp Müzesi
+Minha carreira	Kariyerim
+Títulos	Şampiyonluklar
+Troféus	Kupalar
+Títulos na carreira	Kariyer şampiyonlukları
+Títulos individuais	Bireysel ödüller
+Campeão	Şampiyon
+Vice	İkinci
+Histórico	Geçmiş
+Histórico da Carreira	Kariyer Geçmişi
+Time atual	Mevcut takım
+Seu time	Takımın
+Técnico	Teknik direktör
+Confiança Diretoria	Yönetim Güveni
+Confiança Torcida	Taraftar Güveni
+Convites para ser técnico	Teknik direktörlük teklifleri
+Convite para seleção	Millî takım teklifi
+Seleção do Ano	Yılın Millî Takımı
+Maiores Assistentes	En Çok Asist Yapanlar
+Assistências	Asistler
+Melhores de sempre	Tüm zamanların en iyileri
+Pontos	Puan
+Pontos Corridos	Puan usulü lig
+Liga	Lig
+Copa	Kupa
+Recopa	Süper Kupa
+Copa do Mundo	Dünya Kupası
+Eurocopa	Avrupa Şampiyonası
+Temporada:	Sezon:
+Fim da Temporada	Sezon Sonu
+Último ano	Son yıl
+Recordes	Rekorlar
+Hegemonias	Hanedanlar
+JORNAL BRASFOOT	BRASFOOT GAZETESİ
+Calendário	Takvim
+BAIXAR	İNDİR
+TODOS	TÜMÜ
+Todos	Tümü
+CANCELAR	İPTAL
+Entendi	Anladım
+Emprestar	Kiralık ver
+Renovar	Yenile
+Adicionar	Ekle
+1 ano	1 yıl
+2 anos	2 yıl
+anos	yıl
+jogos	maç
+gols	gol
+títulos	kupa
+Base	Altyapı
+Internacional	Uluslararası
+Nenhum jogo iniciado.	Başlatılmış oyun yok.
+Como funciona	Nasıl çalışır
+🌟 Ranking de MVPs	🌟 MVP Sıralaması
+Nenhum MVP registrado ainda	Henüz MVP kaydı yok
+Os prêmios começam a contar a partir de agora	Ödüller bundan sonra sayılmaya başlar
+Aposentado	Emekli
+Meta da Diretoria	Yönetim Hedefi
+✓ FECHADA	✓ ANLAŞILDI
+Escolher o time	Takımı seç
+Nome do novo técnico	Yeni teknik direktörün adı
+Sem meta escolhida nesta temporada.	Bu sezon seçilmiş hedef yok.
+Mudar idioma	Dil değiştir

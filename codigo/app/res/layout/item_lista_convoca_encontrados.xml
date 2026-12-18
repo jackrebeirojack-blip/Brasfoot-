@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/h_lista_procura"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="right" android:layout_gravity="left" android:orientation="vertical" android:id="@id/layleft" android:layout_width="0.0dip" android:layout_height="@dimen/h_lista_procura" android:layout_weight="6.0">
+        <TextView android:textSize="@dimen/tam_texto14" android:textStyle="bold" android:textColor="@color/azul_principal" android:gravity="center" android:layout_gravity="left" android:id="@id/posicao" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <ImageView android:layout_gravity="center" android:id="@id/paisImg" android:layout_width="@dimen/flag_s" android:layout_height="@dimen/flag_s" android:layout_weight="1.0" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/margem5dp" android:layout_marginRight="@dimen/margem2dp" android:layout_weight="35.0">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/tam_texto14" android:textStyle="bold" android:textColor="@color/azul_principal" android:gravity="center_vertical" android:layout_gravity="start" android:id="@id/nome" android:paddingLeft="1.0dip" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="10.0" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/azul_principal" android:gravity="center_vertical" android:layout_gravity="start" android:id="@id/txtTime" android:paddingLeft="1.0dip" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/azul_principal" android:id="@id/txtInfo4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="14.0" />
+            <ImageView android:layout_gravity="center|left" android:id="@id/imgInfo" android:layout_width="wrap_content" android:layout_height="@dimen/list_item_elenco_img_h" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:layout_gravity="center" android:id="@id/imgestrela" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginLeft="1.0dip" android:layout_weight="1.0" />
+    <TextView android:textSize="@dimen/tam_texto16" android:textStyle="bold" android:textColor="@color/azul_principal" android:gravity="center" android:id="@id/forca" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="10.0" />
+    <ImageView android:layout_gravity="center" android:id="@id/btAddJogConvoca" android:layout_width="@dimen/list_item_convoca_bt_w" android:layout_height="@dimen/list_item_convoca_bt_h" android:layout_marginLeft="@dimen/margem10dp" android:layout_marginRight="@dimen/margem5dp" android:src="@drawable/ic_bt_add" />
+</LinearLayout>

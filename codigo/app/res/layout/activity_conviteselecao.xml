@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@drawable/fundo" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/sh_fundo" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="@dimen/tam_texto16" android:textColor="@color/branco" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/nationalteam_invitation" />
+        <LinearLayout android:orientation="vertical" android:background="@drawable/sh_back_grad_azul" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_margin="@dimen/margem30dp" android:layout_weight="6.0">
+            <RadioGroup android:orientation="vertical" android:id="@id/con_rg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="30.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="20.0dip" android:layout_weight="5.0" android:layout_marginStart="30.0dip" android:layout_marginEnd="20.0dip">
+                <RadioButton android:id="@id/con_ck1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:checked="true" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege_claro" android:id="@id/con_txt1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="" />
+                <RadioButton android:id="@id/con_ck2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem3dp" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege_claro" android:id="@id/con_txt2" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <RadioButton android:id="@id/con_ck3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem3dp" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege_claro" android:id="@id/con_txt3" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <RadioButton android:id="@id/con_ck4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem3dp" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege_claro" android:id="@id/con_txt4" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <RadioButton android:id="@id/con_ck5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem3dp" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege_claro" android:id="@id/con_txt5" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <RadioButton android:id="@id/con_ck6" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem3dp" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege_claro" android:id="@id/con_txt6" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            </RadioGroup>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="20.0dip" android:layout_weight="2.0">
+            <Button android:id="@id/btconcancel" android:paddingTop="@dimen/margem5dp" android:paddingBottom="@dimen/margem5dp" android:layout_width="0.0dip" android:layout_height="@dimen/h_bt_convite" android:layout_marginRight="@dimen/margem5dp" android:text="@string/bt_reject_all" android:layout_weight="1.0" android:onClick="onClickCancel" style="@style/padrao_btAzul" />
+            <Button android:id="@id/btconacc" android:paddingTop="@dimen/margem5dp" android:paddingBottom="@dimen/margem5dp" android:layout_width="0.0dip" android:layout_height="@dimen/h_bt_convite" android:text="@string/bt_accept" android:layout_weight="1.0" android:onClick="onClickAccept" style="@style/padrao_btAzul" />
+        </LinearLayout>
+        <ProgressBar android:id="@id/progressBars" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="6.0dip" android:max="100" android:progress="10" android:indeterminate="true" android:layout_alignParentTop="true" android:indeterminateTint="@color/verdeazul" android:indeterminateTintMode="src_atop" style="@android:style/Widget.DeviceDefault.Light.ProgressBar.Horizontal" />
+    </LinearLayout>
+</LinearLayout>

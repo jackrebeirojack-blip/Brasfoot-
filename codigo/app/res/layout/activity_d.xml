@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/fundo" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/sh_fundo60" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="50.0dip" android:layout_marginRight="20.0dip">
+            <ImageView android:id="@id/lslogo" android:layout_width="82.0dip" android:layout_height="82.0dip" android:src="@drawable/ic_bf_128" />
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/tam_texto25" android:textColor="@color/amarelo_texto" android:gravity="center" android:id="@id/textView22" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/brasfoot_2018" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/tam_texto16" android:gravity="center" android:id="@id/textView27" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/info_version" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/tam_texto16" android:textColor="@color/bege" android:gravity="center" android:id="@id/dainfov" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem5dp" android:text="@string/info_version" android:layout_weight="1.0" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="250.0dip" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/tam_texto16" android:gravity="center" android:id="@id/textView25" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem10dp" android:text="" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/tam_texto14" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Modificado por Bangbot" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/tam_texto14" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Youtube: @superbrasfoot2026" android:layout_weight="1.0" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

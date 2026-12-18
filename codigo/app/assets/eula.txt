@@ -1,0 +1,21 @@
+TERMO DE LICENCA DE USO - SUPERBRASFOOT
+Titular dos direitos: Lucas Gaieski. Todos os direitos reservados.
+
+1. LICENCA. E concedida licenca pessoal, intransferivel e revogavel para
+   USO do aplicativo no aparelho ativado. O app e licenciado, nao vendido.
+2. PROIBICOES. E expressamente vedado: (a) descompilar, desmontar ou fazer
+   engenharia reversa; (b) modificar, adaptar ou criar obras derivadas;
+   (c) redistribuir, revender, compartilhar ou disponibilizar o APK ou a
+   chave de ativacao; (d) empregar ferramentas automatizadas (incluindo
+   editores de smali/bytecode e assistentes de IA) para alterar o app;
+   (e) remover ou ocultar avisos de autoria, marcas ou protecoes.
+3. PROPRIEDADE. Todo o conteudo, codigo, dados e marcas sao de propriedade
+   exclusiva do titular. Marcas de autoria estao embutidas no aplicativo.
+4. VIOLACAO. O descumprimento encerra a licenca automaticamente e sujeita o
+   infrator as medidas civeis e criminais cabiveis (Lei 9.279/96, Lei
+   9.610/98, Lei 9.609/98 - Lei do Software).
+5. GARANTIA. Fornecido "no estado em que se encontra", sem garantias.
+6. ACEITE. Ao instalar, ativar ou usar, voce declara ter lido e aceito
+   estes termos.
+
+(c) Lucas Gaieski - SuperBrasfoot - com.brasfoot.v2028 - build v2028 LG-2026

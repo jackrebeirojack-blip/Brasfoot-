@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#fff2ecd8" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="26.0sp" android:textStyle="bold" android:textColor="#ff1a1a1a" android:gravity="center" android:paddingTop="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="JORNAL BRASFOOT" />
+    <View android:background="#ff1a1a1a" android:layout_width="fill_parent" android:layout_height="3.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="2.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="4.0dip" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip" android:baselineAligned="false">
+        <Spinner android:id="@id/spJorPais" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="6.0" android:spinnerMode="dropdown" />
+        <Spinner android:id="@id/spJorAno" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="4.0" android:spinnerMode="dropdown" />
+    </LinearLayout>
+    <Button android:textSize="@dimen/tam_texto14" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="40.0dip" android:layout_marginTop="2.0dip" android:layout_marginRight="40.0dip" android:text="Filtrar" android:onClick="onClickMostrarJor" style="@style/padrao_btAzul" />
+    <ScrollView android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="4.0dip" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:id="@id/jorBox" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </ScrollView>
+</LinearLayout>

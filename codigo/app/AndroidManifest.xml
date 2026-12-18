@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" package="com.brasfoot" platformBuildVersionCode="36" platformBuildVersionName="16">
+    <uses-permission android:name="com.android.vending.BILLING"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <application android:allowBackup="false" android:debuggable="false" android:icon="@mipmap/ic_launcher" android:label="Brasfoot" android:name="com.brasfoot.v2028.BfApp" android:largeHeap="true" android:screenOrientation="fullSensor" android:theme="@style/BfTheme" android:usesCleartextTraffic="true">
+        <activity android:label="Brasfoot" android:name="com.brasfoot.v2028.MainActivity" android:screenOrientation="portrait" android:theme="@style/BfTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/title_activity_start_options" android:name="com.brasfoot.v2028.StartOptions" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityEscolhaTimes" android:screenOrientation="portrait" android:theme="@style/BfTheme" android:windowSoftInputMode="adjustResize|stateHidden"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityMainTeam" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivitySave" android:screenOrientation="portrait"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityLoad" android:screenOrientation="portrait"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityEscala" android:screenOrientation="portrait"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityDialogRate" android:screenOrientation="portrait"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityEditor" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.brasfoot.v2028.ActivityOnlineWeb" android:screenOrientation="portrait" android:theme="@style/BfTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityEditorTeam" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityJogo" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityPenalty" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityConvite" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityConviteSelecao" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityEditJog" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityClass" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityResults" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityTecnico" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityTeamHistory" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityRecordes" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityMercadoJog" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityCerimonia" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityMapaScout" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityRankings" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityCampeoes" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityArt" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivitySub" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivtyRankingTecnicos" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityPref" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityTimes" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityEstadio" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityAgenda" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityHist" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityJornal" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityJuniores" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityAmistosos2024" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityAmistososSelecao" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityCalendario" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityFinancas" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityProcura" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.DialogIgrokInfo" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.DialogTatics" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.DialogA" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.DialogAbout" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityFileManager" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityInstall" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.DialogDemissoes" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityTeste" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityFimAno" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityBolaDeOuro" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivityHallTecnicos" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.DialogFieldInfo" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.DialogTimeRodada" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="" android:name="com.brasfoot.v2028.ActivitySavedTatics" android:screenOrientation="portrait" android:theme="@style/BfTheme"/>
+        <activity android:label="@string/title_activity_convoca" android:name="com.brasfoot.v2028.ActivityConvoca" android:screenOrientation="portrait"/>
+        <activity android:label="@string/title_activity_field" android:name="com.brasfoot.v2028.ActivityField" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:name="com.android.billingclient.api.ProxyBillingActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <meta-data android:name="com.android.vending.derived.apk.id" android:value="1"/>
+    </application>
+</manifest>

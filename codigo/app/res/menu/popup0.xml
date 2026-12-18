@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/m0_class" android:title="@string/menu_standings_matches" />
+    <item android:id="@id/m0_calendario" android:title="@string/menu_team_matches" />
+    <item android:id="@id/m0_amistosos" android:title="@string/menu_friendly_matches" />
+</menu>

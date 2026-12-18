@@ -1,0 +1,250 @@
+# SuperBrasfoot PRO - presidentes iniciais (setembro/2026). Formato: chaveEscudo|Nome
+# Clube SAF: presidente da associacao. Fora do Brasil: presidente, chairman ou dono.
+# --- Brasil Serie A 2026
+flarj|Luiz Eduardo Baptista
+palmeiras|Leila Pereira
+atleticopr_bra|Mario Celso Petraglia
+atleticomg_bra|Sérgio Coelho
+bahia|Emerson Ferretti
+botafogorj_bra|João Paulo Magalhães Lins
+bragantino_bra|André Rocha
+chapecoense_bra|Alex Passos
+corinthians_bra|Osmar Stabile
+coritiba_bra|Marianna Líbano
+cruzeiro_bra|Lidson Potsch
+flurj|Mattheus Montenegro
+gremio|Odorico Roman
+internacional_bra|Alessandro Barcellos
+remo|Antônio Carlos Teixeira
+santos|Marcelo Teixeira
+saopaulo_bra|Harry Massis
+vasco|Pedrinho
+vitoria|Fábio Mota
+# --- Brasil Serie B 2026
+americamg_bra|Márcio Vidal
+athleticclub_mg|Xandão Soares
+atleticogo_bra|Adson Batista
+avai_bra|Bernardo Pessi
+botafogosp_bra|Eduardo Esteves
+ceara_bra|João Paulo Silva
+crb_bra|Mário Marroquim
+criciuma_bra|Valter Minotto
+cuiaba_bra|Cristiano Dresch
+fortaleza|Rolim Machado
+goias|Aroldo Guidão
+juventude|Fábio Pizzamiglio
+londrina_pr|Getúlio Castilho
+nautico|Bruno Becker
+novorinzontino_sp|Genilson da Rocha Santos
+operario_pr|Álvaro Goes
+pontepreta_bra|Luiz Antônio Alves Torrano
+saobernardo_sp|Antônio Moreno
+sport|Matheus Souto Maior
+vilago|Fábio Brasil
+# --- Inglaterra Premier League 2026-27
+arsenal|Stan Kroenke
+astonvilla_ing|Nassef Sawiris
+bournemouth_ing|Bill Foley
+brentford_ing|Matthew Benham
+brighton_ing|Tony Bloom
+chelsea|Todd Boehly
+coventry_ing|Doug King
+crystalpalace_ing|Steve Parish
+everton_ing|Dan Friedkin
+fulham|Shahid Khan
+hullcity_ing|Acun Ilıcalı
+ipswichtown_ing|Mark Ashton
+leedsunited_ing|Paraag Marathe
+liverpool_ing|Tom Werner
+machestercity_ing|Khaldoon Al Mubarak
+machester_ing|Joel Glazer
+newcastle_ing|Yasir Al-Rumayyan
+nottinghamforest_ing|Evangelos Marinakis
+sunderland|Kyril Louis-Dreyfus
+tottenhamhotspur_ing|Peter Charrington
+# --- Inglaterra Championship 2026-27 (+ clubes da base)
+birmingham_ing|Tom Wagner
+blackburn_ing|Anuradha Desai
+bolton_ing|Sharon Brittan
+burnley_ing|Alan Pace
+cardiff_ing|Mehmet Dalman
+derby_ing|David Clowes
+huddersfield_ing|Kevin Nagle
+leicestercity_ing|Aiyawatt Srivaddhanaprabha
+lincoln_ing|Clive Nates
+middlesbrough_ing|Steve Gibson
+millwall_ing|James Berylson
+norwichcity_ing|Mark Attanasio
+portsmouth_ing|Michael Eisner
+queenspark_ing|Amit Bhatia
+reading_ing|Rob Couhig
+sheffield_ing|David Storch
+sheffieldunited_ing|Steven Rosen
+stokecity_ing|John Coates
+swansea_ing|Andy Coleman
+watford_ing|Scott Duxbury
+westbromwich_ing|Shilen Patel
+wolverhampton_ing|Nathan Shi
+wrexham_ing|Ryan Reynolds
+bristolcity_eng|Stephen Lansdown
+charlton_eng|Gavin Carter
+preston_eng|Ian Penrose
+southampton_eng|Dragan Šolak
+westham_eng|Daniel Kretinsky
+# --- Espanha Primera 2026-27
+alaves_esp|Alfonso Fernández de Trocóniz
+atleticobilbao_esp|Jon Uriarte
+atleticomadrid_esp|Enrique Cerezo
+barcelona_esp|Joan Laporta
+celtadevigo_esp|Marián Mouriño
+deportivolacoruna_esp|Juan Carlos Escotet
+elche_esp|Joaquín Buitrago
+espanyol_esp|Alan Pace
+getafe_esp|Ángel Torres
+levante_esp|Pablo Sánchez
+malaga_esp|José María Muñoz
+osasuna_esp|Luis Sabalza
+racing_esp|Manolo Higuera
+rayovallecano_esp|Raúl Martín Presa
+betis_esp|Ángel Haro
+realmadrid_esp|Florentino Pérez
+realsociedad_esp|Jokin Aperribay
+sevilla_esp|José María del Nido Carrasco
+valencia_esp|Kiat Lim
+villareal_esp|Fernando Roig
+# --- Espanha Segunda 2026-27
+albacete_esp|Georges Kabchi
+almeria_esp|Mohamed Al-Khereiji
+fcandorra_esp|Ferran Vilaseca
+burgos_esp|Marcelo Figoli
+cadiz_esp|Christian Septien
+castellon_esp|Haralabos Voulgaris
+ceuta_esp|Luhay Hamido
+cordoba_esp|Abdulla Al-Zain
+eibar_esp|Amaia Gorostiza
+eldense_esp|Carolina Holguín
+girona_esp|Delfí Geli
+granada_esp|Sophia Yang
+laspalmas_esp|Miguel Ángel Ramírez
+leganes_esp|Eduardo Cosín
+mallorca_esp|Andy Kohlberg
+realoviedo_esp|Martín Peláez
+valladolid_esp|Gabriel Solares
+sabadell_esp|Pau Morilla-Giner
+sportinggijon_esp|Alejandro Irarragorri
+tenerife_esp|Felipe Miñambres
+# --- Italia Serie A 2026-27
+atalanta_it|Antonio Percassi
+bologna_it|Joey Saputo
+cagliari_it|Tommaso Giulini
+como_ita|Mirwan Suwarso
+fiorentina_ita|Rocco Commisso
+frosinone_ita|Maurizio Stirpe
+genoa_it|Dan Șucu
+inter_it|Giuseppe Marotta
+juventus_it|Gianluca Ferrero
+lazio_it|Claudio Lotito
+lecce_ita|Saverio Sticchi Damiani
+milan_it|Paolo Scaroni
+monza_ita|Lauren Crampsie
+napoli_it|Aurelio De Laurentiis
+parma_ita|Kyle Krause
+roma_it|Dan Friedkin
+sassuolo_ita|Carlo Rossi
+torino_it|Urbano Cairo
+udinese_it|Franco Soldati
+venezia_ita|Francesca Bodie
+# --- Italia Serie B 2026-27
+arezzo_it|Guglielmo Manzo
+ascoli_ita|Bernardino Passeri
+avellino_ita|Angelo Antonio D'Agostino
+benevento_ita|Oreste Vigorito
+carrarese_ita|Manrico Gemignani
+catanzaro_ita|Floriano Noto
+cesena_ita|Jonathan Aiello
+cremonese_ita|Francesco Dini
+empoli_it|Fabrizio Corsi
+juvestabia_it|Alfredo Guerri
+mantova_ita|Filippo Piccoli
+modena_ita|Carlo Rivetti
+padova_ita|Francesco Peghin
+palermo_it|Dario Mirri
+pisa_ita|Giuseppe Corrado
+sampdoria_ita|Francesco De Gennaro
+sudtirol_ita|Gerhard Comper
+verona_ita|Italo Zanzi
+vicenza_ita|Stefano Rosso
+virtus_ita|Antonio Gozzi
+# --- Alemanha Bundesliga 2026-27
+bayern_ale|Herbert Hainer
+borussia_ale|Hans-Joachim Watzke
+leipzig_ale|Johann Plenge
+sttutgart_ale|Dietmar Allgaier
+hoffebheim_ale|André Kreuzwieser
+bayerleverkusen_ale|Fernando Carro
+freiburg_ale|Oliver Leki
+augsburg_ale|Markus Krapf
+fsvmainz_ale|Stefan Hofmann
+unionberlin_ale|Dirk Zingler
+monchengladbach_ale|Rainer Bonhof
+hamburgo_ale|Henrik Köncke
+fckoln_ale|Jörn Stobbe
+werderbremen_ale|Hubertus Hess-Grunewald
+schalke04_ale|Matthias Tillmann
+elversberg_ale|Dominik Holzer
+paderborn_ale|Thomas Sagel
+# --- Alemanha 2. Bundesliga 2026-27
+nurnberg_ale|Peter Meier
+herthaberlim_ale|Fabian Drescher
+wolfsburg_ale|Sebastian Rudolph
+heidenheim_ale|Holger Sanwald
+magdeburg_ale|Jörg Biastoch
+kaiserslautern_ale|Gero Scira
+greuther_ale|Volker Heißmann
+karlsruher_ale|Holger Siegmund-Schultze
+eintrachtbraunschweig_ale|Nicole Kumpis
+arminia_ale|Rainer Kobusch
+bochum_ale|Andreas Luthe
+energiecottbus_ale|Sebastian Lemke
+hannover96_ale|Sebastian Kramer
+osnabruck_ale|Holger Elixmann
+dynamodresden_ale|Ronny Rehn
+stpauli_ale|Oke Göttlich
+holsteinkiel_ale|Steffen Schneekloth
+darmstadt98_ale|Markus Pfitzner
+# --- Franca Ligue 1 2026-27
+angers_fr|Romain Chabane
+auxerre_fr|Baptiste Malherbe
+brest_fr|Denis Le Saint
+lehavre_fr|Jean-Michel Roussier
+lens_fr|Joseph Oughourlian
+lille_fra|Olivier Létang
+lorient_fr|Loïc Féry
+lyon|Michele Kang
+lemans_fra|Pedro Oliveira
+olympiquemarseile_fra|Stéphane Richard
+monaco_fr|Dmitri Rybolovlev
+nice_fra|Maurice Cohen
+paris_fra|Nasser al-Khelaïfi
+rennes_fr|Arnaud Pouille
+strasbourg_fra|Marc Keller
+toulouse_fr|Olivier Cloarec
+troyes_fr|Edwin Pindi
+# --- Franca Ligue 2 2026-27
+nantes_fr|Waldemar Kita
+metz_fr|Bernard Serin
+redstar_fr|Patrice Haddad
+rodez_fra|Pierre-Olivier Murat
+reims_fr|Jean-Pierre Caillot
+annecy_fra|Sébastien Faraglia
+montpellier_fra|Laurent Nicollin
+pau_fra|Bernard Laporte-Fray
+dunkerque_fra|Jasper Yildirim
+guingamp_fr|Frédéric Le Grand
+grenoble_fra|Stéphane Rosnoblet
+clermont_fr|Stéphane Tessier
+nancy_fr|Krishen Sud
+boulogne_fra|Vincent Boutillier
+stadelavallois_fra|Laurent Lairy
+dijon_fr|Pierre-Henri Deballon
+sochaux_fr|Clément Calvez

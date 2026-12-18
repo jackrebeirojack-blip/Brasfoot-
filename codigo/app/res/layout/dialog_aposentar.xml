@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/fundo" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/sh_fundo" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="@dimen/tam_texto14" android:textStyle="bold" android:textColor="@color/branco" android:gravity="center" android:id="@id/txtInfoRetire" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem10dp" android:text="@string/retire_player" />
+        <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/amarelo_texto" android:gravity="center" android:id="@id/txtretirenome" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem5dp" />
+        <TextView android:textSize="@dimen/tam_texto12" android:id="@id/txtir2" android:paddingLeft="@dimen/margem10dp" android:paddingTop="@dimen/margem5dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem5dp" android:text="@string/player_retire_info" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/bege" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/choose_name" android:layout_weight="6.0" />
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/bege" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/choose_position" android:layout_weight="2.0" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem10dp">
+            <EditText android:textSize="@dimen/tam_texto12" android:textColorHint="@color/cinza" android:id="@id/editText2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:hint="Em branco para nome automático" android:ems="10" android:layout_weight="6.0" android:inputType="text" />
+            <Spinner android:id="@id/spinner2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="4.0" android:spinnerMode="dropdown" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="30.0dip">
+            <Button android:id="@id/btCancelR" android:paddingTop="@dimen/margem5dp" android:paddingBottom="@dimen/margem5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margem2dp" android:text="@string/bt_cancel" android:layout_weight="1.0" style="@style/padrao_bt" />
+            <Button android:id="@id/btAposentar" android:paddingTop="@dimen/margem5dp" android:paddingBottom="@dimen/margem5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem2dp" android:text="@string/bt_retire" android:layout_weight="1.0" style="@style/padrao_bt" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

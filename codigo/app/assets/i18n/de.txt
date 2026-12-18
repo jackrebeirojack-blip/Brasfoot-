@@ -1,0 +1,423 @@
+Novo Jogo	Neues Spiel
+Carregar	Laden
+Editor	Editor
+Preferências	Einstellungen
+Modo Online	Online-Modus
+🌐 Modo Online — Desafios	🌐 Online-Modus — Herausforderungen
+🌐 Modo Online — Ranking de técnicos	🌐 Online-Modus — Trainer-Rangliste
+Acompanhe as novidades, clique aqui	Neuigkeiten verfolgen, hier tippen
+em breve	demnächst
+Iniciar Jogo	Spiel starten
+INICIAR JOGO	SPIEL STARTEN
+Selecione as ligas	Ligen auswählen
+Todas as Ligas	Alle Ligen
+Adicionar ligas	Ligen hinzufügen
+Escolha o time para treinar	Team zum Trainieren wählen
+Nome do Técnico	Trainername
+Nacionalidade do técnico	Nationalität des Trainers
+País do técnico	Land des Trainers
+Iniciar com um time aleatório	Mit zufälligem Team starten
+Aleatório	Zufällig
+Estaduais	Regionalmeisterschaften
+Seleções	Nationalmannschaften
+Internacionais	International
+Regionais	Regional
+Sistema de disputa:	Wettbewerbsformat:
+Formula por pais	Formel pro Land
+Fórmula por país	Formel pro Land
+Divisão de 10 times	Liga mit 10 Teams
+Usar divisões com 20 times	Ligen mit 20 Teams verwenden
+Usar formato real	Echtes Format verwenden
+Jogando estadual	Regionalmeisterschaft läuft
+Dois técnicos no mesmo jogo	Zwei Trainer im selben Spiel
+Começar	Starten
+Escolher	Wählen
+Selecionar	Auswählen
+Salvar	Speichern
+Cancelar	Abbrechen
+Fechar	Schließen
+FECHAR	SCHLIESSEN
+✕  Fechar	✕  Schließen
+✖ FECHAR	✖ SCHLIESSEN
+Voltar	Zurück
+Continuar	Weiter
+Aceitar	Annehmen
+Recusar	Ablehnen
+Comprar	Kaufen
+Vender	Verkaufen
+Sim	Ja
+Não	Nein
+Confirmar	Bestätigen
+Confirmar?	Bestätigen?
+Excluir	Löschen
+Enviar	Senden
+Oferecer	Anbieten
+Procurar	Suchen
+Aplicar	Anwenden
+Resetar filtros	Filter zurücksetzen
+Atualizar	Aktualisieren
+Promover	Befördern
+Dispensar	Entlassen
+Aposentar	In Rente schicken
+Assumir Time	Team übernehmen
+Ver	Ansehen
+Ativar	Aktivieren
+Aportar	Geld einzahlen
+Classificação e jogos	Tabelle und Spiele
+Classificação e Jogos	Tabelle und Spiele
+Jogos do seu time	Spiele deines Teams
+Marcar Amistosos	Freundschaftsspiele vereinbaren
+Times	Teams
+Estádio	Stadion
+Juniores	Jugend
+Procura	Suche
+Finanças	Finanzen
+Ranking Times	Team-Rangliste
+Ranking Técnicos	Trainer-Rangliste
+Campeões	Meister
+Artilheiros	Torschützen
+Time da Rodada	Team des Spieltags
+Time do Ano	Team des Jahres
+Bola de Ouro	Goldener Ball
+Salvar jogo	Spiel speichern
+Pedir demissão	Zurücktreten
+Voltar ao Menu Principal	Zurück zum Hauptmenü
+Sobre o Brasfoot	Über Brasfoot
+Jornal Brasfoot	Brasfoot-Zeitung
+Atualizar para Premium	Auf Premium upgraden
+Calendário seleção	Kalender Nationalmannschaft
+Amistosos seleção	Freundschaftsspiele Nationalmannschaft
+Ver/convocar jogadores	Spieler ansehen/nominieren
+Ídolos da seleção	Idole der Nationalmannschaft
+Demitir-se da seleção	Von Nationalmannschaft zurücktreten
+Partidas	Spiele
+Interface e acessibilidade	Oberfläche und Barrierefreiheit
+Carreira	Karriere
+Contratos e transferências	Verträge und Transfers
+Salvamento	Speichern
+Outros	Sonstiges
+Novidades	Neuheiten
+Personalizar	Anpassen
+MOD MENU	MOD-MENÜ
+Idioma	Sprache
+🆕 Novidades da Versão	🆕 Neuigkeiten dieser Version
+📁 Pasta BT Infinity (Documentos)	📁 BT-Infinity-Ordner (Dokumente)
+Velocidade do jogo	Spielgeschwindigkeit
+Lento	Langsam
+Rápido	Schnell
+Usar sons nas partidas	Sounds in Spielen verwenden
+Sons da partida	Spiel-Sounds
+Sons personalizados	Benutzerdefinierte Sounds
+Janela de substituiçoes no intervalo	Wechselfenster in der Halbzeit
+Ver mudanças de técnicos	Trainerwechsel anzeigen
+Salvar automaticamente	Automatisch speichern
+Quando salvar o jogo:	Wann das Spiel speichern:
+A cada jogo	Nach jedem Spiel
+A cada 3 jogos	Alle 3 Spiele
+Início temporada	Saisonbeginn
+Renovar contratos automaticamente	Verträge automatisch verlängern
+Cor indicadora de posição	Positionsanzeige-Farbe
+Dono do Time (impede demissão)	Teambesitzer (verhindert Entlassung)
+Modo Bilionário (dinheiro infinito)	Milliardär-Modus (unendlich Geld)
+Receber convites de clubes	Einladungen von Vereinen erhalten
+Receber convites de seleções	Einladungen von Nationalmannschaften erhalten
+Recusar ofertas por jogadores sem perguntar	Angebote für Spieler ohne Nachfrage ablehnen
+Coletiva de imprensa (pós-jogo)	Pressekonferenz (nach dem Spiel)
+Coletiva sem mostrar o efeito das respostas	Pressekonferenz ohne Wirkung der Antworten anzuzeigen
+Energia real (cansaco)	Echte Energie (Ermüdung)
+Escalação no campinho (abre direto o campo)	Aufstellung auf dem Feld (öffnet direkt das Feld)
+Pênalti interativo	Interaktiver Elfmeter
+VAR na partida	VAR im Spiel
+Ver resultados de todos os campeonatos	Ergebnisse aller Meisterschaften anzeigen
+Transferban (gastar +200% da receita = ban no ano seguinte)	Transfersperre (über 200 % der Einnahmen ausgeben = Sperre im Folgejahr)
+Não ver competições externas (só as que disputo)	Externe Wettbewerbe ausblenden (nur meine)
+Finanças realistas (prêmios -40%, piso salarial +50%)	Realistische Finanzen (Prämien -40 %, Gehaltsuntergrenze +50 %)
+Descrição de gols para deficientes visuais	Torbeschreibung für Sehbehinderte
+Energia minima para jogar	Mindestenergie zum Spielen
+Bloquear transferências	Transfers blockieren
+Modo Lopes	Lopes-Modus
+Sem lesão	Keine Verletzungen
+Sem expulsão	Keine Platzverweise
+Sem amarelo	Keine gelben Karten
+Sem cansaço	Keine Ermüdung
+Reclamar com o árbitro	Beim Schiedsrichter beschweren
+Conversa de vestiário	Kabinenansprache
+Parada técnica (hidratação)	Technische Pause (Trinkpause)
+Leilão na venda de jogador	Auktion beim Spielerverkauf
+Traço especial de jogador	Besondere Spielereigenschaft
+Recorde de público	Zuschauerrekord
+Prêmio do título e homenagens	Titelprämie und Ehrungen
+Janela de transferências (fechada fora de época)	Transferfenster (außerhalb der Periode geschlossen)
+Dívida dos clubes	Vereinsschulden
+Aporte no caixa (dinheiro livre)	Geldeinlage (freies Geld)
+➕ Adicionar técnico	➕ Trainer hinzufügen
+➖ Excluir técnico	➖ Trainer löschen
+Escalação	Aufstellung
+Escalados	Startelf
+Banco de reservas	Ersatzbank
+Jogadores disponíveis	Verfügbare Spieler
+Jogadores indisponíveis	Nicht verfügbare Spieler
+Titular	Stammspieler
+Táticas	Taktiken
+Ir pro jogo	Zum Spiel
+Capitão	Kapitän
+Batedor de escanteios	Eckballschütze
+Batedor de faltas e pênaltis	Freistoß- und Elfmeterschütze
+Ordem dos batedores	Reihenfolge der Schützen
+Concentrar ataques	Angriffe konzentrieren
+Pelo meio	Durch die Mitte
+Pelas laterais	Über die Flügel
+Marcação	Manndeckung
+Leve	Leicht
+Pesada	Hart
+Muito Pesada	Sehr hart
+Estilo de Jogo	Spielstil
+Equilibrado	Ausgewogen
+Ataque Total	Totaler Angriff
+Contra-ataque	Konter
+Falso 9	Falsche 9
+Salvar escalação atual	Aktuelle Aufstellung speichern
+Escalações Salvas	Gespeicherte Aufstellungen
+Substituições	Auswechslungen
+Posição	Position
+Lado	Seite
+Esquerdo	Links
+Direito	Rechts
+Força	Stärke
+Idade	Alter
+Energia	Energie
+Salário	Gehalt
+Valor atual	Aktueller Wert
+Características	Eigenschaften
+Estrela	Star
+Top Mundial	Weltklasse
+Contrato até	Vertrag bis
+Emprestado até	Ausgeliehen bis
+Emprestável	Ausleihbar
+À venda	Zu verkaufen
+Contusões	Verletzungen
+Lesionado	Verletzt
+Suspenso	Gesperrt
+Ordenar por:	Sortieren nach:
+Goleiro	Torwart
+Lateral	Außenverteidiger
+Lateral Esquerdo	Linksverteidiger
+Lateral Direito	Rechtsverteidiger
+Zagueiro	Innenverteidiger
+Volante	Defensives Mittelfeld
+Meia	Mittelfeldspieler
+Meia Ofensivo	Offensives Mittelfeld
+Atacante	Stürmer
+GOL	TW
+ZAG	IV
+LAT	AV
+LE	LV
+LD	RV
+VOL	DM
+MEI	ZM
+ATA	ST
+RES	RES
+Cabeceio	Kopfball
+Cruzamento	Flanken
+Drible	Dribbling
+Velocidade	Geschwindigkeit
+Colocação	Position
+Passe	Passen
+Armação	Spielaufbau
+Finalização	Abschluss
+Desarme	Zweikampf
+Resistência	Ausdauer
+posse de bola	Ballbesitz
+posse bola	Ballbesitz
+finalizações (no gol)	Schüsse (aufs Tor)
+Finalizações	Schüsse
+Pressão	Pressing
+Postura	Einstellung
+Jogos da rodada	Spiele des Spieltags
+Resultados da rodada	Ergebnisse des Spieltags
+Resultados	Ergebnisse
+Info da partida	Spielinfo
+Escalações	Aufstellungen
+intervalo	Halbzeit
+Fim de jogo	Spielende
+1º jogo	Hinspiel
+2º jogo	Rückspiel
+Amistoso	Freundschaftsspiel
+clássico	Derby
+gol	Tor
+Gols	Tore
+pênalti	Elfmeter
+falta	Freistoß
+contra	Eigentor
+olímpico	direkt von der Ecke
+perdeu pênalti	Elfmeter verschossen
+Disputa de Pênaltis	Elfmeterschießen
+Pênaltis:	Elfmeter:
+Iniciar Cobranças	Elfmeterschießen starten
+Convertido!	Verwandelt!
+Perdeu!	Verschossen!
+Jogador expulso	Spieler des Feldes verwiesen
+Jogador contundido	Spieler verletzt
+Cartões	Karten
+Reclamar	Beschweren
+Próximo Jogo	Nächstes Spiel
+Próximo Jogo:	Nächstes Spiel:
+Voltar ao jogo	Zurück zum Spiel
+Carregando...	Lädt...
+Processando...	Verarbeitung...
+Salvando...	Speichert...
+Jogo salvo	Spiel gespeichert
+Grupo	Gruppe
+Fase de Grupos	Gruppenphase
+Pré-oitavas	Sechzehntelfinale
+Oitavas-final	Achtelfinale
+Quartas-Final	Viertelfinale
+Semi-Final	Halbfinale
+Final	Finale
+Mata-Mata	K.-o.-Runde
+Dinheiro em caixa	Geld in der Kasse
+Saldo	Kontostand
+Receitas	Einnahmen
+Despesas	Ausgaben
+Total Receitas	Gesamteinnahmen
+Total despesas	Gesamtausgaben
+Total de receitas	Gesamteinnahmen
+Total de despesas	Gesamtausgaben
+Ingressos	Tickets
+Patrocínios	Sponsoren
+Prêmios	Prämien
+Venda jogadores	Spielerverkäufe
+Compra jogadores	Spielerkäufe
+Salários	Gehälter
+Total de salário mês	Monatliche Gehälter gesamt
+Juros mensais	Monatliche Zinsen
+Juros empréstimo	Kreditzinsen
+Multa rescisão	Ausstiegsklausel
+Diversos	Sonstiges
+💰 FINANÇAS	💰 FINANZEN
+Caixa do clube	Vereinskasse
+Caixa do técnico	Postfach des Trainers
+Dívida do clube	Vereinsschuld
+Sem dívida	Keine Schulden
+SALDO DEVEDOR	OFFENER BETRAG
+PARCELA DO MÊS	MONATLICHE RATE
+PARCELAS	RATEN
+Quitar à vista	Auf einmal tilgen
+Parcelar com juros	In Raten mit Zinsen zahlen
+Capacidade Atual	Aktuelle Kapazität
+Lugares	Plätze
+Expandir estádio	Stadion erweitern
+Iniciar construção	Bau starten
+Arquibancada	Tribüne
+Cadeiras	Sitzplätze
+Camarotes	Logen
+Salvar precos	Preise speichern
+Elenco de Juniores	Jugendkader
+Loja de Juniores	Jugend-Shop
+Olheiros	Scouts
+Peneira	Jugend-Sichtung
+Procura de Jogadores	Spielersuche
+Filtros	Filter
+Lista	Liste
+Nome	Name
+Qualquer	Beliebig
+Empréstimo	Leihe
+Oferta pelo Jogador	Angebot für den Spieler
+Comprar o jogador	Spieler kaufen
+Vender Jogador	Spieler verkaufen
+Vender em leilão	Per Auktion verkaufen
+Enviar proposta	Angebot senden
+Sua proposta (em milhares de $)	Dein Angebot (in Tausend $)
+Preço inicial (em milhares de $)	Startpreis (in Tausend $)
+Oferta recusada	Angebot abgelehnt
+Novo Contrato	Neuer Vertrag
+Novo Salário	Neues Gehalt
+Marcar amistoso	Freundschaftsspiel vereinbaren
+Amistoso marcado	Freundschaftsspiel vereinbart
+Amistoso recusado	Freundschaftsspiel abgelehnt
+Favoritos	Favoriten
+Nacionalidade	Nationalität
+Criar novo time	Neues Team erstellen
+Editar Info	Infos bearbeiten
+Editar Jogadores	Spieler bearbeiten
+Editar jogadores	Spieler bearbeiten
+País	Land
+País do time	Land des Teams
+País do jogador	Land des Spielers
+Estado	Bundesstaat
+Nível	Level
+Nível inicial	Startlevel
+Reputação	Reputation
+Reputação inicial	Anfangsreputation
+Resetar elencos	Kader zurücksetzen
+Atualizar TODOS os elencos	ALLE Kader aktualisieren
+Baixar só as fotos	Nur die Fotos herunterladen
+Instalar patch de times	Team-Patch installieren
+Classificação	Tabelle
+Ranking	Rangliste
+Ranking Global	Globale Rangliste
+Ranking de Títulos	Titel-Rangliste
+Hall da Fama	Hall of Fame
+Museu do Clube	Vereinsmuseum
+Minha carreira	Meine Karriere
+Títulos	Titel
+Troféus	Pokale
+Títulos na carreira	Karrieretitel
+Títulos individuais	Einzeltitel
+Campeão	Meister
+Vice	Vizemeister
+Histórico	Verlauf
+Histórico da Carreira	Karriereverlauf
+Time atual	Aktuelles Team
+Seu time	Dein Team
+Técnico	Trainer
+Confiança Diretoria	Vertrauen des Vorstands
+Confiança Torcida	Vertrauen der Fans
+Convites para ser técnico	Einladungen als Trainer
+Convite para seleção	Einladung zur Nationalmannschaft
+Seleção do Ano	Nationalteam des Jahres
+Maiores Assistentes	Beste Vorlagengeber
+Assistências	Vorlagen
+Melhores de sempre	Beste aller Zeiten
+Pontos	Punkte
+Pontos Corridos	Ligamodus
+Liga	Liga
+Copa	Pokal
+Recopa	Supercup
+Copa do Mundo	Weltmeisterschaft
+Eurocopa	Europameisterschaft
+Temporada:	Saison:
+Fim da Temporada	Saisonende
+Último ano	Letztes Jahr
+Recordes	Rekorde
+Hegemonias	Dynastien
+JORNAL BRASFOOT	BRASFOOT-ZEITUNG
+Calendário	Kalender
+BAIXAR	HERUNTERLADEN
+TODOS	ALLE
+Todos	Alle
+CANCELAR	ABBRECHEN
+Entendi	Verstanden
+Emprestar	Verleihen
+Renovar	Verlängern
+Adicionar	Hinzufügen
+1 ano	1 Jahr
+2 anos	2 Jahre
+anos	Jahre
+jogos	Spiele
+gols	Tore
+títulos	Titel
+Base	Jugend
+Internacional	International
+Nenhum jogo iniciado.	Kein Spiel gestartet.
+Como funciona	So funktioniert es
+🌟 Ranking de MVPs	🌟 MVP-Rangliste
+Nenhum MVP registrado ainda	Noch kein MVP eingetragen
+Os prêmios começam a contar a partir de agora	Auszeichnungen zählen ab jetzt
+Aposentado	Im Ruhestand
+Meta da Diretoria	Vorstandsziel
+✓ FECHADA	✓ VEREINBART
+Escolher o time	Team wählen
+Nome do novo técnico	Name des neuen Trainers
+Sem meta escolhida nesta temporada.	Kein Ziel für diese Saison gewählt.
+Mudar idioma	Sprache ändern

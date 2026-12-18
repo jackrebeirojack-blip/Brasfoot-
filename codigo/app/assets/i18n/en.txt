@@ -1,0 +1,423 @@
+Novo Jogo	New Game
+Carregar	Load
+Editor	Editor
+Preferências	Settings
+Modo Online	Online Mode
+🌐 Modo Online — Desafios	🌐 Online Mode — Challenges
+🌐 Modo Online — Ranking de técnicos	🌐 Online Mode — Manager ranking
+Acompanhe as novidades, clique aqui	Follow the news, tap here
+em breve	coming soon
+Iniciar Jogo	Start Game
+INICIAR JOGO	START GAME
+Selecione as ligas	Select the leagues
+Todas as Ligas	All Leagues
+Adicionar ligas	Add leagues
+Escolha o time para treinar	Choose the team to manage
+Nome do Técnico	Manager Name
+Nacionalidade do técnico	Manager nationality
+País do técnico	Manager country
+Iniciar com um time aleatório	Start with a random team
+Aleatório	Random
+Estaduais	State leagues
+Seleções	National teams
+Internacionais	International
+Regionais	Regional
+Sistema de disputa:	Competition format:
+Formula por pais	Formula by country
+Fórmula por país	Formula by country
+Divisão de 10 times	10-team division
+Usar divisões com 20 times	Use 20-team divisions
+Usar formato real	Use real format
+Jogando estadual	Playing state league
+Dois técnicos no mesmo jogo	Two managers in the same game
+Começar	Start
+Escolher	Choose
+Selecionar	Select
+Salvar	Save
+Cancelar	Cancel
+Fechar	Close
+FECHAR	CLOSE
+✕  Fechar	✕  Close
+✖ FECHAR	✖ CLOSE
+Voltar	Back
+Continuar	Continue
+Aceitar	Accept
+Recusar	Refuse
+Comprar	Buy
+Vender	Sell
+Sim	Yes
+Não	No
+Confirmar	Confirm
+Confirmar?	Confirm?
+Excluir	Delete
+Enviar	Send
+Oferecer	Offer
+Procurar	Search
+Aplicar	Apply
+Resetar filtros	Reset filters
+Atualizar	Update
+Promover	Promote
+Dispensar	Release
+Aposentar	Retire
+Assumir Time	Take Over Team
+Ver	View
+Ativar	Enable
+Aportar	Inject funds
+Classificação e jogos	Standings and matches
+Classificação e Jogos	Standings and Matches
+Jogos do seu time	Your team's matches
+Marcar Amistosos	Arrange Friendlies
+Times	Teams
+Estádio	Stadium
+Juniores	Youth
+Procura	Search
+Finanças	Finances
+Ranking Times	Team Ranking
+Ranking Técnicos	Manager Ranking
+Campeões	Champions
+Artilheiros	Top Scorers
+Time da Rodada	Team of the Round
+Time do Ano	Team of the Year
+Bola de Ouro	Golden Ball
+Salvar jogo	Save game
+Pedir demissão	Resign
+Voltar ao Menu Principal	Back to Main Menu
+Sobre o Brasfoot	About Brasfoot
+Jornal Brasfoot	Brasfoot Newspaper
+Atualizar para Premium	Upgrade to Premium
+Calendário seleção	National team calendar
+Amistosos seleção	National team friendlies
+Ver/convocar jogadores	View/call up players
+Ídolos da seleção	National team idols
+Demitir-se da seleção	Resign from national team
+Partidas	Matches
+Interface e acessibilidade	Interface and accessibility
+Carreira	Career
+Contratos e transferências	Contracts and transfers
+Salvamento	Saving
+Outros	Other
+Novidades	New features
+Personalizar	Customize
+MOD MENU	MOD MENU
+Idioma	Language
+🆕 Novidades da Versão	🆕 What's New in This Version
+📁 Pasta BT Infinity (Documentos)	📁 BT Infinity Folder (Documents)
+Velocidade do jogo	Game speed
+Lento	Slow
+Rápido	Fast
+Usar sons nas partidas	Use sounds in matches
+Sons da partida	Match sounds
+Sons personalizados	Custom sounds
+Janela de substituiçoes no intervalo	Substitution window at half-time
+Ver mudanças de técnicos	See manager changes
+Salvar automaticamente	Save automatically
+Quando salvar o jogo:	When to save the game:
+A cada jogo	After every match
+A cada 3 jogos	Every 3 matches
+Início temporada	Start of season
+Renovar contratos automaticamente	Renew contracts automatically
+Cor indicadora de posição	Position indicator colour
+Dono do Time (impede demissão)	Team Owner (prevents sacking)
+Modo Bilionário (dinheiro infinito)	Billionaire Mode (infinite money)
+Receber convites de clubes	Receive club invitations
+Receber convites de seleções	Receive national team invitations
+Recusar ofertas por jogadores sem perguntar	Refuse offers for players without asking
+Coletiva de imprensa (pós-jogo)	Press conference (post-match)
+Coletiva sem mostrar o efeito das respostas	Press conference without showing answer effects
+Energia real (cansaco)	Real energy (fatigue)
+Escalação no campinho (abre direto o campo)	Line-up on the pitch (opens the field directly)
+Pênalti interativo	Interactive penalty
+VAR na partida	VAR in the match
+Ver resultados de todos os campeonatos	See results from all championships
+Transferban (gastar +200% da receita = ban no ano seguinte)	Transfer ban (spending +200% of revenue = ban next year)
+Não ver competições externas (só as que disputo)	Hide external competitions (only mine)
+Finanças realistas (prêmios -40%, piso salarial +50%)	Realistic finances (prizes -40%, salary floor +50%)
+Descrição de gols para deficientes visuais	Goal description for visually impaired
+Energia minima para jogar	Minimum energy to play
+Bloquear transferências	Block transfers
+Modo Lopes	Lopes Mode
+Sem lesão	No injuries
+Sem expulsão	No sending-offs
+Sem amarelo	No yellow cards
+Sem cansaço	No fatigue
+Reclamar com o árbitro	Complain to the referee
+Conversa de vestiário	Dressing-room talk
+Parada técnica (hidratação)	Technical break (hydration)
+Leilão na venda de jogador	Auction when selling a player
+Traço especial de jogador	Special player trait
+Recorde de público	Attendance record
+Prêmio do título e homenagens	Title prize and honours
+Janela de transferências (fechada fora de época)	Transfer window (closed out of season)
+Dívida dos clubes	Club debt
+Aporte no caixa (dinheiro livre)	Cash injection (free money)
+➕ Adicionar técnico	➕ Add manager
+➖ Excluir técnico	➖ Delete manager
+Escalação	Line-up
+Escalados	Starters
+Banco de reservas	Bench
+Jogadores disponíveis	Available players
+Jogadores indisponíveis	Unavailable players
+Titular	Starter
+Táticas	Tactics
+Ir pro jogo	Go to match
+Capitão	Captain
+Batedor de escanteios	Corner taker
+Batedor de faltas e pênaltis	Free-kick and penalty taker
+Ordem dos batedores	Takers order
+Concentrar ataques	Focus attacks
+Pelo meio	Through the middle
+Pelas laterais	Down the wings
+Marcação	Marking
+Leve	Light
+Pesada	Heavy
+Muito Pesada	Very heavy
+Estilo de Jogo	Playing Style
+Equilibrado	Balanced
+Ataque Total	All-out Attack
+Contra-ataque	Counter-attack
+Falso 9	False 9
+Salvar escalação atual	Save current line-up
+Escalações Salvas	Saved Line-ups
+Substituições	Substitutions
+Posição	Position
+Lado	Side
+Esquerdo	Left
+Direito	Right
+Força	Strength
+Idade	Age
+Energia	Energy
+Salário	Salary
+Valor atual	Current value
+Características	Characteristics
+Estrela	Star
+Top Mundial	World Top
+Contrato até	Contract until
+Emprestado até	On loan until
+Emprestável	Available for loan
+À venda	For sale
+Contusões	Injuries
+Lesionado	Injured
+Suspenso	Suspended
+Ordenar por:	Sort by:
+Goleiro	Goalkeeper
+Lateral	Full-back
+Lateral Esquerdo	Left-back
+Lateral Direito	Right-back
+Zagueiro	Centre-back
+Volante	Defensive midfielder
+Meia	Midfielder
+Meia Ofensivo	Attacking midfielder
+Atacante	Forward
+GOL	GK
+ZAG	CB
+LAT	FB
+LE	LB
+LD	RB
+VOL	DM
+MEI	CM
+ATA	FW
+RES	SUB
+Cabeceio	Heading
+Cruzamento	Crossing
+Drible	Dribbling
+Velocidade	Pace
+Colocação	Position
+Passe	Passing
+Armação	Playmaking
+Finalização	Finishing
+Desarme	Tackling
+Resistência	Stamina
+posse de bola	ball possession
+posse bola	possession
+finalizações (no gol)	shots (on target)
+Finalizações	Shots
+Pressão	Pressing
+Postura	Mentality
+Jogos da rodada	Matches of the round
+Resultados da rodada	Results of the round
+Resultados	Results
+Info da partida	Match info
+Escalações	Line-ups
+intervalo	half-time
+Fim de jogo	Full time
+1º jogo	1st leg
+2º jogo	2nd leg
+Amistoso	Friendly
+clássico	derby
+gol	goal
+Gols	Goals
+pênalti	penalty
+falta	free kick
+contra	own goal
+olímpico	direct from corner
+perdeu pênalti	missed penalty
+Disputa de Pênaltis	Penalty Shootout
+Pênaltis:	Penalties:
+Iniciar Cobranças	Start Shootout
+Convertido!	Scored!
+Perdeu!	Missed!
+Jogador expulso	Player sent off
+Jogador contundido	Player injured
+Cartões	Cards
+Reclamar	Complain
+Próximo Jogo	Next Match
+Próximo Jogo:	Next Match:
+Voltar ao jogo	Back to the game
+Carregando...	Loading...
+Processando...	Processing...
+Salvando...	Saving...
+Jogo salvo	Game saved
+Grupo	Group
+Fase de Grupos	Group Stage
+Pré-oitavas	Round of 32
+Oitavas-final	Round of 16
+Quartas-Final	Quarter-finals
+Semi-Final	Semi-finals
+Final	Final
+Mata-Mata	Knockout
+Dinheiro em caixa	Cash in hand
+Saldo	Balance
+Receitas	Income
+Despesas	Expenses
+Total Receitas	Total Income
+Total despesas	Total expenses
+Total de receitas	Total income
+Total de despesas	Total expenses
+Ingressos	Tickets
+Patrocínios	Sponsorships
+Prêmios	Prizes
+Venda jogadores	Player sales
+Compra jogadores	Player purchases
+Salários	Salaries
+Total de salário mês	Total monthly salary
+Juros mensais	Monthly interest
+Juros empréstimo	Loan interest
+Multa rescisão	Release clause fee
+Diversos	Miscellaneous
+💰 FINANÇAS	💰 FINANCES
+Caixa do clube	Club cash
+Caixa do técnico	Manager's inbox
+Dívida do clube	Club debt
+Sem dívida	No debt
+SALDO DEVEDOR	OUTSTANDING BALANCE
+PARCELA DO MÊS	THIS MONTH'S INSTALMENT
+PARCELAS	INSTALMENTS
+Quitar à vista	Settle in full
+Parcelar com juros	Pay in instalments with interest
+Capacidade Atual	Current Capacity
+Lugares	Seats
+Expandir estádio	Expand stadium
+Iniciar construção	Start construction
+Arquibancada	Terrace
+Cadeiras	Seats
+Camarotes	Boxes
+Salvar precos	Save prices
+Elenco de Juniores	Youth Squad
+Loja de Juniores	Youth Shop
+Olheiros	Scouts
+Peneira	Youth trial
+Procura de Jogadores	Player Search
+Filtros	Filters
+Lista	List
+Nome	Name
+Qualquer	Any
+Empréstimo	Loan
+Oferta pelo Jogador	Offer for the Player
+Comprar o jogador	Buy the player
+Vender Jogador	Sell Player
+Vender em leilão	Sell at auction
+Enviar proposta	Send offer
+Sua proposta (em milhares de $)	Your offer (in thousands of $)
+Preço inicial (em milhares de $)	Starting price (in thousands of $)
+Oferta recusada	Offer refused
+Novo Contrato	New Contract
+Novo Salário	New Salary
+Marcar amistoso	Arrange friendly
+Amistoso marcado	Friendly arranged
+Amistoso recusado	Friendly refused
+Favoritos	Favourites
+Nacionalidade	Nationality
+Criar novo time	Create new team
+Editar Info	Edit Info
+Editar Jogadores	Edit Players
+Editar jogadores	Edit players
+País	Country
+País do time	Team country
+País do jogador	Player country
+Estado	State
+Nível	Level
+Nível inicial	Initial level
+Reputação	Reputation
+Reputação inicial	Initial reputation
+Resetar elencos	Reset squads
+Atualizar TODOS os elencos	Update ALL squads
+Baixar só as fotos	Download only the photos
+Instalar patch de times	Install team patch
+Classificação	Standings
+Ranking	Ranking
+Ranking Global	Global Ranking
+Ranking de Títulos	Titles Ranking
+Hall da Fama	Hall of Fame
+Museu do Clube	Club Museum
+Minha carreira	My career
+Títulos	Titles
+Troféus	Trophies
+Títulos na carreira	Career titles
+Títulos individuais	Individual titles
+Campeão	Champion
+Vice	Runner-up
+Histórico	History
+Histórico da Carreira	Career History
+Time atual	Current team
+Seu time	Your team
+Técnico	Manager
+Confiança Diretoria	Board Confidence
+Confiança Torcida	Fans Confidence
+Convites para ser técnico	Invitations to become manager
+Convite para seleção	National team invitation
+Seleção do Ano	Team of the Year (national)
+Maiores Assistentes	Top Assists
+Assistências	Assists
+Melhores de sempre	All-time best
+Pontos	Points
+Pontos Corridos	League format
+Liga	League
+Copa	Cup
+Recopa	Super Cup
+Copa do Mundo	World Cup
+Eurocopa	European Championship
+Temporada:	Season:
+Fim da Temporada	End of Season
+Último ano	Last year
+Recordes	Records
+Hegemonias	Dynasties
+JORNAL BRASFOOT	BRASFOOT NEWSPAPER
+Calendário	Calendar
+BAIXAR	DOWNLOAD
+TODOS	ALL
+Todos	All
+CANCELAR	CANCEL
+Entendi	Got it
+Emprestar	Loan out
+Renovar	Renew
+Adicionar	Add
+1 ano	1 year
+2 anos	2 years
+anos	years
+jogos	matches
+gols	goals
+títulos	titles
+Base	Youth
+Internacional	International
+Nenhum jogo iniciado.	No game started.
+Como funciona	How it works
+🌟 Ranking de MVPs	🌟 MVP Ranking
+Nenhum MVP registrado ainda	No MVP recorded yet
+Os prêmios começam a contar a partir de agora	Awards start counting from now on
+Aposentado	Retired
+Meta da Diretoria	Board Objective
+✓ FECHADA	✓ AGREED
+Escolher o time	Choose the team
+Nome do novo técnico	New manager's name
+Sem meta escolhida nesta temporada.	No objective chosen this season.
+Mudar idioma	Change language

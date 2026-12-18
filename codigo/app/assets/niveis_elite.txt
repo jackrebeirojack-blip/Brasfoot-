@@ -1,0 +1,27 @@
+# chave do escudo, barra, nivel: estes .ban sao recopiados dos assets 1x nas instalacoes antigas
+realmadrid_esp|25
+barcelona_esp|25
+machestercity_ing|25
+liverpool_ing|25
+arsenal|25
+bayern_ale|25
+parissaintgermain_fr|25
+inter_it|24
+chelsea|24
+atleticomadrid_esp|24
+juventus_it|23
+borussia_ale|23
+tottenhamhotspur_ing|23
+machester_ing|23
+napoli_it|23
+milan_it|23
+bayerleverkusen_ale|23
+newcastle_ing|22
+astonvilla_ing|22
+atalanta_it|22
+leipzig_ale|22
+monaco_fr|22
+lyon|22
+roma_it|21
+villareal_esp|21
+lazio_it|21

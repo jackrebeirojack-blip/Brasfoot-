@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/laymain" android:background="@drawable/fundo" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/layjogos" android:background="@drawable/sh_back_grad_azul" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="10.0dip">
+        <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/amarelo_texto" android:gravity="center" android:id="@id/textView9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/team_calendar" />
+        <ListView android:id="@id/listCalendario" android:background="@drawable/sh_fundo" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </LinearLayout>
+</LinearLayout>

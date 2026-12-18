@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/fundo" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="12.0sp" android:textColor="@color/amarelo_texto" android:gravity="center" android:id="@id/txtInfoArt" android:background="@drawable/sh_fundo" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/top_scorer" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem5dp" android:layout_marginTop="@dimen/margem3dp" android:layout_marginRight="@dimen/margem5dp">
+        <Button android:textSize="@dimen/tam_texto14" android:textColor="@color/amarelo_texto" android:id="@id/btArtGols" android:background="@drawable/sh_back_grad_azul_borda" android:layout_width="0.0dip" android:layout_height="44.0dip" android:layout_marginRight="3.0dip" android:text="⚽ Artilheiros" android:layout_weight="1.0" />
+        <Button android:textSize="@dimen/tam_texto14" android:textColor="@color/gelo_texto" android:id="@id/btArtAssist" android:background="@drawable/sh_back_grad_azul_borda" android:layout_width="0.0dip" android:layout_height="44.0dip" android:layout_marginLeft="3.0dip" android:text="🎯 Assistências" android:layout_weight="1.0" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:background="@drawable/sh_fundo" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="horizontal" android:id="@id/laycombotop" android:background="@drawable/sh_fundo60" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem5dp">
+            <Spinner android:textSize="@dimen/tam_texto12" android:id="@id/spinrKonArt" android:background="@layout/spinner_back" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="3.0dip" android:layout_weight="3.0" android:spinnerMode="dropdown" />
+            <Spinner android:textSize="@dimen/tam_texto14" android:textColor="@color/gelo_texto" android:id="@id/spinArtDiv" android:background="@layout/spinner_back" android:visibility="visible" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginRight="20.0dip" android:layout_weight="1.5" android:dropDownWidth="100.0dip" android:spinnerMode="dropdown" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/laycombo1" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Spinner android:textSize="@dimen/tam_texto12" android:id="@id/spinEstaduais" android:background="@layout/spinner_back" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="3.0dip" android:spinnerMode="dropdown" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="12.0sp" android:textColor="@color/bege" android:id="@id/txtArtPos" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/bege" android:id="@id/txtArtNome" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/str_player" android:layout_weight="4.0" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/bege" android:id="@id/txtArtTime" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/current_team" android:layout_weight="4.0" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/bege" android:id="@id/txtArtGols" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/str_goals" android:layout_weight="1.0" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/bege" android:id="@id/txtArtJogos" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/str_matches" android:layout_weight="1.5" />
+        </LinearLayout>
+        <ListView android:id="@id/listaArt" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="@layout/shape_lista" />
+    </LinearLayout>
+</LinearLayout>

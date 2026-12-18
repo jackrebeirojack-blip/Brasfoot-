@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/h_lista_ligas"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/fpais" android:paddingLeft="@dimen/tam_texto14" android:layout_width="@dimen/flag_inicio" android:layout_height="@dimen/flag_inicio" android:paddingStart="@dimen/tam_texto14" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="@dimen/tam_texto20" android:textColor="@color/branco" android:id="@id/nomepais" android:paddingLeft="@dimen/tam_texto30" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="5.0" android:paddingStart="@dimen/tam_texto30" />
+        <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/tottimes" android:paddingLeft="@dimen/tam_texto30" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem3dp" android:layout_weight="3.0" android:paddingStart="@dimen/tam_texto30" />
+        <ImageView android:layout_gravity="center" android:id="@id/btAddliga" android:layout_width="@dimen/list_item_convoca_bt_w" android:layout_height="@dimen/list_item_convoca_bt_h" android:layout_marginLeft="@dimen/margem10dp" android:layout_marginRight="@dimen/margem5dp" android:src="@drawable/ic_bt_add" />
+    </LinearLayout>
+</LinearLayout>

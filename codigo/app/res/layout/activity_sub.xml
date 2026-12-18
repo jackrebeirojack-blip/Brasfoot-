@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/fundo" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/sh_fundo" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:id="@id/txtinfobuy" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="" />
+        <Button android:id="@id/button3" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/bt_buy" />
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="40.0dip" android:layout_marginRight="20.0dip">
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ProgressBar android:id="@id/prog_ps" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.5" style="progressBarStyle" />
+                <TextView android:textSize="@dimen/tam_texto16" android:textStyle="bold" android:textColor="@color/branco" android:id="@id/txtpri1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem5dp" android:text="@string/updating" android:layout_weight="1.5" android:layout_marginStart="@dimen/margem5dp" />
+                <TextView android:textSize="@dimen/tam_texto16" android:textStyle="bold" android:textColor="@color/amarelo_texto" android:id="@id/txtpri2" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            </LinearLayout>
+            <Button android:textSize="@dimen/tam_texto14" android:id="@id/btbprid" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/bt_buy" android:layout_weight="1.0" android:onClick="cBInfo" />
+            <TextView android:textSize="@dimen/tam_texto20" android:textColor="@color/amarelo_texto" android:gravity="center" android:id="@id/txtpact" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/info3" />
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/branco" android:id="@id/textView14" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="@string/premium_info1" />
+                <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/branco" android:id="@id/textView16" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem4dp" android:text="@string/premium_op1" android:drawableLeft="@drawable/ic_egol" android:drawablePadding="5.0dip" android:drawableStart="@drawable/ic_egol" />
+                <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/branco" android:id="@id/textView17" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/premium_op2" android:drawableLeft="@drawable/ic_egol" android:drawablePadding="5.0dip" android:drawableStart="@drawable/ic_egol" />
+                <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/branco" android:id="@id/textView18" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/premium_op3" android:drawableLeft="@drawable/ic_egol" android:drawablePadding="5.0dip" android:drawableStart="@drawable/ic_egol" />
+                <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/branco" android:id="@id/textView19" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/premium_op4" android:drawableLeft="@drawable/ic_egol" android:drawablePadding="5.0dip" android:drawableStart="@drawable/ic_egol" />
+                <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/branco" android:id="@id/textView202" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/premium_op6" android:drawableLeft="@drawable/ic_egol" android:drawablePadding="5.0dip" android:drawableStart="@drawable/ic_egol" />
+                <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/branco" android:id="@id/textView20" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/premium_op5" android:drawableLeft="@drawable/ic_egol" android:drawablePadding="5.0dip" android:drawableStart="@drawable/ic_egol" />
+                <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/branco" android:id="@id/textView21" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem5dp" android:layout_marginBottom="@dimen/margem5dp" android:text="@string/premium_info2" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

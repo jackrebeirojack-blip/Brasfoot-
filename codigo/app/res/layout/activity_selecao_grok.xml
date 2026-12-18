@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/fundo" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/amarelo_texto" android:gravity="center" android:id="@id/txtselnome" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ListView android:id="@id/lvselecao" android:background="@drawable/sh_fundo" android:layout_width="fill_parent" android:layout_height="0.0dip" android:listSelector="@layout/shape_lista" android:layout_weight="8.0" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

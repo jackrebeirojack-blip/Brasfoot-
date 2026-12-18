@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/h_loadsave_list" android:weightSum="11.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:id="@id/lslogo" android:layout_width="@dimen/icon_size_load" android:layout_height="@dimen/icon_size_load" android:layout_weight="1.0" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:paddingLeft="@dimen/margem4dp" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="10.0">
+        <TextView android:textSize="@dimen/tam_texto15" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="left" android:layout_gravity="center_vertical" android:id="@id/lsteam" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <TextView android:textSize="@dimen/tam_texto12" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="left" android:layout_gravity="center_vertical" android:id="@id/lsinfo" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <TextView android:textSize="@dimen/tam_texto12" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="left" android:layout_gravity="center_vertical" android:id="@id/lspath" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>

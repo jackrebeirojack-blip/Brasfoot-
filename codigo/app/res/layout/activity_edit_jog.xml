@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/sh_fundo60" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="10.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/cinzaclaro" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/edit_team_name" android:layout_weight="1.0" />
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/cinzaclaro" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/edit_team_country" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/imgFotoEditor" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginRight="6.0dip" android:scaleType="centerCrop" android:contentDescription="Foto do jogador" />
+            <EditText android:id="@id/ednomej" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="Name" android:ems="35" android:layout_weight="1.0" android:inputType="text" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageView android:id="@id/paisFlag" android:layout_width="@dimen/flag_s" android:layout_height="@dimen/flag_s" android:layout_marginRight="4.0dip" android:src="@drawable/flag_29" />
+                <Spinner android:id="@id/spinpj" android:background="@layout/spinner_back" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:spinnerMode="dropdown" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/cinzaclaro" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/search_position" android:layout_weight="1.5" />
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/cinzaclaro" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/search_side" android:layout_weight="1.0" />
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/cinzaclaro" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/player_age" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Spinner android:id="@id/spinpos" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.5" android:spinnerMode="dropdown" />
+            <Spinner android:id="@id/spinside" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:spinnerMode="dropdown" />
+            <Spinner android:id="@id/spinage" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:spinnerMode="dropdown" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/cinzaclaro" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/characteristic" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Spinner android:id="@id/spincar1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:spinnerMode="dropdown" />
+            <Spinner android:id="@id/spincar2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:spinnerMode="dropdown" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip">
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/cinzaclaro" android:gravity="center_vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="Força" android:layout_weight="1.0" />
+            <EditText android:id="@id/edforcaj" android:layout_width="0.0dip" android:layout_height="wrap_content" android:ems="4" android:layout_weight="1.0" android:inputType="number" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <CheckBox android:id="@id/ckedstar" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/search_star" android:layout_weight="1.0" />
+            <CheckBox android:id="@id/ckedtop" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/search_world_top" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="20.0dip">
+            <Button android:id="@id/btej_cancel" android:layout_marginRight="@dimen/margem10dp" android:text="@string/bt_cancel" android:layout_weight="5.0" android:onClick="clickCancel" style="@style/padrao_bt" />
+            <Button android:id="@id/btej_save" android:layout_marginLeft="@dimen/margem5dp" android:text="@string/bt_save" android:layout_weight="5.0" android:onClick="onClickSave" style="@style/padrao_bt" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

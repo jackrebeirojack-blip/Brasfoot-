@@ -1,0 +1,112 @@
+#v1 tecnicos atualizados em 15/11/2026 (arquivo.ban|nome) - trocar o v ao mudar a lista
+monchengladbach_ale.ban|Alexander Blessin
+botafogorj_bra.ban|Tite
+chapecoense_bra.ban|Vinícius Bergantin
+corinthians_bra.ban|Clarence Seedorf
+coritiba_bra.ban|Guilherme Bossle
+gremio.ban|Renato Gaúcho
+internacional_bra.ban|Eduardo Baptista
+remo.ban|Thiago Carpini
+vitoria.ban|Rafael Lacerda
+americamg_bra.ban|Moacir Júnior
+avai_bra.ban|Marquinhos
+ceara_bra.ban|Anderson Batatais
+criciuma_bra.ban|Umberto Louzer
+fortaleza.ban|Juan Pablo Vojvoda
+londrina_pr.ban|Hugo Chacon
+nautico.ban|Bruno Pivetti
+operario_pr.ban|Alberto Valentim
+pontepreta_bra.ban|Gilson Kleina
+sport.ban|Mariano Soso
+espanyol_esp.ban|Eder Sarabia
+osasuna_esp.ban|Jagoba Arrasate
+realoviedo_esp.ban|Raúl González
+valencia_esp.ban|Javier Aguirre
+dunkerque_fra.ban|Pierre Achille Webo
+lehavre_fr.ban|Valérien Ismaël
+lens_fr.ban|Didier Digard
+metz_fr.ban|Grégory Proment
+nantes_fr.ban|Grégory Poirier
+lyon.ban|Carlos Vicens
+burnley_ing.ban|Fabio Celestini
+machester_ing.ban|Mauricio Pochettino
+newcastle_ing.ban|Matthias Jaissle
+westham_eng.ban|Scott Parker
+bologna_it.ban|Raffaele Palladino
+catanzaro_ita.ban|Michele Mignani
+cremonese_ita.ban|Fabio Pecchia
+fiorentina_ita.ban|Paolo Vanoli
+parma_ita.ban|Alberto Gilardino
+udinese_it.ban|Paolo Zanetti
+abcrn_bra.ban|João Burse
+americarn.ban|Ranielle Ribeiro
+anapolisgo_bra.ban|Edson Silva
+botafogopb_bra.ban|Victor Ferraz
+capivariano_bra.ban|Elio Sizenando
+caxias.ban|Thiago Gomes
+confianca_se.ban|Ademir Fesan
+itabaiana_se.ban|Gabriel Teixeira
+ituano_sp.ban|Fausto Dias
+maringapr.ban|Ivan Campanari
+paysandu.ban|Ignácio Neto
+portuguesa_bra.ban|Márcio Zanardi
+primavera_bra.ban|Ramon Menezes
+santa.ban|Zé Ricardo
+voltaredondarj_bra.ban|Rodrigo Santana
+ypiranga_rs.ban|Glauber Ramos
+abecat.ban|Gabardo Júnior
+alecrim_rn.ban|Jonydei Tostão
+altos_pi.ban|Marcinho Guerreiro
+araguaina_to.ban|Ivan Mazzuia
+atleticopi.ban|Jerson Testoni
+azurizpr_bra.ban|Eduardo Zuma
+baraunas_rn.ban|Alexandre Dantas
+brasilpelotas_bra.ban|Júlio César Nunes
+tirol_ce.ban|Júnior Cearense
+csa_bra.ban|Felipe Surian
+caldense_bra.ban|Gustavo Brancão
+castanhalpa_bra.ban|Guilherme Furtado
+ceilandia.ban|Lucas Isotton
+esporte_pb.ban|Alexandre Lócio
+ferroviarioce_bra.ban|Ricardo Lima
+fozdoiguacu_pr.ban|Ageu Gonçalves
+guaranyrs_bra.ban|Alessandro Telles
+guarany_se.ban|Steve Almeida
+humaita.ban|Eriano dos Santos
+iape_ma.ban|Eloir
+independencia_bra.ban|Kinho Brito
+ivinhema_ms.ban|Davi Zaqueo
+jaguar_pe.ban|Alexandre Lima
+jequie_ba.ban|Rodrigo Fonseca
+joinville.ban|Diego Souza
+lagarto_se.ban|Douglas Santos
+linense_sp.ban|Renato Peixe
+maguary_pe.ban|Maurício Ramos
+manaus_bra.ban|João Victor
+marica_rj.ban|Vicente Figueiredo
+monsoon_rs_bra.ban|Aref Al-Asmi
+motoclubma_bra.ban|Cristiano Bassoli
+nacional_pb.ban|Roberval Davino
+noroeste_bra.ban|Eduardo Souza
+northmg_br.ban|Míchel Salgado
+novaiguacu_rj.ban|Felipe Conceição
+novohamburgo_bra.ban|Rogério Zimmermann
+oratorio_ap.ban|Arílson Costa
+parana.ban|Tcheco
+penedense_al.ban|Bebeto Moraes
+portuguesarj_bra.ban|Caio Couto
+pousoalegre_mg.ban|Rafael Ferro
+salgueirope_bra.ban|Emerson Matheus
+samambaia_bra.ban|Vinicius La Porta
+sampaiocorreaqtt_bra.ban|Rafael Soriano
+santacatarina_cg_br.ban|Henrique Barcellos
+sergipe_se.ban|Paulo Massaro
+saofrancisco_ac.ban|Daniel Pereira
+saojosers_bra.ban|Argel Fuchs
+saoraimundo_pa.ban|Rogerinho Gameleira
+taubate_sp.ban|Alberto Félix
+uberlandia_ec.ban|Danilo
+villanovamg.ban|Alex Nascif
+vitoriaconquista_bra.ban|André Borges
+votuporanguense_sp.ban|Marcus Viola
+aguiapa_bra.ban|Flávio Tanajura

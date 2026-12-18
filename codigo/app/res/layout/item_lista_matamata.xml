@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/tam_texto10" android:textColor="@color/branco" android:gravity="right" android:id="@id/listaeteam1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="6.0" />
+        <ImageView android:layout_gravity="center" android:id="@id/paisImgMM1" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_weight="0.5" />
+        <TextView android:textSize="@dimen/tam_texto11" android:textStyle="bold" android:textColor="@color/branco" android:gravity="center" android:id="@id/placar" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <ImageView android:layout_gravity="center" android:id="@id/paisImgMM2" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_weight="0.5" />
+        <TextView android:textSize="@dimen/tam_texto11" android:textColor="@color/branco" android:gravity="left" android:id="@id/listaeteam2" android:paddingRight="@dimen/margem2dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="6.0" />
+        <TextView android:textSize="@dimen/tam_texto11" android:textColor="@color/branco" android:gravity="center|right" android:id="@id/team1_2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="2.0" />
+        <TextView android:textSize="@dimen/tam_texto11" android:textColor="@color/branco" android:gravity="center" android:id="@id/placar_2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="2.0" />
+        <TextView android:textSize="@dimen/tam_texto11" android:textColor="@color/branco" android:gravity="center|left" android:id="@id/team2_2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="2.0" />
+    </LinearLayout>
+</LinearLayout>

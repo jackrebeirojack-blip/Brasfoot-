@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/fundo" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/sh_back_rounde_azul" android:padding="@dimen/margem5dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/margem10dp">
+        <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/amarelo_texto" android:gravity="left" android:id="@id/textView3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/kicker" android:layout_weight="2.0" />
+        <Button android:textStyle="bold" android:textColor="@color/azul_principal" android:id="@id/ejbtFaltas" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="2.0" />
+        <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/amarelo_texto" android:gravity="end|fill_horizontal|start" android:id="@id/textView4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem5dp" android:text="@string/captain" android:layout_weight="2.0" />
+        <Button android:textStyle="bold" android:textColor="@color/azul_principal" android:id="@id/ejbtCap" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="2.0" />
+        <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/amarelo_texto" android:gravity="end|fill_horizontal|start" android:id="@id/textView30" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem5dp" android:text="@string/cornerkick" android:layout_weight="2.0" />
+        <Button android:textStyle="bold" android:textColor="@color/azul_principal" android:id="@id/ejbtEscanteios" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="2.0" />
+        <CheckBox android:textSize="@dimen/tam_texto14" android:textColor="@color/amarelo_texto" android:id="@id/ckFalsoNove" android:layout_width="fill_parent" android:layout_height="wrap_content" android:checked="false" android:text="@string/usefakenine" android:layout_weight="2.0" />
+        <Button android:textStyle="bold" android:textColor="@color/azul_principal" android:id="@id/ejbtFalsoNove" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="2.0" />
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem3dp" android:layout_marginTop="20.0dip" android:layout_marginRight="@dimen/margem3dp">
+            <TextView android:textSize="@dimen/tam_texto11" android:textColor="@color/amarelo_texto" android:id="@id/textView5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/tatic_play_style" />
+            <RadioGroup android:textSize="@dimen/tam_texto11" android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <RadioButton android:textSize="@dimen/tam_texto11" android:id="@id/r1Op1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/tatic_play_style_1" android:layout_weight="1.0" />
+                <RadioButton android:textSize="@dimen/tam_texto11" android:id="@id/r1Op2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/tatic_play_style_2" android:layout_weight="1.0" />
+                <RadioButton android:textSize="@dimen/tam_texto11" android:id="@id/r1Op3" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/tatic_play_style_3" android:layout_weight="1.0" />
+            </RadioGroup>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem3dp" android:layout_marginTop="@dimen/margem10dp" android:layout_marginRight="@dimen/margem3dp">
+            <TextView android:textSize="@dimen/tam_texto11" android:textColor="@color/amarelo_texto" android:id="@id/textView7" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/tatic_defense_level" />
+            <RadioGroup android:textSize="@dimen/tam_texto11" android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <RadioButton android:textSize="@dimen/tam_texto11" android:id="@id/r3Op1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/tatic_defense_level_1" android:layout_weight="1.0" />
+                <RadioButton android:textSize="@dimen/tam_texto11" android:id="@id/r3Op2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/tatic_defense_level_2" android:layout_weight="1.0" />
+                <RadioButton android:textSize="@dimen/tam_texto11" android:id="@id/r3Op3" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/tatic_defense_level_3" android:layout_weight="1.0" />
+            </RadioGroup>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/margem3dp" android:layout_marginTop="@dimen/margem10dp" android:layout_marginRight="@dimen/margem3dp" android:layout_marginBottom="@dimen/margem10dp">
+            <TextView android:textSize="@dimen/tam_texto11" android:textColor="@color/amarelo_texto" android:id="@id/textView6" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/tatic_attack_side" />
+            <RadioGroup android:textSize="@dimen/tam_texto11" android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="38.0dip">
+                <RadioButton android:textSize="@dimen/tam_texto11" android:id="@id/r2Op1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/tatic_attack_side1" android:layout_weight="1.0" />
+                <RadioButton android:textSize="@dimen/tam_texto11" android:id="@id/r2Op2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/tatic_attack_side2" android:layout_weight="1.0" />
+            </RadioGroup>
+        </LinearLayout>
+    </LinearLayout>
+    <ImageButton android:id="@id/imageButton" android:background="@drawable/sh_fundo" android:layout_width="fill_parent" android:layout_height="32.0dip" android:src="@drawable/ic_back" android:layout_weight="1.0" android:onClick="onClickBack" />
+</LinearLayout>

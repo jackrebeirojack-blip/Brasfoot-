@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/imgedpaist" android:layout_width="@dimen/flag_s" android:layout_height="@dimen/flag_s" android:layout_weight="1.0" />
+    <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/branco" android:id="@id/ednometeam" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="5.0" />
+    <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/branco" android:id="@id/ednivelteam" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="2.0" />
+</LinearLayout>

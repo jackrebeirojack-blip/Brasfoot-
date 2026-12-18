@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/fundo" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/sh_back_grad_azul_borda" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="8.0dip">
+        <TextView android:textSize="@dimen/tam_texto16" android:textColor="@color/amarelo_texto" android:gravity="center" android:padding="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Historico de negociacoes" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:baselineAligned="false">
+            <Spinner android:id="@id/spHistClube" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="6.0" android:spinnerMode="dropdown" />
+            <Spinner android:id="@id/spHistAno" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="4.0" android:spinnerMode="dropdown" />
+        </LinearLayout>
+        <Button android:textSize="@dimen/tam_texto14" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="40.0dip" android:layout_marginTop="4.0dip" android:layout_marginRight="40.0dip" android:text="Mostrar" android:onClick="onClickMostrar" style="@style/padrao_btAzul" />
+        <ScrollView android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="6.0dip" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/txtHist" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Escolha o time e o ano e toque em Mostrar." />
+        </ScrollView>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/m3_salvar" android:title="@string/menu_save_game" />
+    <item android:id="@id/m3_opcoes" android:title="@string/menu_settings" />
+    <item android:id="@id/m3_demissao" android:title="@string/menu_fire" />
+    <item android:id="@id/m3_voltar" android:title="@string/menu_back_main_menu" />
+    <item android:id="@id/m3_sobre" android:title="@string/menu_about" />
+    <item android:icon="@drawable/ic_jornal" android:id="@id/m3_jornal" android:title="Jornal Brasfoot" />
+    <item android:id="@id/m3_atualizar" android:title="@string/menu_update" />
+</menu>

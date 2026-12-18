@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/sh_back_rounde_azul" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/sh_fundo" android:padding="@dimen/margem10dp" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textStyle="bold" android:textColor="@color/branco" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem10dp" android:text="@string/cliga" />
+        <RadioGroup android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem10dp" android:layout_marginTop="20.0dip">
+            <RadioButton android:id="@id/rdv1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/cligaop1" android:layout_weight="1.0" />
+            <RadioButton android:id="@id/rdv2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cligaop2" android:layout_weight="1.0" />
+        </RadioGroup>
+        <TextView android:textColor="@color/azul_texto" android:gravity="center" android:id="@id/txtinfoliga1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem10dp" android:text="@string/cligainfo1" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem10dp">
+            <Button android:id="@id/btsetarop" android:paddingTop="@dimen/margem5dp" android:paddingBottom="@dimen/margem5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem10dp" android:layout_marginRight="@dimen/margem2dp" android:text="@string/continuar" android:layout_weight="1.0" style="@style/padrao_bt" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

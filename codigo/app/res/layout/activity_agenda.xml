@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/fundo" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/sh_back_grad_azul_borda" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="8.0dip">
+        <TextView android:textSize="@dimen/tam_texto16" android:textColor="@color/amarelo_texto" android:gravity="center" android:padding="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Agendar substituicoes" />
+        <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="As trocas acontecem sozinhas no minuto marcado." />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+            <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/amarelo_texto" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ativar agendamento  " />
+            <Switch android:id="@id/swAgOn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:thumb="@drawable/switch_th" android:track="@drawable/switch_track" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="8.0dip">
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Condicao: " />
+            <Spinner android:id="@id/spAgCond" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:spinnerMode="dropdown" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="8.0dip">
+            <TextView android:textSize="@dimen/tam_texto11" android:textColor="@color/amarelo_texto" android:gravity="center" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="Min" android:layout_weight="2.0" />
+            <TextView android:textSize="@dimen/tam_texto11" android:textColor="@color/amarelo_texto" android:gravity="center" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="Sai" android:layout_weight="4.0" />
+            <TextView android:textSize="@dimen/tam_texto11" android:textColor="@color/amarelo_texto" android:gravity="center" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="Entra" android:layout_weight="4.0" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:baselineAligned="false">
+            <EditText android:textSize="@dimen/tam_texto12" android:id="@id/edMin1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:hint="0" android:singleLine="true" android:layout_weight="2.0" android:inputType="number" />
+            <Spinner android:id="@id/spOut1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="4.0" android:spinnerMode="dropdown" />
+            <Spinner android:id="@id/spIn1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="4.0" android:spinnerMode="dropdown" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:baselineAligned="false">
+            <EditText android:textSize="@dimen/tam_texto12" android:id="@id/edMin2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:hint="0" android:singleLine="true" android:layout_weight="2.0" android:inputType="number" />
+            <Spinner android:id="@id/spOut2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="4.0" android:spinnerMode="dropdown" />
+            <Spinner android:id="@id/spIn2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="4.0" android:spinnerMode="dropdown" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:baselineAligned="false">
+            <EditText android:textSize="@dimen/tam_texto12" android:id="@id/edMin3" android:layout_width="0.0dip" android:layout_height="wrap_content" android:hint="0" android:singleLine="true" android:layout_weight="2.0" android:inputType="number" />
+            <Spinner android:id="@id/spOut3" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="4.0" android:spinnerMode="dropdown" />
+            <Spinner android:id="@id/spIn3" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="4.0" android:spinnerMode="dropdown" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:baselineAligned="false">
+            <EditText android:textSize="@dimen/tam_texto12" android:id="@id/edMin4" android:layout_width="0.0dip" android:layout_height="wrap_content" android:hint="0" android:singleLine="true" android:layout_weight="2.0" android:inputType="number" />
+            <Spinner android:id="@id/spOut4" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="4.0" android:spinnerMode="dropdown" />
+            <Spinner android:id="@id/spIn4" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="4.0" android:spinnerMode="dropdown" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:baselineAligned="false">
+            <EditText android:textSize="@dimen/tam_texto12" android:id="@id/edMin5" android:layout_width="0.0dip" android:layout_height="wrap_content" android:hint="0" android:singleLine="true" android:layout_weight="2.0" android:inputType="number" />
+            <Spinner android:id="@id/spOut5" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="4.0" android:spinnerMode="dropdown" />
+            <Spinner android:id="@id/spIn5" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="4.0" android:spinnerMode="dropdown" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/tam_texto11" android:textColor="@color/cinzaclaro" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="Deixe o minuto 0 para ignorar a linha." />
+        <Button android:textSize="@dimen/tam_texto14" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="40.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="40.0dip" android:text="Salvar agendamento" android:onClick="onClickSalvarAgenda" style="@style/padrao_btAzul" />
+    </LinearLayout>
+</LinearLayout>

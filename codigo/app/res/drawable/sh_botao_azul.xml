@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector android:layout_width="40.0dip" android:layout_height="12.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false">
+        <shape>
+            <solid android:color="#ff021623" />
+            <stroke android:width="@dimen/button_stroke_w" android:color="@color/branco" />
+            <corners android:radius="10.0dip" />
+        </shape>
+    </item>
+    <item android:state_pressed="true">
+        <shape>
+            <solid android:color="#ff0c3857" />
+            <stroke android:width="@dimen/button_stroke_w" android:color="#ff0c3857" />
+            <corners android:radius="10.0dip" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <gradient android:startColor="#ff021623" android:endColor="#ff021623" android:angle="270.0" />
+            <stroke android:width="@dimen/button_stroke_w" android:color="#ff021623" />
+            <corners android:radius="10.0dip" />
+        </shape>
+    </item>
+</selector>

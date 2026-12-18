@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/principal_layout" android:background="@color/material_dark_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:id="@id/progressBar" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="6.0dip" android:max="100" android:progress="10" android:indeterminate="true" android:indeterminateTint="@color/verdeazul" android:indeterminateTintMode="src_atop" style="@android:style/Widget.DeviceDefault.Light.ProgressBar.Horizontal" />
+    <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:tag="mapa_novo_jogo" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <LinearLayout android:orientation="vertical" android:padding="0.0dip" android:visibility="invisible" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginBottom="0.0dip" android:importantForAccessibility="noHideDescendants">
+                <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/amarelo_texto" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip" android:text="@string/txt_escolha_times" />
+                <View android:layout_gravity="center" android:background="@color/amarelo_texto" android:layout_width="32.0dip" android:layout_height="2.0dip" android:layout_marginBottom="10.0dip" android:alpha="0.5" />
+                <Spinner android:gravity="center" android:layout_gravity="center" android:id="@id/spin_liga" android:background="@layout/spinner_back" android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_marginBottom="6.0dip" android:spinnerMode="dropdown" />
+                <Spinner android:gravity="center" android:layout_gravity="center" android:id="@id/spin_div" android:background="@layout/spinner_back" android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_marginBottom="6.0dip" android:spinnerMode="dropdown" />
+                <Spinner android:gravity="center" android:layout_gravity="center" android:id="@id/spin_time" android:background="@layout/spinner_back" android:layout_width="fill_parent" android:layout_height="44.0dip" android:spinnerMode="dropdown" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:background="@drawable/sh_card_main" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip">
+                <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/amarelo_texto" android:id="@id/textView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip" android:text="@string/txt_nome_tec" />
+                <EditText android:textColor="@color/branco" android:textColorHint="@color/cinzaclaro" android:gravity="center_vertical" android:id="@id/id_tecnome" android:background="@drawable/sh_card_lista" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginBottom="12.0dip" android:inputType="text" />
+                <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/amarelo_texto" android:id="@id/textView2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip" android:text="@string/txt_coach_nationality" />
+                <Spinner android:gravity="center" android:layout_gravity="center" android:id="@id/spin_nacionalidade" android:background="@layout/spinner_back" android:layout_width="fill_parent" android:layout_height="44.0dip" android:spinnerMode="dropdown" />
+            </LinearLayout>
+            <CheckBox android:textColor="@color/amarelo_texto" android:id="@id/cktimerandom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" android:text="@string/timerand" android:buttonTint="@color/amarelo_texto" />
+            <Button android:textColor="@color/branco" android:id="@id/bt_iniciar" android:layout_width="fill_parent" android:layout_height="50.0dip" android:text="@string/txt_start_game" android:onClick="iniciarJogo" style="@style/padrao_bt_main_azul" />
+            <ImageView android:layout_gravity="center_horizontal" android:id="@id/img_escudo_time" android:layout_width="120.0dip" android:layout_height="120.0dip" android:layout_marginTop="12.0dip" android:scaleType="fitCenter" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

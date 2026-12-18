@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="@dimen/margem10dp" android:paddingBottom="@dimen/margem10dp" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TableLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:stretchColumns="4"
+      xmlns:android="http://schemas.android.com/apk/res/android">
+        <TableRow android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="@dimen/margem5dp">
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/bege_claro" android:gravity="center_horizontal" android:id="@id/txtCampAno" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margem5dp" android:layout_weight="1.0" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_champion" />
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/txtCampCampeao" android:paddingLeft="@dimen/margem5dp" android:paddingTop="@dimen/margem2dp" android:paddingBottom="@dimen/margem2dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem5dp" android:layout_weight="4.0" />
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/txtCampTecCampeao" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem5dp" android:layout_weight="3.5" />
+        </TableRow>
+        <TableRow android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margem5dp" android:layout_weight="1.0" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_vice" />
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/txtCampViceCampeao" android:paddingLeft="@dimen/margem5dp" android:paddingTop="@dimen/margem2dp" android:paddingBottom="@dimen/margem2dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem5dp" android:layout_weight="4.0" />
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/txtCampTecViceCampeao" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem5dp" android:layout_weight="3.5" />
+        </TableRow>
+    </TableLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem5dp">
+        <ImageView android:layout_gravity="center" android:paddingLeft="@dimen/margem10dp" android:paddingRight="@dimen/margem5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:src="@drawable/ic_chuteira" />
+        <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/txtCampArt" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="5.0" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/laybolaouro" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem5dp">
+        <ImageView android:layout_gravity="center" android:id="@id/campimgbola" android:paddingLeft="@dimen/margem10dp" android:paddingRight="@dimen/margem5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem30dp" android:src="@drawable/ic_bolaouro" />
+        <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/txtCampBolaOuro" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="5.0" />
+    </LinearLayout>
+</LinearLayout>

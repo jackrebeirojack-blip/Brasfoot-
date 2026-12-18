@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@drawable/fundo" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/sh_back_grad_azul_borda" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="20.0dip">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/margem5dp">
+            <Button android:id="@id/bthistoricotec" android:paddingTop="@dimen/margem10dp" android:paddingBottom="@dimen/margem10dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/teamhistory" android:layout_weight="1.0" style="@style/padrao_btnavigatorIgrok" />
+            <Button android:id="@id/bttrofeustec" android:paddingTop="@dimen/margem10dp" android:paddingBottom="@dimen/margem10dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/titles2" android:layout_weight="1.0" style="@style/padrao_btnavigatorIgrokCinza" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/tam_texto16" android:textStyle="bold" android:textColor="@color/amarelo_texto" android:gravity="center" android:id="@id/txtNomeTec" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/laycabtec" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:layout_gravity="bottom" android:id="@id/txthAno" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.5" />
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:layout_gravity="bottom" android:id="@id/txthTime" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="8.0" />
+            <TextView android:gravity="center" android:layout_gravity="center" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/abr_matches" android:layout_weight="1.5" />
+            <TextView android:gravity="center" android:layout_gravity="center" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/abr_victories" android:layout_weight="1.5" />
+            <TextView android:gravity="center" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/abr_losses" android:layout_weight="1.5" />
+            <TextView android:gravity="center" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/abr_coach_percent_vic" android:layout_weight="1.5" />
+            <TextView android:gravity="center" android:layout_gravity="center" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/abr_titles" android:layout_weight="1.5" />
+        </LinearLayout>
+        <ListView android:id="@id/lvStatsTec" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="3.0" />
+        <ListView android:id="@id/lvtitulos" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="@dimen/margem5dp" android:layout_weight="2.0" />
+    </LinearLayout>
+</LinearLayout>

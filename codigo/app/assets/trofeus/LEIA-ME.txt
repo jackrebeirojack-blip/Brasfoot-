@@ -1,0 +1,19 @@
+SALA DE TROFEUS - imagens (PNG com fundo transparente, ideal ~800x1000, sem margem)
+
+Ordem de busca de cada taca:
+ 1. assets/trofeus/<chave>.png    (o que voce colocar aqui vale primeiro)
+ 2. drawable oficial do jogo com o mesmo nome (res/drawable/tr_*.png|webp, os da tela "Titulos")
+ 3. assets/trofeus/t<tipo>.png    (t0 Libertadores, t1 Champions, t2 Mundial, t3 continental, t4 copa, t5 liga, t6 estadual)
+ 4. desenho vetorial
+
+A <chave> e' o nome do drawable oficial que a competicao usa:
+  tr_libertadores, tr_sulamericana, tr_recopasul, tr_mundial, tr_supermundial, tr_ligacampeoes, tr_ligaeuropa,
+  tr_ligaconferencia, tr_recopauefa, tr_copanordeste, tr_copaverde, tr_copasul, tr_copapaulista, tr_copario,
+  tr_nac_<id do pais> (liga nacional da 1a divisao), tr_copa_<id do pais> (copa nacional), tr_supercopa_<id do pais>,
+  tr_nac_<id do pais>_<divisao> (liga nacional da 2a, 3a ou 4a divisao; ex.: tr_nac_29_2 = Serie B, _3 = Serie C, _4 = Serie D;
+  se nao existir, cai em tr_div<divisao> e depois em tr_nacional),
+  tr_est_<id do estado> (estaduais), e os genericos tr_nacional, tr_copa, tr_recopapais, tr_estadualgenerico.
+Para achar o id do pais/estado, abra res/drawable/tr_nac_<id>.png (ou tr_est_<id>.png) e veja qual taca e'.
+Se a competicao nao casar com nenhum drawable, a chave e' o nome normalizado dela (ex.: copa_do_brasil).
+
+historia.txt: titulos de antes da carreira (formato explicado no proprio arquivo; fonte em tools/historia_trofeus.txt).

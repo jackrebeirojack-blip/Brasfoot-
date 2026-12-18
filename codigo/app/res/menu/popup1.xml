@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_m_times" android:id="@id/m1_times" android:title="@string/menu_squads" />
+    <item android:id="@id/m1_estadio" android:title="@string/menu_stadium" />
+    <item android:id="@id/m1_juniores" android:title="@string/menu_youth" />
+    <item android:id="@id/m1_procura" android:title="@string/menu_search" />
+    <item android:id="@id/m1_financas" android:title="@string/menu_finances" />
+</menu>

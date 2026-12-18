@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppBaseTheme" parent="@android:style/Theme.Holo.Light.DarkActionBar" />
+    <style name="AppTheme" parent="@style/AppBaseTheme" />
+    <style name="FullscreenActionBarStyle" parent="@android:style/Widget.Holo.ActionBar">
+        <item name="android:background">@color/black_overlay</item>
+    </style>
+    <style name="FullscreenTheme" parent="@android:style/Theme.NoTitleBar">
+        <item name="android:windowBackground">@null</item>
+        <item name="android:actionBarStyle">@style/FullscreenActionBarStyle</item>
+        <item name="android:windowActionBarOverlay">true</item>
+        <item name="metaButtonBarButtonStyle">?android:buttonBarButtonStyle</item>
+        <item name="metaButtonBarStyle">?android:buttonBarStyle</item>
+    </style>
+    <style name="SeekBarColor" parent="@android:style/Theme.Light">
+        <item name="android:colorForeground">#0036ae77</item>
+    </style>
+    <style name="TransparentProgressDialog" parent="@android:style/Theme.Dialog">
+        <item name="android:windowBackground">@drawable/dlg_bg</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowTitleStyle">@null</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Dialog</item>
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowSoftInputMode">adjustPan</item>
+    </style>
+    <style name="padrao_bt">
+        <item name="android:textSize">@dimen/tam_texto18</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/textocorbotao</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/sh_botao</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">@dimen/botao_h</item>
+        <item name="android:layout_marginLeft">0.0dip</item>
+        <item name="android:layout_marginTop">@dimen/margem4dp</item>
+        <item name="android:layout_marginRight">0.0dip</item>
+    </style>
+    <style name="padrao_bt2">
+        <item name="android:textSize">@dimen/tam_texto18</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#ff000000</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/sh_botao2</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">@dimen/botao_h</item>
+        <item name="android:layout_marginLeft">0.0dip</item>
+        <item name="android:layout_marginTop">@dimen/margem4dp</item>
+        <item name="android:layout_marginRight">0.0dip</item>
+    </style>
+    <style name="padrao_btAzul">
+        <item name="android:textSize">@dimen/tam_texto18</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/branco</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/sh_botao_azul</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">@dimen/botao_h</item>
+        <item name="android:layout_marginLeft">0.0dip</item>
+        <item name="android:layout_marginTop">@dimen/margem4dp</item>
+        <item name="android:layout_marginRight">0.0dip</item>
+    </style>
+    <style name="padrao_btBlack">
+        <item name="android:textSize">@dimen/tam_texto18</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/amarelo_texto</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/sh_botao_black</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">@dimen/botao_h</item>
+        <item name="android:layout_marginLeft">0.0dip</item>
+        <item name="android:layout_marginTop">@dimen/margem4dp</item>
+        <item name="android:layout_marginRight">0.0dip</item>
+    </style>
+    <style name="padrao_bt_novo">
+        <item name="android:textSize">@dimen/tam_texto18</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/textocorbotao</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/sh_botao_padraonovo</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">@dimen/botao_h</item>
+        <item name="android:layout_marginLeft">0.0dip</item>
+        <item name="android:layout_marginTop">@dimen/margem4dp</item>
+        <item name="android:layout_marginRight">0.0dip</item>
+    </style>
+    <style name="padrao_btnavigator">
+        <item name="android:textSize">@dimen/tam_texto18</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/sh_botao2</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">@dimen/botao_h</item>
+        <item name="android:layout_marginLeft">0.0dip</item>
+        <item name="android:layout_marginTop">@dimen/margem4dp</item>
+        <item name="android:layout_marginRight">0.0dip</item>
+    </style>
+    <style name="padrao_btnavigatorCinza">
+        <item name="android:textSize">@dimen/tam_texto18</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@layout/shape_cinza</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">@dimen/botao_h</item>
+        <item name="android:layout_marginLeft">0.0dip</item>
+        <item name="android:layout_marginTop">@dimen/margem4dp</item>
+        <item name="android:layout_marginRight">0.0dip</item>
+    </style>
+    <style name="padrao_btnavigatorIgrok">
+        <item name="android:textSize">@dimen/tam_texto14</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/branco</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@color/azul_grad6</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">@dimen/botao_h</item>
+        <item name="android:layout_marginLeft">0.0dip</item>
+        <item name="android:layout_marginTop">@dimen/margem4dp</item>
+        <item name="android:layout_marginRight">0.0dip</item>
+    </style>
+    <style name="padrao_btnavigatorIgrokCinza">
+        <item name="android:textSize">@dimen/tam_texto14</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@layout/shape_cinza</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">@dimen/botao_h</item>
+        <item name="android:layout_marginLeft">0.0dip</item>
+        <item name="android:layout_marginTop">@dimen/margem4dp</item>
+        <item name="android:layout_marginRight">0.0dip</item>
+    </style>
+    <style name="popStyle">
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:itemBackground">@color/azul_principal</item>
+    </style>
+    <style name="texto_10_branco">
+        <item name="android:textSize">@dimen/tam_texto10</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/gelo_texto</item>
+        <item name="android:gravity">left</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_marginLeft">0.0dip</item>
+        <item name="android:layout_marginTop">0.0dip</item>
+        <item name="android:layout_marginRight">0.0dip</item>
+    </style>
+    <style name="texto_11_branco">
+        <item name="android:textSize">@dimen/tam_texto11</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/gelo_texto</item>
+        <item name="android:gravity">left</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_marginLeft">0.0dip</item>
+        <item name="android:layout_marginTop">0.0dip</item>
+        <item name="android:layout_marginRight">0.0dip</item>
+    </style>
+    <style name="texto_11_branco_simples">
+        <item name="android:textSize">@dimen/tam_texto11</item>
+        <item name="android:textColor">@color/gelo_texto</item>
+        <item name="android:gravity">left</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_marginLeft">0.0dip</item>
+        <item name="android:layout_marginTop">0.0dip</item>
+        <item name="android:layout_marginRight">0.0dip</item>
+    </style>
+    <style name="texto_bold_amarelo">
+        <item name="android:textSize">@dimen/tam_texto12</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/amarelo_texto</item>
+        <item name="android:gravity">left</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_marginLeft">0.0dip</item>
+        <item name="android:layout_marginTop">0.0dip</item>
+        <item name="android:layout_marginRight">0.0dip</item>
+    </style>
+    <style name="padrao_bt_main">
+        <item name="android:textSize">@dimen/tam_texto18</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/branco</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/sh_botao_main</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">56.0dip</item>
+        <item name="android:layout_marginLeft">0.0dip</item>
+        <item name="android:layout_marginTop">8.0dip</item>
+        <item name="android:layout_marginRight">0.0dip</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+    <style name="padrao_bt_main_azul">
+        <item name="android:textSize">@dimen/tam_texto16</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/branco</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/sh_botao_main_azul</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">50.0dip</item>
+        <item name="android:layout_marginLeft">0.0dip</item>
+        <item name="android:layout_marginTop">6.0dip</item>
+        <item name="android:layout_marginRight">0.0dip</item>
+    </style>
+    <style name="BfDialogTitle" parent="@android:style/TextAppearance.Holo.DialogWindowTitle">
+        <item name="android:textSize">18.0sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/dlg_gold</item>
+    </style>
+    <style name="BfDialogButton" parent="@android:style/Widget.Holo.Button.Borderless.Small">
+        <item name="android:textSize">15.0sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/dlg_gold</item>
+        <item name="android:background">@drawable/dlg_btn</item>
+        <item name="android:minHeight">46.0dip</item>
+    </style>
+    <style name="BfDialog" parent="@android:style/Theme.Holo.Dialog">
+        <item name="android:backgroundDimAmount">0.72</item>
+        <item name="android:textColorPrimary">@color/dlg_ice</item>
+        <item name="android:textColorSecondary">@color/dlg_dim</item>
+        <item name="android:windowBackground">@drawable/dlg_bg</item>
+        <item name="android:windowTitleStyle">@style/BfDialogTitle</item>
+        <item name="android:textColorAlertDialogListItem">@color/dlg_ice</item>
+        <item name="android:dividerVertical">@drawable/dlg_divider</item>
+        <item name="android:dividerHorizontal">@drawable/dlg_divider</item>
+        <item name="android:buttonBarButtonStyle">@style/BfDialogButton</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="BfTheme" parent="@android:style/Theme.NoTitleBar">
+        <item name="android:alertDialogTheme">@style/BfDialog</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>

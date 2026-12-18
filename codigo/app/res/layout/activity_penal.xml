@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/fundo" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/amarelo_texto" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem5dp" android:text="@string/penalty_kick" />
+    <ViewFlipper android:id="@id/flipPenal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="40.0">
+        <LinearLayout android:orientation="vertical" android:background="@drawable/sh_fundo60" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege" android:gravity="center" android:id="@id/txtpentimes" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" />
+            <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/gelo_texto" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="Ordem dos batedores" />
+            <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/gelo_texto" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/str_kicker_change_order" />
+            <ListView android:id="@id/lvpenal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginLeft="50.0dip" android:layout_marginTop="@dimen/margem5dp" android:layout_marginRight="50.0dip" android:layout_weight="1.0" />
+            <Button android:id="@id/btpenal" android:paddingTop="@dimen/margem5dp" android:paddingBottom="@dimen/margem5dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/bt_start_penalties" style="@style/padrao_bt" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:background="@drawable/sh_fundo60" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/margem10dp">
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:weightSum="10.0">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layLeft" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="4.0">
+                    <TextView android:textSize="@dimen/tam_texto14" android:gravity="center|top" android:id="@id/penteam1" android:paddingTop="@dimen/margem4dp" android:layout_width="fill_parent" android:layout_height="@dimen/teamheight" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/layMeio" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="2.0">
+                    <TextView android:textSize="24.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center|top" android:id="@id/penplacar" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="0x0" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layRight" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="4.0">
+                    <TextView android:textSize="@dimen/tam_texto14" android:gravity="center|top" android:id="@id/penteam2" android:paddingTop="@dimen/margem4dp" android:layout_width="fill_parent" android:layout_height="@dimen/teamheight" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/amarelo_texto" android:gravity="center|top" android:id="@id/infobatida" android:paddingTop="@dimen/margem4dp" android:layout_width="fill_parent" android:layout_height="@dimen/teamheight" />
+            <ListView android:id="@id/lvbatidas" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="30.0dip" android:layout_marginRight="30.0dip" />
+        </LinearLayout>
+    </ViewFlipper>
+    <Button android:id="@id/btpencont" android:paddingTop="@dimen/margem5dp" android:paddingBottom="@dimen/margem5dp" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/continuar" android:layout_weight="1.0" style="@style/padrao_bt" />
+</LinearLayout>

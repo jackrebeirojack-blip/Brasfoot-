@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/material_dark_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:paddingLeft="10.0dip" android:paddingTop="8.0dip" android:paddingRight="10.0dip" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/amarelo_texto" android:gravity="center" android:id="@id/textView13" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="💰 FINANÇAS" />
+            <LinearLayout android:orientation="vertical" android:background="@drawable/bg_card_copa" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip">
+                <TextView android:textSize="19.0sp" android:textStyle="bold" android:textColor="@color/amarelo_texto" android:id="@id/totalmoney" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/finances_money" />
+                <TextView android:textSize="13.0sp" android:textColor="@color/branco80" android:id="@id/totalsalario" android:paddingTop="4.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/finances_salary_total" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/laycont" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:background="@drawable/bg_card_conference" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip">
+                    <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#ff4fd37a" android:id="@id/textView33" android:paddingBottom="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="⬆ RECEITAS DA TEMPORADA" />
+                    <LinearLayout android:orientation="horizontal" android:paddingTop="5.0dip" android:paddingBottom="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/branco" android:id="@id/in_ingresso" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="🎟 Ingressos" android:layout_weight="1.0" />
+                        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ff4fd37a" android:gravity="end" android:id="@id/in_ingressoR" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="valor" />
+                    </LinearLayout>
+                    <View android:background="#22ffffff" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+                    <LinearLayout android:orientation="horizontal" android:paddingTop="5.0dip" android:paddingBottom="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/branco" android:id="@id/in_venda" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="🔁 Venda de jogadores" android:layout_weight="1.0" />
+                        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ff4fd37a" android:gravity="end" android:id="@id/in_vendaR" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="valor" />
+                    </LinearLayout>
+                    <View android:background="#22ffffff" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+                    <LinearLayout android:orientation="horizontal" android:paddingTop="5.0dip" android:paddingBottom="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/branco" android:id="@id/in_premio" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="🏆 Prêmios" android:layout_weight="1.0" />
+                        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ff4fd37a" android:gravity="end" android:id="@id/in_premioR" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="valor" android:layout_weight="1.6" />
+                    </LinearLayout>
+                    <View android:background="#55ffffff" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="2.0dip" />
+                    <LinearLayout android:orientation="horizontal" android:paddingTop="7.0dip" android:paddingBottom="2.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/branco" android:id="@id/in_total" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="Total de receitas" android:layout_weight="1.0" />
+                        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ff4fd37a" android:gravity="end" android:id="@id/in_totalR" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="valor" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:background="@drawable/bg_card_europa" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip">
+                    <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#ffff7b7b" android:id="@id/textView34" android:paddingBottom="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="⬇ DESPESAS DA TEMPORADA" />
+                    <LinearLayout android:orientation="horizontal" android:paddingTop="5.0dip" android:paddingBottom="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/branco" android:id="@id/out_venda" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="🔁 Compra de jogadores" android:layout_weight="1.0" />
+                        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ffff7b7b" android:gravity="end" android:id="@id/out_vendaR" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="valor" />
+                    </LinearLayout>
+                    <View android:background="#22ffffff" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+                    <LinearLayout android:orientation="horizontal" android:paddingTop="5.0dip" android:paddingBottom="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/branco" android:id="@id/out_estadio" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="🏟 Estádio" android:layout_weight="1.0" />
+                        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ffff7b7b" android:gravity="end" android:id="@id/out_estadioR" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="valor" />
+                    </LinearLayout>
+                    <View android:background="#22ffffff" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+                    <LinearLayout android:orientation="horizontal" android:paddingTop="5.0dip" android:paddingBottom="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/branco" android:id="@id/out_salario" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="💼 Salários" android:layout_weight="1.0" />
+                        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ffff7b7b" android:gravity="end" android:id="@id/out_salarioR" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="valor" />
+                    </LinearLayout>
+                    <View android:background="#22ffffff" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+                    <LinearLayout android:orientation="horizontal" android:paddingTop="5.0dip" android:paddingBottom="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/branco" android:id="@id/out_juros" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="🏦 Juros de empréstimo" android:layout_weight="1.0" />
+                        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ffff7b7b" android:gravity="end" android:id="@id/out_jurosoR" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="valor" />
+                    </LinearLayout>
+                    <View android:background="#22ffffff" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+                    <LinearLayout android:orientation="horizontal" android:paddingTop="5.0dip" android:paddingBottom="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/branco" android:id="@id/out_multa" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="✂ Multas de rescisão" android:layout_weight="1.0" />
+                        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ffff7b7b" android:gravity="end" android:id="@id/out_multaR" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="valor" />
+                    </LinearLayout>
+                    <View android:background="#22ffffff" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+                    <LinearLayout android:orientation="horizontal" android:paddingTop="5.0dip" android:paddingBottom="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/branco" android:id="@id/out_muisc" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="📦 Diversos (CT, base, amistosos…)" android:layout_weight="1.0" />
+                        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ffff7b7b" android:gravity="end" android:id="@id/out_miscR" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="valor" />
+                    </LinearLayout>
+                    <View android:background="#55ffffff" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="2.0dip" />
+                    <LinearLayout android:orientation="horizontal" android:paddingTop="7.0dip" android:paddingBottom="2.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/branco" android:id="@id/out_total" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="Total de despesas" android:layout_weight="1.0" />
+                        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffff7b7b" android:gravity="end" android:id="@id/out_totalR" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="valor" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:background="@drawable/bg_card_copa" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip">
+                    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/amarelo_texto" android:id="@id/finsaldo" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="💰 Saldo da temporada" android:layout_weight="1.0" />
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/amarelo_texto" android:gravity="end" android:id="@id/finsaldoR" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="valor" />
+                    </LinearLayout>
+                    <TextView android:textSize="12.0sp" android:textColor="@color/branco80" android:gravity="center" android:id="@id/txtFinBar" android:paddingTop="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:background="@drawable/sh_card_main" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip">
+                <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/amarelo_texto" android:id="@id/in_patro" android:paddingBottom="6.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🤝 PATROCÍNIO" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <ImageView android:id="@id/in_patro_logo" android:visibility="gone" android:layout_width="64.0dip" android:layout_height="64.0dip" android:layout_marginRight="12.0dip" android:scaleType="fitCenter" />
+                    <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/branco" android:id="@id/in_patro_nome" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="" android:layout_weight="1.0" />
+                </LinearLayout>
+                <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ff4fd37a" android:id="@id/in_patroR" android:paddingTop="6.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="valor" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:background="@drawable/sh_card_main" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip">
+                <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/amarelo_texto" android:paddingBottom="6.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🏦 EMPRÉSTIMO BANCÁRIO" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/branco" android:id="@id/infoemprestimo" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/borrowed_value" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/branco80" android:id="@id/infojuros" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/monthly_borrowed" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <Button android:textColor="@color/branco" android:id="@id/finanbt1" android:layout_width="0.0dip" android:layout_height="46.0dip" android:layout_marginRight="6.0dip" android:text="@string/finances_button_get_borrow" android:layout_weight="1.0" android:onClick="onClick1" style="@style/padrao_bt_main" />
+                    <Button android:textColor="@color/branco" android:id="@id/finanbt2" android:layout_width="0.0dip" android:layout_height="46.0dip" android:text="@string/finances_button_pay_borrow" android:layout_weight="1.0" android:onClick="onClick2" style="@style/padrao_bt_main" />
+                </LinearLayout>
+                <TextView android:gravity="center" android:id="@id/infotxt" android:paddingTop="5.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/layTop" android:background="@drawable/sh_back_grad_azul_borda" android:padding="@dimen/margem5dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/margem5dp">
+        <TextView android:textStyle="bold" android:textColor="@color/branco" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem10dp" android:text="@string/buy_player" />
+        <TextView android:textSize="@dimen/tam_texto18" android:textStyle="bold" android:textColor="@color/bege_claro" android:gravity="center" android:id="@id/txtNomeJ" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="João da Silva" />
+        <TableLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem10dp" android:layout_marginTop="@dimen/margem10dp" android:stretchColumns="1">
+            <TableRow android:paddingBottom="@dimen/margem10dp">
+                <TextView android:textSize="@dimen/tam_texto16" android:textColor="@color/branco" android:gravity="center" android:id="@id/txtNomePosicao" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Goleiro (lado direiro)" />
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <ImageView android:layout_gravity="center" android:id="@id/paisImg3" android:layout_width="@dimen/flag_s" android:layout_height="@dimen/flag_s" android:src="@drawable/flag_100" />
+                    <TextView android:textSize="@dimen/tam_texto16" android:textColor="@color/branco" android:layout_gravity="center_vertical" android:id="@id/txtnomePais" android:paddingLeft="@dimen/margem5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Paraguai" />
+                </LinearLayout>
+            </TableRow>
+            <TableRow>
+                <TextView android:textSize="@dimen/tam_texto10" android:textColor="@color/branco" android:gravity="start|bottom|center" android:id="@id/if_forca_title" android:layout_width="0.0dip" android:text="55" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/tam_texto10" android:textColor="@color/branco" android:gravity="start|bottom|center" android:id="@id/if_idade_title" android:layout_width="0.0dip" android:text="Força" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/tam_texto10" android:textColor="@color/branco" android:gravity="start|bottom|center" android:id="@id/if_valor_title" android:layout_width="0.0dip" android:text="Valor atual" android:layout_weight="1.0" />
+            </TableRow>
+            <TableRow android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege_claro" android:gravity="start" android:id="@id/if_forca_valor" android:layout_width="0.0dip" android:text="34" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege_claro" android:gravity="start" android:id="@id/if_idade_valor" android:layout_width="0.0dip" android:text="Idade" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege_claro" android:gravity="start" android:id="@id/if_valor_valor" android:layout_width="0.0dip" android:text="Valor atual" android:layout_weight="1.0" />
+            </TableRow>
+            <TableRow android:layout_marginTop="@dimen/margem10dp">
+                <TextView android:textSize="@dimen/tam_texto10" android:textColor="@color/branco" android:gravity="start|bottom|center" android:id="@id/if_carac_title" android:layout_width="0.0dip" android:text="Valor atual" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/tam_texto10" android:textColor="@color/branco" android:gravity="start|bottom|center" android:id="@id/if_energia_title" android:layout_width="0.0dip" android:text="Valor atual" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/tam_texto10" android:textColor="@color/branco" android:gravity="start|bottom|center" android:id="@id/if_salario_title" android:layout_width="0.0dip" android:text="salário" android:layout_weight="1.0" />
+            </TableRow>
+            <TableRow android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege_claro" android:gravity="start" android:id="@id/if_carac_valor" android:layout_width="0.0dip" android:text="Valor atual" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege_claro" android:gravity="start" android:id="@id/if_energia_valor" android:layout_width="0.0dip" android:text="Valor atual" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/tam_texto14" android:textColor="@color/bege_claro" android:gravity="start" android:id="@id/if_salario_valor" android:layout_width="0.0dip" android:text="salário" android:layout_weight="1.0" />
+            </TableRow>
+        </TableLayout>
+        <LinearLayout android:orientation="vertical" android:background="@drawable/sh_back_grad_azul_borda" android:padding="@dimen/margem5dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/margem5dp">
+            <TextView android:textSize="14.0dip" android:textColor="@color/branco" android:gravity="center" android:id="@id/txttimeOferta" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/margem5dp" android:text="TextView" />
+            <TextView android:textSize="14.0dip" android:textColor="@color/amarelo_texto" android:gravity="center" android:id="@id/txtvalorOferta" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/margem5dp" android:text="TextView" />
+            <RadioGroup android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="50.0dip" android:layout_marginTop="20.0dip" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margem10dp">
+                <Button android:id="@id/btcancelOferta" android:paddingTop="@dimen/margem10dp" android:paddingBottom="@dimen/margem10dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem10dp" android:layout_marginRight="@dimen/margem2dp" android:text="@string/bt_refuse" android:layout_weight="1.0" style="@style/padrao_btAzul" />
+                <Button android:id="@id/btAceitaOferta" android:paddingTop="@dimen/margem10dp" android:paddingBottom="@dimen/margem10dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem2dp" android:layout_marginRight="@dimen/margem10dp" android:text="@string/bt_sell" android:layout_weight="1.0" style="@style/padrao_btAzul" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,46 @@
+# SuperBrasfoot PRO - altitude dos estadios (m). chaveEscudo|metros|cidade|estadio. Efeito so em jogo continental.
+alwaysready_bol|4082|El Alto|Municipal de El Alto
+bolivar_bol|3637|La Paz|Hernando Siles
+thestrongest_bol|3637|La Paz|Hernando Siles
+clubrealpotosÃ­_bol|3900|Potosí|Víctor Agustín Ugarte
+nacionalpotosi_bol|3900|Potosí|Víctor Agustín Ugarte
+realoruro_bol|3735|Oruro|Jesús Bermúdez
+sanjose_bol|3735|Oruro|Jesús Bermúdez
+clubaurora_bol|2558|Cochabamba|Félix Capriles
+jorgewil_bol|2558|Cochabamba|Félix Capriles
+indeppetro_ba_bol|2810|Sucre|Olímpico Patria
+ldu_equ|2850|Quito|Rodrigo Paz Delgado
+aucas_equ|2850|Quito|Gonzalo Pozo Ripalda
+univcatolicaquito_equ|2850|Quito|Olímpico Atahualpa
+independiente_equ|2500|Sangolquí|Banco Guayaquil
+deportivocuenca_equ|2560|Cuenca|Alejandro Serrano Aguilar
+macara_equ|2577|Ambato|Bellavista
+tecnico_equ|2577|Ambato|Bellavista
+mushucruna_equ|2577|Ambato|Bellavista
+cumbaya_equ|2350|Cumbayá|Olímpico Atahualpa
+gualaceo_equ|2230|Gualaceo|Gerardo León Pozo
+millionarios_col|2640|Bogotá|El Campín
+santafe_col|2640|Bogotá|El Campín
+fortaleza_col|2640|Bogotá|El Campín
+interbogota_col|2640|Bogotá|El Campín
+boyaca_col|2820|Tunja|La Independencia
+deportivopasto_col|2527|Pasto|Departamental Libertad
+oncecaldas_col|2150|Manizales|Palogrande
+rionegro_col|2125|Rionegro|Alberto Grisales
+cienciano_per|3399|Cusco|Garcilaso de la Vega
+cuscofcba_per|3399|Cusco|Garcilaso de la Vega
+depgarcilaso_ba_per|3399|Cusco|Garcilaso de la Vega
+sporthuncayo_per|3259|Huancayo|Huancayo
+fccajamarca_per|2750|Cajamarca|Héroes de San Ramón
+utc_per|2750|Cajamarca|Héroes de San Ramón
+ayacucho_per|2746|Ayacucho|Ciudad de Cumaná
+tarma_per|3050|Tarma|Unión Tarma
+melgar_per|2335|Arequipa|Monumental de la UNSA
+america_mex|2240|Cidade do México|Azteca
+cruzazul_mex|2240|Cidade do México|Azteca
+pumasunam_mex|2240|Cidade do México|Olímpico Universitario
+toluca_mex|2660|Toluca|Nemesio Díez
+pachuca_mex|2400|Pachuca|Hidalgo
+hidalgo_mex|2400|Pachuca|Hidalgo
+puebla_mex|2135|Puebla|Cuauhtémoc
+mineroszacatecas_mex|2440|Zacatecas|Carlos Vega Villalba

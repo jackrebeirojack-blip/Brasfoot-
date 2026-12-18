@@ -1,0 +1,1321 @@
+# Sedes das finais (cidade da animacao antes da partida). Formato:
+#   <chave>|<ano>|<cidade>|<estadio>|<perfil>
+# chave: libertadores, sulamericana, champions, europaleague, conference
+# perfil da cidade: 0 = torres altas no centro, 1 = orla/agua, 2 = media, 3 = baixa e espalhada
+# Ano sem linha propria: o jogo roda a lista da chave (ano - primeiro ano) e repete.
+# Confirmadas pelas confederacoes: Champions 2026 Budapeste e 2027 Madri; Europa League 2026 Istambul e 2027 Frankfurt;
+# Conference 2026 Leipzig e 2027 Istambul. As demais (Libertadores/Sul-Americana 2026+, Europa 2028+) sao previsao
+# de rodizio - basta trocar a linha quando a sede oficial sair.
+# Estadio neutro da Copa do Brasil e sedes do Super Mundial: linhas "estadio|<nome>|<cidade>|<perfil>"
+# e "cidade|<cidade>|<estadio>|<perfil>" mais abaixo.
+libertadores|2026|Montevidéu|Estádio Centenário|1
+libertadores|2027|Buenos Aires|Estádio Monumental|0
+libertadores|2028|Rio de Janeiro|Maracanã|1
+libertadores|2029|Lima|Estádio Monumental|2
+libertadores|2030|Santiago|Estádio Nacional|2
+libertadores|2031|Guayaquil|Estádio Monumental|1
+sulamericana|2026|Assunção|La Nueva Olla|3
+sulamericana|2027|Córdoba|Mario Alberto Kempes|2
+sulamericana|2028|Brasília|Mané Garrincha|2
+sulamericana|2029|Montevidéu|Estádio Centenário|1
+sulamericana|2030|Quito|Estádio Rodrigo Paz Delgado|2
+champions|2026|Budapeste|Puskás Aréna|1
+champions|2027|Madri|Metropolitano|0
+champions|2028|Londres|Wembley|0
+champions|2029|Munique|Allianz Arena|2
+champions|2030|Milão|San Siro|0
+europaleague|2026|Istambul|Tüpraş Stadyumu|1
+europaleague|2027|Frankfurt|Deutsche Bank Park|0
+europaleague|2028|Sevilha|La Cartuja|2
+europaleague|2029|Dublin|Aviva Stadium|1
+europaleague|2030|Bilbao|San Mamés|1
+conference|2026|Leipzig|Red Bull Arena|2
+conference|2027|Istambul|Başakşehir|1
+conference|2028|Praga|Fortuna Arena|2
+conference|2029|Atenas|Estádio Olímpico|2
+conference|2030|Tirana|Arena Kombëtare|3
+cidade|Jeddah|King Abdullah Sports City|0
+cidade|Casablanca|Grand Stade Hassan II|2
+cidade|Cidade do México|Estádio Azteca|0
+estadio|Maracanã|Rio de Janeiro|1
+estadio|Mané Garrincha|Brasília|2
+estadio|Morumbi|São Paulo|0
+estadio|MorumBIS|São Paulo|0
+estadio|Neo Química Arena|São Paulo|0
+estadio|Allianz Parque|São Paulo|0
+estadio|Arena do Grêmio|Porto Alegre|1
+estadio|Beira-Rio|Porto Alegre|1
+estadio|Mineirão|Belo Horizonte|2
+estadio|Arena MRV|Belo Horizonte|2
+estadio|Arena Castelão|Fortaleza|1
+estadio|Castelão|Fortaleza|1
+estadio|Arena Fonte Nova|Salvador|1
+estadio|Arena Pernambuco|Recife|1
+estadio|Arena da Baixada|Curitiba|2
+estadio|Ligga Arena|Curitiba|2
+estadio|Nilton Santos|Rio de Janeiro|1
+estadio|Engenhão|Rio de Janeiro|1
+estadio|São Januário|Rio de Janeiro|1
+estadio|Vila Belmiro|Santos|1
+estadio|Arena Pantanal|Cuiabá|3
+estadio|Arena da Amazônia|Manaus|2
+estadio|Mangueirão|Belém|2
+estadio|Serra Dourada|Goiânia|2
+estadio|Arena Corinthians|São Paulo|0
+# Finais com mando de campo (estaduais, nacionais em mata-mata): cidade pelo clube mandante
+#   clube|<chave do escudo>|<cidade>|<perfil>   e, se o clube nao estiver aqui, pela capital do estado:
+#   estado|<indice do estado>|<capital>|<perfil>
+clube|galvez_bra|Rio Branco|2
+clube|independencia_bra|Rio Branco|2
+clube|riobrancoac_bra|Rio Branco|2
+clube|santacruz-ac|Rio Branco|2
+clube|humaita|Porto Acre|3
+clube|andira_ac|Rio Branco|2
+clube|crb_bra|Maceió|1
+clube|asaarapiracaal_bra|Arapiraca|2
+clube|csa_bra|Maceió|1
+clube|cruzeiro_al|Arapiraca|2
+clube|igaci_al|Igaci|3
+clube|amazonas_am|Manaus|1
+clube|manauara_br|Manaus|1
+clube|manaus_bra|Manaus|1
+clube|nacional_am|Manaus|1
+clube|princesa_am|Manacapuru|3
+clube|ap_trem|Macapá|1
+clube|saojose_ap|Macapá|1
+clube|santos_ap|Macapá|1
+clube|macapa_ap|Macapá|1
+clube|ypiranga_ap|Macapá|1
+clube|amapa_bra|Macapá|1
+clube|bahia|Salvador|1
+clube|vitoria|Salvador|1
+clube|juazeirense_ba|Juazeiro|2
+clube|atleticoalagoinhas_bra|Alagoinhas|2
+clube|jacuipense_bra|Feira de Santana|2
+clube|vitoriaconquista_bra|Vitória da Conquista|2
+clube|galicia_ba|Salvador|1
+clube|atlantico_ba|Itabuna|2
+clube|conquistafc_ba|Camaçari|2
+clube|fluminenseba_bra|Feira de Santana|2
+clube|redencao_ba|Salvador|1
+clube|ypiranga_ba|Salvador|1
+clube|ceara_bra|Fortaleza|1
+clube|fortaleza|Fortaleza|1
+clube|florestace|Fortaleza|1
+clube|ferroviarioce_bra|Fortaleza|1
+clube|atleticoce_bra|Fortaleza|1
+clube|caucaiace_bra|Caucaia|2
+clube|maracana_ce|Maracanaú|2
+clube|pacajusce_bra|Pacajus|3
+clube|tirol_ce|Fortaleza|1
+clube|icasa_ce|Juazeiro do Norte|2
+clube|guaranidejuazeiro_ce|Juazeiro do Norte|2
+clube|caririce_bra|Juazeiro do Norte|2
+clube|gama_df_bra|Gama|2
+clube|brasiliense_bra|Taguatinga|2
+clube|capital_df_bra|Brasília|2
+clube|samambaia_bra|Samambaia|3
+clube|ceilandia|Ceilândia|2
+clube|brasilia_df_bra|Brasília|2
+clube|paranoa_bra|Paranoá|3
+clube|luziania_df_bra|Luziânia|3
+clube|taguatinga_df_bra|Taguatinga|2
+clube|guaradf_bra|Guará|3
+clube|santamaria_df_bra|Santa Maria|3
+clube|riobranco_es|Cariacica|2
+clube|vitóriaes_bra|Vitória|1
+clube|desportivaferroviaria_es|Cariacica|2
+clube|vilavelhense_es|Vila Velha|1
+clube|atleticogo_bra|Goiânia|2
+clube|goias|Goiânia|2
+clube|vilago|Goiânia|2
+clube|anapolisgo_bra|Anápolis|2
+clube|abecat|Catalão|2
+clube|cracgo_bra|Catalão|2
+clube|jataiense_go|Jataí|2
+clube|aparecidense_go|Aparecida de Goiânia|2
+clube|gremioanapolisgo_bra|Anápolis|2
+clube|inhumasgo_bra|Inhumas|3
+clube|anapolina_go|Anápolis|2
+clube|goiatubago_bra|Goiatuba|3
+clube|maranhaoma_bra|São Luís|1
+clube|samapaiocorrea_ma|São Luís|1
+clube|imperatriz_ma|Imperatriz|2
+clube|motoclubma_bra|São Luís|1
+clube|itzsport_bra|Imperatriz|2
+clube|expressinho_ma|São Luís|1
+clube|cruzeiro_bra|Belo Horizonte|2
+clube|atleticomg_bra|Belo Horizonte|2
+clube|athleticclub_mg|São João del-Rei|3
+clube|americamg_bra|Belo Horizonte|2
+clube|tombense_mg|Tombos|3
+clube|betimmg_bra|Betim|2
+clube|northmg_br|Montes Claros|2
+clube|uberlandia_ec|Uberlândia|2
+clube|caldense_bra|Poços de Caldas|2
+clube|ecdemocrata_mg|Governador Valadares|2
+clube|itabirito_mg|Itabirito|3
+clube|pousoalegre_mg|Pouso Alegre|2
+clube|urt_bra|Patos de Minas|2
+clube|villanovamg|Nova Lima|2
+clube|ipatinga_bra|Ipatinga|2
+clube|mamore_mg|Patos de Minas|2
+clube|boaesporte_bra|Varginha|2
+clube|democratasl_bra|Sete Lagoas|2
+clube|operarioms_bra|Campo Grande|2
+clube|corumbaense_ms|Corumbá|2
+clube|dourados_ms|Dourados|2
+clube|cuiaba_bra|Cuiabá|2
+clube|mixto_mt|Cuiabá|2
+clube|luverdensemt_bra|Lucas do Rio Verde|2
+clube|operariovg_mt|Várzea Grande|2
+clube|sinop_mt|Sinop|2
+clube|uniaorondonopolis_mt|Rondonópolis|2
+clube|acao_mt|Cuiabá|2
+clube|remo|Belém|1
+clube|paysandu|Belém|1
+clube|aguiapa_bra|Marabá|2
+clube|cameta_pa|Cametá|3
+clube|tunaluso_pa|Belém|1
+clube|bragantino_pa|Bragança|3
+clube|capitaopoco_pa|Capitão Poço|3
+clube|amazoniaindependente_br|Santarém|1
+clube|saoraimundo_pa|Santarém|1
+clube|paragominas_pa|Paragominas|3
+clube|ananindeua_bra|Ananindeua|2
+clube|botafogopb_bra|João Pessoa|1
+clube|campinensepb_bra|Campina Grande|2
+clube|serrabranca_pb|Patos|2
+clube|sousapb_bra|Sousa|2
+clube|trezepb_bra|Campina Grande|2
+clube|atleticopb_bra|Cajazeiras|2
+clube|serranopb|Campina Grande|2
+clube|sport|Recife|1
+clube|nautico|Recife|1
+clube|santa|Recife|1
+clube|retrope_bra|Camaragibe|2
+clube|maguary_pe|Recife|1
+clube|salgueirope_bra|Salgueiro|2
+clube|central_bra|Caruaru|2
+clube|ibis_pe|Paulista|2
+clube|america_pe|Recife|1
+clube|atleticopi|Teresina|2
+clube|fluminensepi_bra|Teresina|2
+clube|altos_pi|Altos|2
+clube|piaui_pi|Teresina|2
+clube|riverpi_bra|Teresina|2
+clube|atleticopr_bra|Curitiba|2
+clube|coritiba_bra|Curitiba|2
+clube|londrina_pr|Londrina|2
+clube|operario_pr|Ponta Grossa|2
+clube|maringapr|Maringá|2
+clube|azurizpr_bra|Pato Branco|3
+clube|cianorte_pr|Cianorte|3
+clube|fozdoiguacu_pr|Foz do Iguaçu|2
+clube|cascavel_pr|Cascavel|2
+clube|parana|Curitiba|2
+clube|galomaringa_pr|Maringá|2
+clube|uniaopr_bra|Francisco Beltrão|3
+clube|andraus_bra|Campo Largo|3
+clube|paranavai_pr|Paranavaí|3
+clube|toledopr_bra|Toledo|3
+clube|flarj|Rio de Janeiro|0
+clube|flurj|Rio de Janeiro|0
+clube|botafogorj_bra|Rio de Janeiro|0
+clube|vasco|Rio de Janeiro|0
+clube|voltaredondarj_bra|Volta Redonda|2
+clube|boavista_bra|Saquarema|3
+clube|madureira_bra|Rio de Janeiro|0
+clube|novaiguacu_rj|Nova Iguaçu|2
+clube|portuguesarj_bra|Rio de Janeiro|0
+clube|marica_rj|Maricá|3
+clube|sampaiocorreaqtt_bra|Saquarema|3
+clube|americarj_bra|Mesquita|2
+clube|americanorj_bra|Campos dos Goytacazes|2
+clube|bomsucesso_rj|Rio de Janeiro|0
+clube|friburguense_bra|Nova Friburgo|3
+clube|macaerj_bra|Macaé|1
+clube|goytacazrj|Campos dos Goytacazes|2
+clube|abcrn_bra|Natal|1
+clube|americarn|Natal|1
+clube|lagunarn|Natal|1
+clube|santacruzrn|Natal|1
+clube|alecrim_rn|Natal|1
+clube|guapore_bra|Rolim de Moura|3
+clube|portovelho|Porto Velho|2
+clube|gas_rr|Boa Vista|2
+clube|gremio|Porto Alegre|1
+clube|internacional_bra|Porto Alegre|1
+clube|juventude|Caxias do Sul|2
+clube|caxias|Caxias do Sul|2
+clube|ypiranga_rs|Erechim|2
+clube|novohamburgo_bra|Novo Hamburgo|2
+clube|brasilpelotas_bra|Pelotas|2
+clube|guaranyrs_bra|Bagé|2
+clube|monsoon_rs_bra|Porto Alegre|1
+clube|saojosers_bra|Porto Alegre|1
+clube|saoluiz_rs|Ijuí|2
+clube|esportivors_bra|Bento Gonçalves|2
+clube|passofundo_rs|Passo Fundo|2
+clube|pelotasrs_bra|Pelotas|2
+clube|bage_rs|Bagé|2
+clube|chapecoense_bra|Chapecó|2
+clube|criciuma_bra|Criciúma|2
+clube|avai_bra|Florianópolis|1
+clube|brusquesc_bra|Brusque|2
+clube|figueirense|Florianópolis|1
+clube|barra_sc|Itajaí|1
+clube|joinville|Joinville|2
+clube|santacatarina_cg_br|Rio do Sul|2
+clube|marciliodiassc_bra|Itajaí|1
+clube|fluminense_sc|Joinville|2
+clube|confianca_se|Aracaju|1
+clube|itabaiana_se|Itabaiana|2
+clube|americase_bra|Propriá|3
+clube|sergipe_se|Aracaju|1
+clube|lagarto_se|Lagarto|3
+clube|palmeiras|São Paulo|0
+clube|corinthians_bra|São Paulo|0
+clube|miirassol_sp|Mirassol|2
+clube|bragantino_bra|Bragança Paulista|2
+clube|santos|Santos|1
+clube|saopaulo_bra|São Paulo|0
+clube|novorinzontino_sp|Novo Horizonte|2
+clube|botafogosp_bra|Ribeirão Preto|2
+clube|pontepreta_bra|Campinas|2
+clube|saobernardo_sp|São Bernardo do Campo|2
+clube|guaranisp_bra|Campinas|2
+clube|ituano_sp|Itu|2
+clube|ferroviaria_sp|Araraquara|2
+clube|capivariano_bra|Capivari|3
+clube|portuguesa_bra|São Paulo|0
+clube|primavera_bra|Indaiatuba|2
+clube|interlimeirasp_bra|Limeira|2
+clube|veloclube_bra|Rio Claro|2
+clube|aguasantasp_bra|Diadema|2
+clube|juventus_sp|São Paulo|0
+clube|noroeste_bra|Bauru|2
+clube|oestesp_bra|Barueri|2
+clube|santoandre_sp|Santo André|2
+clube|saojosesp_bra|São José dos Campos|2
+clube|sertaozinho_sp|Sertãozinho|2
+clube|gremioprudente_cg_br|Presidente Prudente|2
+clube|linense_sp|Lins|2
+clube|saobento_bra|Sorocaba|2
+clube|votuporanguense_sp|Votuporanga|2
+clube|xvdepiracicaba_sp|Piracicaba|2
+clube|monteazul_sp|Monte Azul Paulista|3
+clube|rioclaro_sp|Rio Claro|2
+clube|taubate_sp|Taubaté|2
+clube|marilia_sp|Marília|2
+clube|uniaobarbarense_bra|Santa Bárbara d'Oeste|2
+clube|atlfrancanasp_bra|Franca|2
+clube|paulista_sp|Jundiaí|2
+clube|riobranco_sp|Americana|2
+clube|riopreto_sp|São José do Rio Preto|2
+clube|xvdejausp_bra|Jaú|2
+clube|osascofcsp_bra|Osasco|2
+clube|saocaetano_bra|São Caetano do Sul|2
+clube|barretos_sp|Barretos|2
+clube|taquaritingasp_bra|Taquaritinga|3
+clube|comercial_sp|Ribeirão Preto|2
+clube|mogimirim_bra|Mogi Mirim|2
+clube|araguaina_to|Araguaína|2
+clube|palmas_to|Palmas|2
+clube|uniaoaraguainense_br|Carmolândia|3
+estado|0|Rio Branco|2
+estado|1|Maceió|1
+estado|2|Macapá|1
+estado|3|Manaus|1
+estado|4|Salvador|1
+estado|5|Fortaleza|1
+estado|6|Brasília|2
+estado|7|Vitória|1
+estado|8|Goiânia|2
+estado|9|São Luís|1
+estado|10|Belo Horizonte|2
+estado|11|Campo Grande|2
+estado|12|Cuiabá|2
+estado|13|Belém|1
+estado|14|João Pessoa|1
+estado|15|Recife|1
+estado|16|Teresina|2
+estado|17|Curitiba|2
+estado|18|Rio de Janeiro|0
+estado|19|Natal|1
+estado|20|Porto Velho|2
+estado|21|Boa Vista|2
+estado|22|Porto Alegre|1
+estado|23|Florianópolis|1
+estado|24|Aracaju|1
+estado|25|São Paulo|0
+estado|26|Palmas|2
+# Clubes brasileiros de divisoes menores (2026-09-23): cidade propria em vez da capital do estado
+clube|adesgac_bra|Senador Guiomard|2
+clube|atletico_ac|Rio Branco|2
+clube|nauas_ac|Cruzeiro do Sul|2
+clube|saofrancisco_ac|Rio Branco|2
+clube|vascoac_bra|Rio Branco|2
+clube|ceoal_bra|Palmeira dos Índios|2
+clube|cseal_bra|Palmeira dos Índios|2
+clube|coruripe_al|Coruripe|1
+clube|depalianca_al|Maceió|1
+clube|dimensao_al|Maceió|1
+clube|ffsports_al|Maceió|1
+clube|jacyobaal_bra|Pão de Açúcar|2
+clube|miguelense_br|São Miguel dos Campos|2
+clube|muricial|Murici|2
+clube|penedense_al|Penedo|1
+clube|santarita_al|Boca da Mata|2
+clube|saodomingos_al|Maceió|1
+clube|zumbi_br|União dos Palmares|2
+clube|cliper_br|Manaus|1
+clube|iranduba_am|Iranduba|2
+clube|itacoatiara_am_br|Itacoatiara|1
+clube|Itacoatiara_am|Itacoatiara|1
+clube|operarioam_br|Manaus|1
+clube|parintins_bra|Parintins|1
+clube|penarol_am|Itacoatiara|1
+clube|rionegro_bra|Manaus|1
+clube|saoraimundoam_bra|Manaus|1
+clube|adec_ap_br|Macapá|1
+clube|cristal_ap|Macapá|1
+clube|cutiasap_br|Cutias|2
+clube|independente_ap|Macapá|1
+clube|juventus_ap_ba|Macapá|1
+clube|oratorio_ap|Macapá|1
+clube|portuguesa-ap_br|Macapá|1
+clube|ap_santana|Santana|2
+clube|ap_saopaulo|Macapá|1
+clube|bahiafeira_ba|Feira de Santana|2
+clube|barcelonaba_bra|Ilhéus|1
+clube|barreiras_ba|Barreiras|2
+clube|colocolo_ba|Ilhéus|1
+clube|docemelba_bra|Ipiaú|2
+clube|feira_ba|Feira de Santana|2
+clube|itabuna_br|Itabuna|2
+clube|jacobina_ba|Jacobina|2
+clube|jequie_ba|Jequié|2
+clube|leoncioba_br|Salvador|1
+clube|porto_ba|Porto Seguro|1
+clube|ssafcba_br|Salvador|1
+clube|unirb_ba|Alagoinhas|2
+clube|barbalhace_bra|Barbalha|2
+clube|crateus_ce|Crateús|2
+clube|crato_ce|Crato|2
+clube|horizonte_ce|Horizonte|2
+clube|iguatu_ce|Iguatu|2
+clube|itapipoca_ce|Itapipoca|2
+clube|maranguape_ce|Maranguape|2
+clube|quixada_ce|Quixadá|2
+clube|aruc|Brasília|2
+clube|bolamense_df_bra|Brasília|2
+clube|formosa_df_bra|Formosa|2
+clube|realbrasilia_bra|Brasília|2
+clube|sobradinho_df_bra|Brasília|2
+clube|paracatu_df_bra|Unaí|2
+clube|cachoeiroes_bra|Cachoeiro de Itapemirim|2
+clube|capixabaes|Vitória|1
+clube|estreladonorte_es|Cachoeiro de Itapemirim|2
+clube|fortefc|Vitória|1
+clube|gel_ba_es|Serra|2
+clube|jaguare_bra|Jaguaré|2
+clube|linhares_es|Linhares|1
+clube|colatina_bra|Colatina|2
+clube|portovitoria_es|Vitória|1
+clube|realnoroeste_bra|Águia Branca|2
+clube|riobrancovn_es|Venda Nova do Imigrante|2
+clube|serra_es|Serra|2
+clube|sport_es|Colatina|2
+clube|saomateus_es|São Mateus|1
+clube|centrooeste_go|Goiânia|2
+clube|goianesiago_bra|Goianésia|2
+clube|iporago_bra|Iporá|2
+clube|mineirosgo_bra|Mineiros|2
+clube|morrinhosgo_bra|Morrinhos|2
+clube|rioverde_go|Rio Verde|2
+clube|trindade_go|Trindade|2
+clube|tupyjussaraba_go|Jussara|2
+clube|americano_ma|São Luís|1
+clube|cordino_ma|Barra do Corda|2
+clube|iape_ma|São Luís|1
+clube|juventudema_bra|São Mateus do Maranhão|2
+clube|luminensema_br|São Luís|1
+clube|pinheiroma_bra|Pinheiro|2
+clube|saojose_ma|São José de Ribamar|2
+clube|timon_ma|Timon|2
+clube|tuntumma_bra|Tuntum|2
+clube|aymoresmg_bra|Ubá|2
+clube|coimbramg_bra|Contagem|2
+clube|guaranimg_bra|Divinópolis|2
+clube|patrocinense_mg|Patrocínio|2
+clube|uberaba_mg|Uberaba|2
+clube|valeridocemg_br|Itabira|2
+clube|bataguassums_br|Bataguassu|2
+clube|costarica_bra|Costa Rica|2
+clube|coxim_bra|Coxim|2
+clube|ivinhema_ms|Ivinhema|2
+clube|naviraiense_br|Naviraí|2
+clube|pantanal_ms|Campo Grande|2
+clube|SERC_bra|Chapadão do Sul|2
+clube|aguianegra_bra|Rio Brilhante|2
+clube|araguaiamt_bra|Barra do Garças|2
+clube|cacerense_br|Cáceres|2
+clube|chapada_mt|Chapada dos Guimarães|2
+clube|domboscomt|Cuiabá|2
+clube|gremiosorriso_mt|Sorriso|2
+clube|novamutum_ba_mt|Nova Mutum|2
+clube|paulistanomt_bra|Nortelândia|2
+clube|primavera_mt|Primavera do Leste|2
+clube|varzeagrandemt_br|Várzea Grande|2
+clube|caete_br|Bragança|2
+clube|castanhalpa_bra|Castanhal|2
+clube|independentepa|Tucuruí|2
+clube|pinheirense_pa|Belém|1
+clube|santarosa_pa|Belém|1
+clube|saofrancisco_pa|Ipixuna do Pará|2
+clube|tapajospa_bra|Santarém|1
+clube|confiaçapb_br|Sapé|2
+clube|cruzeiropb_bra|Itaporanga|2
+clube|desportiva_pb|Guarabira|2
+clube|esporte_pb|Patos|2
+clube|miramarpb_bra|Cabedelo|1
+clube|sabugypb_bra|Monteiro|2
+clube|nacional_pb|Patos|2
+clube|pombal_pb|Pombal|2
+clube|spartaxpb_|Cabedelo|1
+clube|afogadospe_bra|Afogados da Ingazeira|2
+clube|belojardim_pe|Belo Jardim|2
+clube|caruarucity_pe|Caruaru|2
+clube|decisaope_bra|Sertânia|2
+clube|ipojuca_pe|Ipojuca|1
+clube|jaguar_pe|Recife|1
+clube|porto_pe|Caruaru|2
+clube|serranope_bra|Recife|1
+clube|setedesetembro_pe|Garanhuns|2
+clube|veracruz_pe|Vitória de Santo Antão|2
+clube|vitoriape_bra|Vitória de Santo Antão|2
+clube|barras_pi|Barras|2
+clube|caicara_pi|Campo Maior|2
+clube|comercial_pi|Campo Maior|2
+clube|corissaba_pi|Floriano|2
+clube|flamengo_pi|Teresina|2
+clube|oeirense_pi|Oeiras|2
+clube|parnahyba_br|Parnaíba|1
+clube|picos_pi|Picos|2
+clube|teresinapi_br|Teresina|2
+clube|araucariapr_bra|Araucária|2
+clube|batel_pr|Guarapuava|2
+clube|iraty_bra|Irati|2
+clube|laranjamecanicapr_br|Arapongas|2
+clube|nacional_pr|Rolândia|2
+clube|patriotaspr_br|Curitiba|2
+clube|riobranco_pr|Paranaguá|1
+clube|romapr_bra|Apucarana|2
+clube|independente_pr|São José dos Pinhais|2
+clube|uniaobandeirante_bra|Bandeirantes|2
+clube|araruamarj_bra|Araruama|1
+clube|audaxrj_bra|São João de Meriti|2
+clube|bangu_bra|Rio de Janeiro|0
+clube|cabofriense_bra|Cabo Frio|1
+clube|duquedecaxias_rj|Duque de Caxias|2
+clube|olaria_rj|Rio de Janeiro|0
+clube|perolasnegras_rj|Resende|2
+clube|resenderj_bra|Resende|2
+clube|serrano_rj|Petrópolis|2
+clube|saocristovaorj_br|Rio de Janeiro|0
+clube|saogoncalo_rj|São Gonçalo|2
+clube|assurn|Assu|2
+clube|baraunas_rn|Mossoró|2
+clube|corintians_rn|Caicó|2
+clube|forcaeluzal_bra|Natal|1
+clube|globo_fc|Ceará-Mirim|2
+clube|mossoro_rn|Mossoró|2
+clube|palmeirrn_bra|Goianinha|2
+clube|potiguar_bra|Mossoró|2
+clube|potyguarrn_bra|Currais Novos|2
+clube|visaoceleste_rn|Parnamirim|2
+clube|barcelona_ro|Vilhena|2
+clube|genus_bra|Porto Velho|2
+clube|jiparana_bra|Ji-Paraná|2
+clube|rolimmoura_ro|Rolim de Moura|2
+clube|rondoniense_bra|Porto Velho|2
+clube|ulbraro_bra|Ji-Paraná|2
+clube|cacoalense_bra|Cacoal|2
+clube|atletico_rr|Boa Vista|2
+clube|bare_rr|Boa Vista|2
+clube|monteroraima_rr|Boa Vista|2
+clube|nauticorr_bra|Boa Vista|2
+clube|progresso_rr|Boa Vista|2
+clube|rionegro_rr|Boa Vista|2
+clube|river_rr|Boa Vista|2
+clube|saoraimundorr_bra|Boa Vista|2
+clube|aimorers_bra|São Leopoldo|2
+clube|avenida_bra|Santa Cruz do Sul|2
+clube|brasilfar_rs|Farroupilha|2
+clube|canoasrs_bra|Canoas|2
+clube|gaucho_rs|Passo Fundo|2
+clube|gloria_rs|Vacaria|2
+clube|gramadensers_br|Gramado|2
+clube|intersm_rs|Santa Maria|2
+clube|lajeadense_rs|Lajeado|2
+clube|real_rs|Porto Alegre|1
+clube|santacruz_rs|Santa Cruz do Sul|2
+clube|uniaors_bra|Frederico Westphalen|2
+clube|veranopolisrs_bra|Veranópolis|2
+clube|atleticoibirama_bra|Ibirama|2
+clube|blumenau_sc|Blumenau|2
+clube|camboriu_sc|Camboriú|1
+clube|carlosrenaux_sc|Brusque|2
+clube|caxiasc_bra|Joinville|2
+clube|concordiasc_bra|Concórdia|2
+clube|guarani_sc|Palhoça|2
+clube|hercilioluzsc_bra|Tubarão|1
+clube|juventussc_bra|Jaraguá do Sul|2
+clube|metropolitanosc_bra|Blumenau|2
+clube|prospera_sc|Criciúma|2
+clube|atleticotubarao_sc|Tubarão|1
+clube|Gloriense_SE|Nossa Senhora da Glória|2
+clube|bocajunior_se|Estância|1
+clube|Caninde_SE|Canindé de São Francisco|2
+clube|deportivaaracajuse_br|Aracaju|1
+clube|dorense_bra|Nossa Senhora das Dores|2
+clube|estanciano_se|Estância|1
+clube|falcon433_bra|Aracaju|1
+clube|freipaulistano_se|Frei Paulo|2
+clube|guarany_se|Porto da Folha|2
+clube|olimpico_se|Itabaianinha|2
+clube|pirambuse_bra|Pirambu|1
+clube|bandeirante_cg_br|Birigui|2
+clube|catanduvasp_br|Catanduva|2
+clube|coloradocaieirassp_br|Caieiras|2
+clube|desportivobrasil_sp|Porto Feliz|2
+clube|ecsaobernardosp_bra|São Bernardo do Campo|2
+clube|ecussp_br|Suzano|2
+clube|interdebebedourosp_br|Bebedouro|2
+clube|itapirense_cg_br|Itapira|2
+clube|jabaquarasp_br|Santos|1
+clube|lemense_cg_br|Leme|2
+clube|nacional_sp|São Paulo|0
+clube|penapolense_sp|Penápolis|2
+clube|portuguesasantista_bra|Santos|1
+clube|saocarlensesp_br|São Carlos|2
+clube|taboaodaserra_sp|Taboão da Serra|2
+clube|tanabisp_bra|Tanabi|2
+clube|uniaosuzano_cg_br|Suzano|2
+clube|uniãosãojoãosp_br|Araras|2
+clube|belavista_bra|Palmas|2
+clube|capitalto_bra|Palmas|2
+clube|guarai_to|Guaraí|2
+clube|gurupi_bra|Gurupi|2
+clube|interporto_to|Porto Nacional|2
+clube|Paraíso_toc|Paraíso do Tocantins|2
+clube|tocantinsfc_bra|Miracema do Tocantins|2
+clube|tocantinopolis|Tocantinópolis|2
+
+# Clubes estrangeiros (principais de cada liga): clube|chave|cidade|perfil
+clube|arsenal|Londres|0
+clube|machestercity_ing|Manchester|0
+clube|liverpool_ing|Liverpool|1
+clube|chelsea|Londres|0
+clube|machester_ing|Manchester|0
+clube|tottenhamhotspur_ing|Londres|0
+clube|newcastle_ing|Newcastle|1
+clube|astonvilla_ing|Birmingham|2
+clube|everton_ing|Liverpool|1
+clube|brighton_ing|Brighton|1
+clube|nottinghamforest_ing|Nottingham|2
+clube|crystalpalace_ing|Londres|0
+clube|fulham|Londres|0
+clube|brentford_ing|Londres|0
+clube|bournemouth_ing|Bournemouth|1
+clube|sunderland|Sunderland|1
+clube|leedsunited_ing|Leeds|2
+clube|westham_eng|Londres|0
+clube|riverplate_arg|Buenos Aires|0
+clube|estudiantes_ar|La Plata|2
+clube|bocajuniors_arg|Buenos Aires|0
+clube|lanus_arg|Lanús|2
+clube|rosariocentral_arg|Rosário|2
+clube|platense_arg|Vicente López|2
+clube|Independienteridavia_arg|Mendoza|2
+clube|racing_arg|Avellaneda|2
+clube|velezsarsfield_arg|Buenos Aires|0
+clube|sanlorenzo_ar|Buenos Aires|0
+clube|tigre_arg|Victoria|2
+clube|argentinojnrs_arg|Buenos Aires|0
+clube|huracan_arg|Buenos Aires|0
+clube|independiente_arg|Avellaneda|2
+clube|colon_arg|Santa Fe|2
+clube|newoldboys_ar|Rosário|2
+clube|banfield_arg|Banfield|2
+clube|Instituto_arg|Córdoba|2
+clube|barcelona_esp|Barcelona|1
+clube|realmadrid_esp|Madri|0
+clube|atleticomadrid_esp|Madri|0
+clube|atleticobilbao_esp|Bilbao|1
+clube|betis_esp|Sevilha|2
+clube|realsociedad_esp|San Sebastián|1
+clube|villareal_esp|Villarreal|2
+clube|celtadevigo_esp|Vigo|1
+clube|getafe_esp|Getafe|2
+clube|valencia_esp|Valência|1
+clube|sevilla_esp|Sevilha|2
+clube|espanyol_esp|Barcelona|1
+clube|osasuna_esp|Pamplona|2
+clube|rayovallecano_esp|Madri|0
+clube|girona_esp|Girona|2
+clube|elche_esp|Elche|2
+clube|realoviedo_esp|Oviedo|2
+clube|levante_esp|Valência|1
+clube|inter_it|Milão|0
+clube|milan_it|Milão|0
+clube|napoli_it|Nápoles|1
+clube|juventus_it|Turim|2
+clube|atalanta_it|Bérgamo|2
+clube|roma_it|Roma|2
+clube|lazio_it|Roma|2
+clube|bologna_it|Bolonha|2
+clube|fiorentina_ita|Florença|2
+clube|verona_ita|Verona|2
+clube|lecce_ita|Lecce|2
+clube|genoa_it|Gênova|1
+clube|udinese_it|Udine|2
+clube|torino_it|Turim|2
+clube|parma_ita|Parma|2
+clube|cremonese_ita|Cremona|2
+clube|cagliari_it|Cagliari|1
+clube|palermo_it|Palermo|1
+clube|bayern_ale|Munique|2
+clube|borussia_ale|Dortmund|2
+clube|bayerleverkusen_ale|Leverkusen|2
+clube|leipzig_ale|Leipzig|2
+clube|fsvfrankfurt_ale|Frankfurt|0
+clube|sttutgart_ale|Stuttgart|2
+clube|hoffebheim_ale|Sinsheim|2
+clube|hamburgo_ale|Hamburgo|1
+clube|monchengladbach_ale|Mönchengladbach|2
+clube|fckoln_ale|Colônia|2
+clube|werderbremen_ale|Bremen|1
+clube|fsvmainz_ale|Mainz|2
+clube|augsburg_ale|Augsburg|2
+clube|freiburg_ale|Freiburg|2
+clube|unionberlin_ale|Berlim|2
+clube|wolfsburg_ale|Wolfsburg|2
+clube|stpauli_ale|Hamburgo|1
+clube|heidenheim_ale|Heidenheim|2
+clube|parissaintgermain_fr|Paris|2
+clube|lyon|Lyon|2
+clube|monaco_fr|Mônaco|2
+clube|olympiquemarseile_fra|Marselha|1
+clube|lille_fra|Lille|2
+clube|lens_fr|Lens|2
+clube|rennes_fr|Rennes|2
+clube|strasbourg_fra|Estrasburgo|2
+clube|nice_fra|Nice|1
+clube|toulouse_fr|Toulouse|2
+clube|paris_fra|Paris|2
+clube|brest_fr|Brest|1
+clube|nantes_fr|Nantes|2
+clube|metz_fr|Metz|2
+clube|lehavre_fr|Le Havre|1
+clube|auxerre_fr|Auxerre|2
+clube|lorient_fr|Lorient|1
+clube|angers_fr|Angers|2
+clube|sporting_por|Lisboa|1
+clube|benfica_por|Lisboa|1
+clube|porto|Porto|1
+clube|sportingbraga_por|Braga|2
+clube|vitoriaguimaraes_por|Guimarães|2
+clube|gilvicente_por|Barcelos|2
+clube|estoril_por|Estoril|2
+clube|famalicao_por|Famalicão|2
+clube|moreirense_por|Moreira de Cónegos|2
+clube|santaclara_por|Ponta Delgada|2
+clube|estrelaamadora_por|Amadora|2
+clube|rioave_por|Vila do Conde|2
+clube|psv_hol|Eindhoven|2
+clube|ajax_hol|Amsterdã|1
+clube|feynoord_hol|Roterdã|1
+clube|azalkmaar_hol|Alkmaar|2
+clube|twente_hol|Enschede|2
+clube|heerenveen_hol|Heerenveen|2
+clube|utrecht_hol|Utrecht|2
+clube|groningen_hol|Groningen|2
+clube|nec_hol|Nijmegen|2
+clube|breda_hol|Breda|2
+clube|peczwolle_hol|Zwolle|2
+clube|heracles_hol|Almelo|2
+clube|brugge_bel|Bruges|1
+clube|genk_bel|Genk|2
+clube|anderlecht_bel|Bruxelas|2
+clube|sint_bel|Sint-Truiden|2
+clube|union_bel|Bruxelas|2
+clube|standardliege_bel|Liège|2
+clube|gent_bel|Gante|1
+clube|kvmechelen_bel|Mechelen|2
+clube|royalantwerp_bel|Antuérpia|1
+clube|cerclebrugge_bel|Bruges|1
+clube|charleroi_bel|Charleroi|2
+clube|unionsaintgilloise_bel|Bruxelas|2
+clube|galatasaray_tur|Istambul|0
+clube|fenerbahce_tur|Istambul|0
+clube|besiktas_tur|Istambul|0
+clube|trabzonspor_tur|Trabzon|1
+clube|goztepe_tur|Esmirna|1
+clube|basaksehir_tur|Istambul|0
+clube|konyaspor_tur|Konya|2
+clube|samsunspor_tur|Samsun|1
+clube|kayserispor_tur|Kayseri|2
+clube|antalyspor_tur|Antália|1
+clube|caykur_tur|Rize|2
+clube|Kocaelispor_tur|Kocaeli|2
+clube|glasgowceltic_esc|Glasgow|1
+clube|rangers_esc|Glasgow|1
+clube|hearts_esc|Edimburgo|1
+clube|aberdeen_esc|Aberdeen|1
+clube|hibernian_esc|Edimburgo|1
+clube|motherwell_esc|Motherwell|2
+clube|dundeeunited_esc|Dundee|1
+clube|dundee_esc|Dundee|1
+clube|falkirk_esc|Falkirk|2
+clube|livingston_esc|Livingston|2
+clube|stmirren_esc|Paisley|2
+clube|st.johnstone_esc|Perth|2
+clube|zenit_rus|São Petersburgo|1
+clube|krasnodar_rus|Krasnodar|2
+clube|spartak_rus|Moscou|0
+clube|lokomotiv_rus|Moscou|0
+clube|cskamoscow_rus|Moscou|0
+clube|baltika_rus|Kaliningrado|1
+clube|dynamo_rus|Moscou|0
+clube|fcsochi_rus|Sochi|1
+clube|rubinkazan_rus|Kazan|2
+clube|terekgroznyi_rus|Grozny|2
+clube|krylyasovetov_rus|Samara|2
+clube|rostov_rus|Rostov|2
+clube|shakhtar_ucr|Donetsk|2
+clube|dinamokiev_ucr|Kiev|2
+clube|metalist_ucr|Kharkiv|2
+clube|fclviv_ucr|Lviv|2
+clube|dnipro1_ucr|Dnipro|2
+clube|vorsklapoltava_ucr|Poltava|2
+clube|arsenal_ucr|Kiev|2
+clube|mariupol_ucr|Mariupol|1
+clube|zorya_ucr|Lugansk|2
+clube|pfc_ucr|Oleksandriya|2
+clube|polissya_ucr|Zhytomyr|2
+clube|kolos_ucr|Kovalivka|2
+clube|olympiakos_gre|Pireu|1
+clube|aek_gre|Atenas|2
+clube|panatinaikos_gre|Atenas|2
+clube|paok_gre|Tessalônica|1
+clube|aris_gre|Tessalônica|1
+clube|ofi_gre|Heraclião|1
+clube|atromitos_gre|Atenas|2
+clube|levadiakos_gre|Livadeia|2
+clube|volos_gre|Volos|1
+clube|pas_gre|Ioannina|2
+clube|asteras_gre|Trípoli|2
+clube|panetolikos_gre|Agrínio|2
+clube|penarol_uru|Montevidéu|1
+clube|nacional_uru|Montevidéu|1
+clube|juventud_uru|Las Piedras|2
+clube|liverpool_uru|Montevidéu|1
+clube|defensor_uru|Montevidéu|1
+clube|racing_uru|Montevidéu|1
+clube|wanderers_uru|Montevidéu|1
+clube|bostonriver_uru|Montevidéu|1
+clube|depmaldonado_uru|Maldonado|2
+clube|montevideotorque_uru|Montevidéu|1
+clube|cerro_par|Montevidéu|1
+clube|danubio_uru|Montevidéu|1
+clube|colocolo_chi|Santiago|0
+clube|universidadcatolica_chi|Santiago|0
+clube|coquimbounido_chi|Coquimbo|1
+clube|universidadchile_chi|Santiago|0
+clube|ohiggins_chi|Rancagua|2
+clube|palestino_chi|Santiago|0
+clube|huachipato_chi|Talcahuano|2
+clube|everton_chi|Viña del Mar|1
+clube|deportesconcepcion_chi|Concepción|2
+clube|univconcepcion_chi|Concepción|2
+clube|cobresal_chi|El Salvador|2
+clube|laserena_chi|La Serena|1
+clube|junior_col|Barranquilla|1
+clube|nacional_col|Medellín|2
+clube|santafe_col|Bogotá|0
+clube|deportivocali_col|Cali|2
+clube|millionarios_col|Bogotá|0
+clube|indepmedellin_col|Medellín|2
+clube|americacali_col|Cali|2
+clube|deportestolima_col|Ibagué|2
+clube|cucuta_col|Cúcuta|2
+clube|oncecaldas_col|Manizales|2
+clube|jaguares_col|Montería|2
+clube|deportivopereira_col|Pereira|2
+clube|universitario_per|Lima|1
+clube|alianzalima_per|Lima|1
+clube|cuscofcba_per|Cusco|2
+clube|sportingcristal_per|Lima|1
+clube|cienciano_per|Cusco|2
+clube|melgar_per|Arequipa|2
+clube|alianzaatletico_per|Sullana|2
+clube|depgarcilaso_ba_per|Cusco|2
+clube|depmoquegua_per|Moquegua|2
+clube|sporthuncayo_per|Huancayo|2
+clube|utc_per|Cajamarca|2
+clube|sportboys_per|Callao|1
+clube|barcelona_equ|Guayaquil|1
+clube|ldu_equ|Quito|2
+clube|independiente_equ|Sangolquí|2
+clube|univcatolicaquito_equ|Quito|2
+clube|emelec_equ|Guayaquil|1
+clube|aucas_equ|Quito|2
+clube|deportivocuenca_equ|Cuenca|2
+clube|macara_equ|Ambato|2
+clube|orense_equ|Machala|1
+clube|leones_ecu|Quito|2
+clube|tecnico_equ|Ambato|2
+clube|delfin_equ|Manta|1
+clube|cerroporteno_par|Assunção|2
+clube|2demayo_par|Pedro Juan Caballero|2
+clube|olimpia_par|Assunção|2
+clube|libertad_par|Assunção|2
+clube|guarani_par|Assunção|2
+clube|nacional_par|Assunção|2
+clube|sportivoluqueno_par|Luque|2
+clube|rubionu_par|Assunção|2
+clube|sanlorenzo_par|San Lorenzo|2
+clube|sportivoameliano_par|Assunção|2
+clube|recoleta_par|Assunção|2
+clube|sportivotrinidense_par|Assunção|2
+clube|bolivar_bol|La Paz|2
+clube|indeppetro_ba_bol|Sucre|2
+clube|alwaysready_bol|El Alto|2
+clube|thestrongest_bol|La Paz|2
+clube|nacionalpotosi_bol|Potosí|2
+clube|blooming_bol|Santa Cruz de la Sierra|2
+clube|orientepetrolero_bol|Santa Cruz de la Sierra|2
+clube|indeppetro_bol|Sucre|2
+clube|bulobulo_bol|Bulo Bulo|2
+clube|sanantoniobulobulo|Bulo Bulo|2
+clube|sanjose_bol|Oruro|2
+clube|clubaurora_bol|Cochabamba|2
+clube|deplaguaira_ven|Caracas|1
+clube|ucv_ven|Caracas|1
+clube|deptachira_ven|San Cristóbal|2
+clube|zamora_ven|Barinas|2
+clube|carabobo_ven|Valencia|2
+clube|monaguas_ven|Maturín|2
+clube|deportivolara_ven|Cabudare|2
+clube|estudiantesmerida_ven|Mérida|2
+clube|Anzoátegui_ven|Puerto La Cruz|1
+clube|universidadcentral_ven|Caracas|1
+clube|caracas_ven|Caracas|1
+clube|portuguesa_ven|Acarigua|2
+clube|tigres_mex|Monterrey|0
+clube|toluca_mex|Toluca|2
+clube|america_mex|Cidade do México|0
+clube|pumasunam_mex|Cidade do México|0
+clube|monterrey_mex|Monterrey|0
+clube|cruzazul_mex|Cidade do México|0
+clube|atlas_mex|Guadalajara|0
+clube|dep_guadalajara_mex|Guadalajara|0
+clube|pachuca_mex|Pachuca|2
+clube|puebla_mex|Puebla|2
+clube|leon_mex|León|2
+clube|tijuana_mex|Tijuana|2
+clube|lafc433_eua|Los Angeles|0
+clube|seattlesounders433_eua|Seattle|1
+clube|vancouver433_eua|Vancouver|1
+clube|sandiegofc_eua|San Diego|1
+clube|nashville433_eua|Nashville|2
+clube|lagalaxy433_eua|Los Angeles|0
+clube|cincinnati433_eua|Cincinnati|2
+clube|lonestar_usa|Filadélfia|0
+clube|charlotte433_eua|Charlotte|0
+clube|newengland433_eua|Boston|1
+clube|chicago433_eua|Chicago|0
+clube|atlantaunited_eua|Atlanta|0
+clube|visselkobe_jap|Kobe|1
+clube|sanfreccehiroshima_jap|Hiroshima|1
+clube|machidazelvia_jap|Tóquio|0
+clube|urawareds_jap|Saitama|2
+clube|cerezoosaka_jap|Osaka|0
+clube|fctokyo_jap|Tóquio|0
+clube|tokyoverdy_jap|Tóquio|0
+clube|nagoyagrampus_jap|Nagoya|2
+clube|kashimaantlers_jap|Kashima|1
+clube|gambaosaka_jap|Osaka|0
+clube|kawasakifrontale_jap|Kawasaki|1
+clube|yokohamamarinos_jap|Yokohama|1
+clube|al_hilal|Riade|0
+clube|alittihad_ara|Jeddah|1
+clube|al_ahli_ara|Jeddah|1
+clube|alnassr_ara|Riade|0
+clube|al_qadisiya_ara|Al Khobar|1
+clube|al_taawon_ara|Buraidah|2
+clube|ettifaq_ara|Dammam|1
+clube|neom_ara|Tabuk|2
+clube|al_shabab_ara|Riade|0
+clube|al_khaleej_ara|Al Khobar|1
+clube|al_fateh_ara|Al-Hasa|2
+clube|alriyadh_ara|Riade|0
+clube|shangaisipg_chn|Xangai|0
+clube|sanghai_chn|Xangai|0
+clube|beijinggoan_chn|Pequim|0
+clube|dalianyifang_chn|Dalian|1
+clube|chongqinglifan_chn|Chongqing|0
+clube|shandong_chn|Jinan|2
+clube|YunnanLijiang_chn|Kunming|2
+clube|hangzhou_chn|Hangzhou|1
+clube|chengdu_chn|Chengdu|2
+clube|shenzhen_chn|Shenzhen|0
+clube|henanjianye_chn|Zhengzhou|2
+clube|liaoning_chn|Shenyang|2
+clube|lechpoznan_pol|Poznań|2
+clube|legiawarsaw|Varsóvia|1
+clube|zabrze_pl|Zabrze|2
+clube|krakow_pl|Cracóvia|2
+clube|pogon_pl|Szczecin|1
+clube|rakow_pol|Częstochowa|2
+clube|jagiellonia_pl|Białystok|2
+clube|cracóvia_pl|Cracóvia|2
+clube|piast_pol|Gliwice|2
+clube|radomiak_pol|Radom|2
+clube|slask_pl|Wrocław|2
+clube|Lubin_pl|Lubin|2
+clube|aik_sue|Estocolmo|1
+clube|malmo_sue|Malmö|1
+clube|mjallby_sue|Hällevik|2
+clube|djurgardens_sue|Estocolmo|1
+clube|hammarby_sue|Estocolmo|1
+clube|gais_sue|Gotemburgo|1
+clube|gotenborg_sue|Gotemburgo|1
+clube|elfsborg_sue|Borås|2
+clube|hacken_sue|Gotemburgo|1
+clube|helsingborg_sue|Helsingborg|1
+clube|sirius_sue|Uppsala|2
+clube|halmstads_sue|Halmstad|2
+clube|copenhague_din|Copenhague|1
+clube|midtjylland_din|Herning|2
+clube|aarhus_den|Aarhus|2
+clube|brondby_din|Brøndby|2
+clube|odense_din|Odense|2
+clube|nordsjaelland_din|Farum|2
+clube|randers_den|Randers|2
+clube|silkeborg_din|Silkeborg|2
+clube|sonderjyske_din|Haderslev|2
+clube|viborg_den|Viborg|2
+clube|aalborg_din|Aalborg|2
+clube|vb_den|Vejle|2
+clube|salzburg_aut|Salzburgo|1
+clube|rapidviena_aut|Viena|2
+clube|sturmgraz_aut|Graz|2
+clube|austriawien_aut|Viena|2
+clube|lask_aut|Linz|2
+clube|wsgtirol_aut|Innsbruck|2
+clube|admirawacker_aut|Mödling|2
+clube|ried_aut|Ried|2
+clube|wolfsbergerac_aut|Wolfsberg|2
+clube|blauweisslinz_aut|Linz|2
+clube|tsvhartberg_aut|Hartberg|2
+clube|liefering_aut|Salzburgo|1
+clube|basel_sui|Basileia|1
+clube|youngboys_sui|Berna|2
+clube|thun_sui|Thun|2
+clube|zurique_sui|Zurique|1
+clube|lugano_sui|Lugano|1
+clube|servette_sui|Genebra|1
+clube|stgallen_sui|São Galo|2
+clube|luzern_sui|Lucerna|1
+clube|sion_sui|Sion|2
+clube|neuchatel_sui|Neuchâtel|2
+clube|aarau_sui|Aarau|2
+clube|winterthur_sui|Winterthur|2
+clube|slavia_cze|Praga|2
+clube|sparta_tch|Praga|2
+clube|viktoria_rep|Plzeň|2
+clube|slovacko_cze|Uherské Hradiště|2
+clube|hradeckralove_cze|Hradec Králové|2
+clube|banik_cze|Ostrava|2
+clube|karvina_cze|Karviná|2
+clube|slovanliberec_cze|Liberec|2
+clube|jablonec_tch|Jablonec|2
+clube|bohemians_cze|Praga|2
+clube|mlada_cze|Mladá Boleslav|2
+clube|teplice_cze|Teplice|2
+clube|bodoglimt_nor|Bodø|1
+clube|rosenborg_nor|Trondheim|2
+clube|viking_nor|Stavanger|1
+clube|molde_nor|Molde|2
+clube|oddgrenland_nor|Skien|2
+clube|brann_nor|Bergen|1
+clube|tromso_nor|Tromsø|1
+clube|hamkam_nor|Hamar|2
+clube|sarpsborg_nor|Sarpsborg|2
+clube|valerenga_nor|Oslo|1
+clube|haugesund_nor|Haugesund|2
+clube|stromsgodset_nor|Drammen|2
+clube|dinamozagreb_cro|Zagreb|2
+clube|hajduk_cro|Split|1
+clube|istra_cro|Pula|1
+clube|rijeka_cro|Rijeka|1
+clube|osijek_cro|Osijek|2
+clube|nkzagreb_cro|Zagreb|2
+clube|varazdin_cro|Varaždin|2
+clube|Vukovar1991_cro|Vukovar|2
+clube|gorica_cro|Velika Gorica|2
+clube|slavenbelupo_cro|Koprivnica|2
+clube|interzapresic_cro|Zaprešić|2
+clube|rudes_cro|Zagreb|2
+clube|estrelavermelha_ser|Belgrado|1
+clube|partizan_ser|Belgrado|1
+clube|vojvodina_srb|Novi Sad|1
+clube|cukaricki_srb|Belgrado|1
+clube|radnickinis_srb|Niš|2
+clube|vozdovak_srb|Belgrado|1
+clube|zeleznicar_srb|Pančevo|2
+clube|spartaksubotica_srb|Subotica|2
+clube|napredak_srb|Kruševac|2
+clube|mladostlucani_srb|Lučani|2
+clube|radsurdulica_srb|Surdulica|2
+clube|proleternovisad_srb|Novi Sad|1
+clube|far_mar|Rabat|2
+clube|wac_mar|Casablanca|1
+clube|berkane_mar|Berkane|2
+clube|rajacasablanca_mar|Casablanca|1
+clube|maghrebfes_mar|Fez|2
+clube|mahgrebfes_mar|Fez|2
+clube|fusrabat_mar|Rabat|2
+clube|difaa_mar|El Jadida|1
+clube|hassania_mar|Agadir|1
+clube|kawkabmarrakech_mar|Marrakech|2
+clube|ittihad_mar|Tânger|1
+clube|RenaissanceZ|Zemamra|2
+clube|alahly_egi|Cairo|2
+clube|zamalek_egi|Cairo|2
+clube|pyramidsfc_egi|Cairo|2
+clube|smouha_egi|Alexandria|1
+clube|alexandria_egi|Alexandria|1
+clube|elmasry_egi|Port Said|1
+clube|raja_egi|Cairo|2
+clube|petrojet_egi|Suez|1
+clube|enppiclub_egi|Cairo|2
+clube|almokawloon_egi|Cairo|2
+clube|wadidegla_egi|Cairo|2
+clube|elgaish_egi|Cairo|2
+clube|mamelodisundows_afs|Pretória|2
+clube|orlandopirates_afs|Joanesburgo|2
+clube|royaleagles_rsa|Durban|1
+clube|kaiserchiefs_afs|Joanesburgo|2
+clube|capetown_rsa|Cidade do Cabo|1
+clube|stellenbosch_rsa|Stellenbosch|2
+clube|supersport_rsa|Pretória|2
+clube|amazulu_rsa|Durban|1
+clube|baroka_rsa|Polokwane|2
+clube|polokwanecity_rsa|Polokwane|2
+clube|sekhukhune_rsa|Polokwane|2
+clube|richards_rsa|Richards Bay|1
+clube|fcseoul_cor|Seul|0
+clube|ulsan_jap|Ulsan|1
+clube|jeonbuk_cor|Jeonju|2
+clube|Daejeon_CRS|Daejeon|2
+clube|gangwon_cor|Gangneung|2
+clube|pohangsteelers_cor|Pohang|1
+clube|Jeju_CRS|Jeju|1
+clube|Anyang_CRS|Anyang|2
+clube|Incheon_CRS|Incheon|1
+clube|daegu_cor|Daegu|2
+clube|Gwangju_CRS|Gwangju|2
+clube|Bucheon_CRS|Bucheon|2
+clube|melbournevictory_aus|Melbourne|0
+clube|melbournecityfc_aus|Melbourne|0
+clube|sydneyfc_aus|Sydney|0
+clube|brisbaneroar_aus|Brisbane|1
+clube|newcastle_aus|Newcastle|1
+clube|forge_can|Hamilton|2
+clube|cavalry_can|Calgary|2
+# Clube fora da tabela: cidade principal do pais (indice de tools/dados/paises.txt): pais|indice|cidade|perfil
+pais|0|Cabul|2
+pais|1|Joanesburgo|2
+pais|2|Tirana|2
+pais|3|Berlim|2
+pais|4|Andorra-a-Velha|2
+pais|5|Luanda|1
+pais|7|Saint John's|2
+pais|8|Willemstad|2
+pais|9|Riade|0
+pais|10|Argel|1
+pais|11|Buenos Aires|0
+pais|12|Erevã|2
+pais|13|Oranjestad|2
+pais|14|Sydney|0
+pais|15|Viena|2
+pais|16|Baku|2
+pais|17|Nassau|2
+pais|18|Manama|1
+pais|19|Daca|2
+pais|20|Bridgetown|2
+pais|21|Bruxelas|2
+pais|22|Belmopan|2
+pais|23|Cotonou|2
+pais|24|Hamilton|2
+pais|25|Minsk|2
+pais|26|La Paz|2
+pais|27|Sarajevo|2
+pais|28|Gaborone|2
+pais|29|São Paulo|0
+pais|30|Bandar Seri Begawan|2
+pais|31|Sófia|2
+pais|32|Uagadugu|2
+pais|33|Bujumbura|2
+pais|34|Thimphu|2
+pais|35|Praia|2
+pais|36|Yaoundé|2
+pais|37|Phnom Penh|2
+pais|38|Toronto|0
+pais|39|Doha|0
+pais|40|Astana|2
+pais|41|N'Djamena|2
+pais|42|Santiago|0
+pais|43|Pequim|0
+pais|44|Nicósia|2
+pais|45|Díli|2
+pais|46|Bogotá|0
+pais|47|Brazzaville|2
+pais|48|Pyongyang|2
+pais|49|Seul|0
+pais|50|Abidjan|1
+pais|51|San José|2
+pais|52|Zagreb|2
+pais|53|Havana|1
+pais|54|Copenhague|1
+pais|55|Djibuti|2
+pais|57|Cairo|2
+pais|58|San Salvador|2
+pais|59|Abu Dhabi|1
+pais|60|Quito|2
+pais|61|Asmara|2
+pais|62|Glasgow|1
+pais|63|Bratislava|2
+pais|64|Liubliana|2
+pais|65|Madri|0
+pais|66|Tallinn|1
+pais|67|Adis Abeba|2
+pais|68|Nova York|0
+pais|69|Suva|2
+pais|70|Helsinque|1
+pais|71|Manila|0
+pais|72|Paris|2
+pais|73|Libreville|2
+pais|74|Banjul|2
+pais|75|Acra|2
+pais|76|Tbilisi|2
+pais|78|Atenas|2
+pais|79|Cidade da Guatemala|2
+pais|80|Georgetown|2
+pais|81|Conacri|2
+pais|83|Malabo|2
+pais|84|Porto Príncipe|2
+pais|85|Amsterdã|1
+pais|86|Tegucigalpa|2
+pais|87|Hong Kong|0
+pais|88|Budapeste|2
+pais|89|Sanaa|2
+pais|92|Tórshavn|2
+pais|95|Mumbai|1
+pais|96|Jacarta|0
+pais|97|Londres|0
+pais|98|Teerã|2
+pais|99|Bagdá|2
+pais|100|Dublin|1
+pais|101|Belfast|2
+pais|102|Reykjavík|1
+pais|103|Tel Aviv|1
+pais|104|Roma|2
+pais|105|Podgorica|2
+pais|106|Kingston|2
+pais|107|Tóquio|0
+pais|108|Amã|2
+pais|109|Nairóbi|2
+pais|110|Pristina|2
+pais|111|Kuwait|1
+pais|112|Vientiane|2
+pais|113|Maseru|2
+pais|114|Riga|1
+pais|115|Beirute|1
+pais|116|Trípoli|2
+pais|117|Monróvia|2
+pais|119|Vilnius|2
+pais|120|Luxemburgo|2
+pais|122|Escópia|2
+pais|123|Antananarivo|2
+pais|124|Kuala Lumpur|0
+pais|126|Malé|2
+pais|127|Bamako|2
+pais|128|Valeta|2
+pais|129|Casablanca|1
+pais|130|Nouakchott|2
+pais|131|Cidade do México|0
+pais|132|Yangon|2
+pais|133|Maputo|1
+pais|134|Chisinau|2
+pais|136|Ulan Bator|2
+pais|137|Windhoek|2
+pais|138|Katmandu|2
+pais|139|Manágua|2
+pais|140|Niamey|2
+pais|141|Lagos|1
+pais|142|Oslo|1
+pais|143|Auckland|1
+pais|144|Mascate|1
+pais|145|Cardiff|1
+pais|146|Ramallah|2
+pais|147|Panamá|1
+pais|148|Port Moresby|2
+pais|150|Assunção|2
+pais|151|Lima|1
+pais|152|Varsóvia|1
+pais|153|San Juan|2
+pais|154|Lisboa|1
+pais|155|Bishkek|2
+pais|156|Bangui|2
+pais|157|Kinshasa|2
+pais|158|Santo Domingo|2
+pais|159|Praga|2
+pais|160|Bucareste|2
+pais|161|Kigali|2
+pais|162|Moscou|0
+pais|169|Dakar|1
+pais|170|Freetown|2
+pais|171|Belgrado|1
+pais|172|Victoria|2
+pais|173|Singapura|0
+pais|174|Damasco|2
+pais|175|Mogadíscio|2
+pais|176|Colombo|1
+pais|177|Mbabane|2
+pais|178|Cartum|2
+pais|179|Estocolmo|1
+pais|180|Zurique|1
+pais|181|Paramaribo|2
+pais|183|Bangkok|0
+pais|185|Taipei|2
+pais|186|Dar es Salaam|2
+pais|187|Lomé|2
+pais|189|Porto de Espanha|2
+pais|190|Túnis|1
+pais|191|Ashgabat|2
+pais|192|Istambul|0
+pais|193|Kiev|2
+pais|194|Kampala|2
+pais|195|Montevidéu|1
+pais|196|Tashkent|2
+pais|198|Caracas|1
+pais|199|Hanói|2
+pais|200|Lusaka|2
+pais|201|Harare|2
+pais|209|Juba|2
+pais|216|Gibraltar|2

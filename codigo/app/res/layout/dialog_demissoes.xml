@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/fundo" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/sh_fundo" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <TextView android:textSize="@dimen/tam_texto16" android:textColor="@color/amarelo_texto" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:layout_marginBottom="@dimen/margem5dp" android:text="@string/coach_fires" />
+        <ListView android:id="@id/lvdemTec" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="10.0" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Button android:id="@id/btContinue" android:paddingTop="@dimen/margem5dp" android:paddingBottom="@dimen/margem5dp" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="@dimen/margem2dp" android:layout_marginRight="@dimen/margem10dp" android:text="@string/continuar" android:layout_weight="1.0" android:onClick="onClickCD" style="@style/padrao_btAzul" />
+    </LinearLayout>
+    <ProgressBar android:id="@id/progressBar" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="6.0dip" android:max="100" android:progress="10" android:indeterminate="true" android:layout_alignParentTop="true" android:indeterminateTint="@color/verdeazul" android:indeterminateTintMode="src_atop" style="@android:style/Widget.DeviceDefault.Light.ProgressBar.Horizontal" />
+</LinearLayout>

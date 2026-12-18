@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/txtthano" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.5" />
+        <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/txtthcamp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="4.0" />
+        <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/txtthpos" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="4.0" />
+        <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/txtthj" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margem3dp" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/txtthv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/txttd" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/txtthgp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/branco" android:id="@id/txtthgc" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

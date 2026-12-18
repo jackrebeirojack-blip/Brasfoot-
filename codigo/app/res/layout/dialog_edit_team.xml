@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@drawable/sh_fundo60" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/cinzaclaro" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/edit_team_name" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/cinzaclaro" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/edit_team_country" android:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <EditText android:id="@id/ednomet" android:layout_width="0.0dip" android:layout_height="wrap_content" android:ems="35" android:layout_weight="1.0" android:inputType="text" />
+                <Spinner android:id="@id/spinpt" android:background="@layout/spinner_back" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:spinnerMode="dropdown" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/cinzaclaro" android:id="@id/spinEstadotxt" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/estado_str" android:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <Spinner android:id="@id/spinEstado" android:background="@layout/spinner_back" android:layout_width="120.0dip" android:layout_height="wrap_content" android:spinnerMode="dropdown" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/cinzaclaro" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/coach_name" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/cinzaclaro" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/coach_country" android:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <EditText android:id="@id/ednometec" android:layout_width="0.0dip" android:layout_height="wrap_content" android:ems="35" android:layout_weight="1.0" android:inputType="text" />
+                <Spinner android:id="@id/spinptec" android:background="@layout/spinner_back" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:spinnerMode="dropdown" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/cinzaclaro" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/stadium_name" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/cinzaclaro" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/stad_seats" android:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <EditText android:id="@id/ednometeest" android:layout_width="0.0dip" android:layout_height="wrap_content" android:ems="35" android:layout_weight="1.0" android:inputType="text" />
+                <EditText android:id="@id/ednomelugest" android:layout_width="0.0dip" android:layout_height="wrap_content" android:ems="10" android:layout_weight="1.0" android:inputType="number" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/cinzaclaro" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/initial_level" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/cinzaclaro" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/inicial_reputation" android:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <Spinner android:id="@id/spinnivel" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:spinnerMode="dropdown" />
+                <Spinner android:id="@id/spinpreput" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:spinnerMode="dropdown" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/cinzaclaro" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/text_color" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/cinzaclaro" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/back_color" android:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:id="@id/txtcorT" android:clickable="true" android:layout_width="0.0dip" android:layout_height="40.0dip" android:layout_weight="1.0" android:onClick="onClickCorT" />
+                <TextView android:id="@id/txtcorF" android:clickable="true" android:layout_width="0.0dip" android:layout_height="40.0dip" android:layout_weight="1.0" android:onClick="onClickCorF" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/tam_texto12" android:textColor="@color/cinzaclaro" android:id="@id/txtnomearq" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/team_filename" android:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <EditText android:id="@id/editfilename" android:layout_width="wrap_content" android:layout_height="wrap_content" android:ems="20" android:layout_weight="1.0" android:inputType="text" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/margem10dp">
+                <Button android:id="@id/lssave" android:layout_marginRight="@dimen/margem10dp" android:text="@string/bt_cancel" android:layout_weight="5.0" android:onClick="clickCancel" style="@style/padrao_bt" />
+                <Button android:id="@id/lsdel" android:layout_marginLeft="@dimen/margem5dp" android:text="@string/bt_save" android:layout_weight="5.0" android:onClick="onClickSave" style="@style/padrao_bt" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
